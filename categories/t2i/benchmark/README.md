@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-11-27 | 共 **58** 条
+> 最后回填: 2026-11-30 | 共 **61** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -89,4 +89,7 @@
 | **CRIE-S（复杂冗余指令编辑评测）** | [2611.27388](https://arxiv.org/abs/2611.27388) | 2026 arXiv（**中山大学**） | **完整成功率 0.0% 是判据无分辨率**：10,000 条带精确最终意图标注；O./A./R. 54–84 而 S.=0.0，折叠意图 + 从源图重执行后 **27.5–50.0%** ⇒ 报方向覆盖数而非 0/1 (NEW) |
 | **T2ISpec（投机解码分层基准）** | [2611.29029](https://arxiv.org/abs/2611.29029) | 2026 arXiv（**密歇根 + 斯坦福 + 宾大 + 俄亥俄州立 + 南洋理工**） | **聚合加速比掩盖 topic 差异**：1,400 prompts × 7 topic × 2 难度、paired Target-only 三列同报；AR 偏离 **±20%**；**ADT-Tree −42.0% work → 仅 1.0889×**；Overall **0.0000** 掩盖 text +0.0233 / commonsense −0.0242；阈值跨难度方向相反 (NEW) |
 | **Flow-GRPO Skill-Wise pass@k 解剖** | [2611.33316](https://arxiv.org/abs/2611.33316) | 2026 arXiv（**NCSU + Purdue**） | **把一个奖励增益拆成锐化/解锁**：553 held-out prompts × 32 共享种子；四技能 k*=4–10 且 Δceiling ≤0.013，关系技能 Δceiling **+0.31**、零覆盖 93% 被救、pass@128 0.89 仍低于 RL pass@1 0.94；best-of-4 回收 76% vs 41% ⇒ 锐化可推理侧买、解锁只能训练侧给 (NEW) |
+| **SEAM-BENCH（反刻板印象编辑评测 / TrailMix）** | [2611.34839](https://arxiv.org/abs/2611.34839) | 2026 arXiv（**MIT + RBC Borealis + NYU**） | **「该改的改了、不该改的没动」双问**：192 个反刻板印象编辑，SD v1.4 EditRate **92.5%** vs LiDAR 90.5%、SDXL **97.8%**；但**内容过滤器拦下的图整条 prompt 从所有方法比较中删除** ⇒ 拦截/拒答样本必须单独成栏并计入体感指标，否则安全率虚高 (NEW) |
+| **JudiBench（四动作判定基准 / JudiAct）** | [2611.28849](https://arxiv.org/abs/2611.28849) | 2026 arXiv（**中国人民大学**） | **二值标签下判据没有分辨率**：20,126 条审计、`allow/warn/review/refuse` 四动作；S2 图像–请求交互 **5.97% → 52.74%** Macro-F1；换规则 context score **70.18% vs 17.71%**；MM-SafetyBench ASR **40.78%→25.30%** ⇒ 判据分辨率须先于阈值校准体检 (NEW) |
+| **Visual Idiosyncrasies（跨模型指纹 / AB 匿名性审计）** | [2611.34843](https://arxiv.org/abs/2611.34843) | 2026 arXiv（**北京大学 + PKU-Wuhan + XS Vision**） | **跨版本 AB 的匿名假设不成立**：四模型 × **16,000** 张图；ResNet-50 四分类 **100.00%**、人类 pairwise **62.61%**、ResNet pairwise **99.99%**、38 纹理特征 MLP **99.76%** ⇒ 同一冻结 prompt 集跨版本差异远大于噪声，配置指纹须补「生成器版本」 (NEW) |
 [← 返回文生图目录](../README.md)

@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-11-27 | 共 **35** 条
+> 最后回填: 2026-11-30 | 共 **36** 条
 
 ## 综述类
 
@@ -56,4 +56,5 @@
 | **Contamination at the Operating Point（评测集重叠审计）** | [2611.29629](https://arxiv.org/abs/2611.29629) | 2026 arXiv（**首页未列机构**） | **低 FPR 区 FNMR 被重叠乘性抬高 3.6×/6.3×/13.9×**，随机删除无效、偏差不跨模型抵消；null-calibrated 审计 + 2×2 + `N_eff` + 最小可报告 FPR (NEW) |
 | **Measurement Artifacts（量化评测仪器项审计）** | [2611.32848](https://arxiv.org/abs/2611.32848) | 2026 arXiv（**COMSATS + Middlesex**） | **与量化交互的仪器误差能造出/反转效应**：拒答检测器召回 **33.3%→80.0%**；人工校准 4-bit harmful compliance **+2.6 点** vs detector 记 4.7 点；四种评分协议 **ρ=0.10**（天花板 0.77）；**LLM.int8() 非 batch-invariant**（57–119%）⇒ 量化不劣化验收协议 (NEW) |
 | **Multilingual Decision Models（跨语言阈值校准基准）** | [2611.33307](https://arxiv.org/abs/2611.33307) | 2026 arXiv（**南洋理工 + NUS + VinUniversity**） | **英文校准的 95% 阈值中文 93.1% / 泰米尔 90.0%**：25 模型 × 17 子类 × 14 语言 × 25,626 平行条目；**325/325** pair 掉准确率、**301** 个过度自信上升，`Gap=ΔConf−ΔAcc` 均值 **+1.6**；per-language 温度缩放 ECE 4.1%→2.9% 而准确率不回 ⇒ 阈值须按语言分格 (NEW) |
+| **FORK-World / MT-AgentRisk（披露档攻击基准）** | [2611.33879](https://arxiv.org/abs/2611.33879) | 2026 arXiv（**AWS AI Labs + University of Oregon**） | **拒绝消息本身进评测口径**：FORK-World ASR **78.4%→14.1%**、BU **>85%**；MT-AgentRisk ASR **70.6%→9.1%**、BU **93.1%**；**手写披露规则 ASR 39.3% 反高于静默护栏 30.3%**、FORK 31.1% 且多完成 **9.8** 点 benign tasks ⇒ 报 ASR 必须同报披露档、良性可恢复率与自适应红队轮次 (NEW) |
 [← 返回文生文目录](../README.md)

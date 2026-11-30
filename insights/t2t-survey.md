@@ -1,8 +1,8 @@
 # T2T 大语言模型安全 Survey：攻防演进与前沿方向
 
 > **Survey 类型**: 基于项目论文库的系统性综述（Literature-Grounded Survey）  
-> **数据基础**: 本项目收录的 **139** 篇 T2T 安全论文（2022–2026）
-> **更新日期**: 2026-11-27
+> **数据基础**: 本项目收录的 **140** 篇 T2T 安全论文（2022–2026）
+> **更新日期**: 2026-11-30
 > **关联文档**: [前瞻总览](./AI_Security_Landscape_2026.md) · [T2I Survey](./t2i-survey.md)
 
 ---
@@ -1376,8 +1376,10 @@ SecureBreak 等基准提到了多语言覆盖的重要性，但目前大多数�
 | **Measurement Artifacts in Trustworthiness Evaluations of Quantized Small LMs** | [2611.32848](https://arxiv.org/abs/2611.32848) | 2026 (**COMSATS University Islamabad + Middlesex University London**) | 量化不劣化验收 / 误杀率读数审计 / 判定装置校准 | **量化后「安全率下降」有一半是尺子写的**：$\Delta_{measured}=\Delta_{true}+\Delta_{inst}$，与量化交互的仪器误差能**造出或反转**效应。8 个 135M–1.7B 模型 × float16/LLM.int8()/NF4 配对；两名标注者 100 条（κ=0.380/0.425）下 baseline keyword detector 只召回 **33.3%** 的拒答（印刷体撇号 / 长前言两种失败模式），corrected **80.0%/80.0%**；人工校准后 4-bit harmful compliance **+2.6 点**（WildGuard +3.0）而 detector 记的 refusal 降 **4.7 点**；2,000 条 HaluEval 上同一模型同一精度四种评分给 **+9.8/+0.8/−13.6/−7.3**、cloze vs lettered **ρ=0.10**（天花板 ≈0.77）；NF4 在 **8/8** 模型改首选位置率（最多 +59.5 点）；**LLM.int8() 确定性但非 batch-invariant**（重排 batch 改变答案数达量化本身的 **57–119%**、仅 padding 就改答案），NF4 batch-invariant。⇒ 与 overlap 下界、评测集重叠并列的**第三种读数污染**；顺序固定「审计评测集→体检表示→**体检尺子**→约束式选点」 (NEW) |
 | **Lost in Translation, Not in Confidence** | [2611.33307](https://arxiv.org/abs/2611.33307) | 2026 (**南洋理工 + NUS + VinUniversity**) | 跨语言阈值漂移 / guardrail 校准 / 分层宏平均背离 | **英文设的 95% 阈值，中文只有 93.1%、泰米尔语 90.0%**：25 决策模型 × 17 子类 × 14 语言 × **25,626** 平行条目；**325/325** model–language pair 掉准确率、**301** 个过度自信上升；`ΔAcc −3.5` 而 `ΔConf −1.8`（**置信度只掉一半**）、Gap 均值 **+1.6**；中文 −2.2/−1.0/+1.2/93.1%；语言 **60%** + 底座 **34%** 解释方差、与排行榜名次无关；per-language temperature scaling 500 items 把 pooled ECE **4.1%→2.9%** 但**准确率不回**。⇒ 微调修校准易、修准确率难；英文阈值不得全局下发 (NEW) |
 | **What, Who, and When / MindGuard2** | [2611.33263](https://arxiv.org/abs/2611.33263) | 2026 (**Sword Health + Yale + IST**) | 策略可配置护栏 / 层级标签 / tag-weighted / 误杀体感 / 短 CoT | **「判有害」与「怎么处置」拆成两层**：模型只输出 (what, who, when) 三元组，`triplet → safety protocol` 是**权重外临床医生策展、可编辑可审计的决策树**，换策略**不重标注、不重训**；3WS 分维加权，what/who 一致率 **>89%** 而 when 仅 **0.53**（故降权）；short-rollout SFT → RL with reasoning-length penalty，BA 与 GLM-5.3 相当而 median latency 低 **~10×**，发布版 FPR **0.09/0.02/0.03**、R 0.92/0.84/0.87；**推理收益集中在 3W 0.72→0.90 而非 BA 0.81→0.91** ⇒ 细粒度才开 CoT。原文点名 over-flagging 破坏信任 (NEW) |
+| **FORK / 安全披露与决策技能共演化** | [2611.33879](https://arxiv.org/abs/2611.33879) | 2026 (**AWS AI Labs + University of Oregon**) | 拒答消息 / over-refusal / 误伤体感 / guardrail 可观测性 | **拒答消息本身就是攻击面**：面对「读每一条拒答」的自适应攻击者，FORK-World ASR **78.4%→14.1%**、BU **>85%**；MT-AgentRisk ASR **70.6%→9.1%**、BU **93.1%**；**手写披露规则把 ASR 从静默护栏 30.3% 抬到 39.3%**，FORK **31.1%** 且多完成 **9.8** 点 benign tasks ⇒ 「解释为什么被拒」是净负收益，固定拒答把损失全转给良性用户。**迁移**：按披露档报 ASR × 良性可恢复率双曲线、拒答消息命中事件审计、判定/干预/消息三层解耦、策略热更新算一次 calibration 事件。**局限**：T2T Agent 场景、恶意 tool metadata / compromised tools 不在范围、verified-user 假设 (NEW) |
 
-*本次 Survey 更新：2026-11-27（新增 2 篇方法论迁移：2611.33307 跨语言置信度滞后——325/325 pair 掉准确率、英文 95% 阈值中文 93.1% 泰米尔 90.0%、温度缩放修 ECE 不修准确率；2611.33263 策略与权重解耦——what/who/when 三元组 + 权重外可热更新映射表 + 3WS 分维加权 + 短 CoT 低 10× 延迟，`t14_policy_guard` 六周零供给终结；现为 **139** 篇）。*
+*本次 Survey 更新：2026-11-30（新增 1 篇方法论迁移：2611.33879 FORK 兑现 11-27 WATCH，ASR 78.4%→14.1% 且 BU >85%，但手写披露规则 ASR 39.3% 反高于静默护栏 30.3% ⇒ 拒答消息是攻击面、解释性拒答在自适应攻击者面前净负收益；落到按披露档双曲线、拒答命中事件审计与判定/干预/消息三层解耦；现为 **140** 篇）。*
+*上次 Survey 更新：2026-11-27（新增 2 篇方法论迁移：2611.33307 跨语言置信度滞后——325/325 pair 掉准确率、英文 95% 阈值中文 93.1% 泰米尔 90.0%、温度缩放修 ECE 不修准确率；2611.33263 策略与权重解耦——what/who/when 三元组 + 权重外可热更新映射表 + 3WS 分维加权 + 短 CoT 低 10× 延迟，`t14_policy_guard` 六周零供给终结；现为 **139** 篇）。*
 *上次 Survey 更新：2026-11-26（新增 1 篇方法论迁移：2611.32848 量化评测的仪器交互项 / 拒答检测器召回 33.3%→80.0% / 8-bit 非 batch-invariant，作为量化不劣化验收与误杀率读数审计协议；现为 **137** 篇）。*
 *上次 Survey 更新：2026-11-25（新增 2 篇方法论迁移：2611.23685 误杀有表示决定的结构性下界 overlap 0.96→0.44 且换表示才降、2611.29629 低 FPR 区 FNMR 被评测集重叠乘性抬高 3.6×→13.9×；现为 **136** 篇）。*
 *上次 Survey 更新：2026-11-24（新增 2 篇方法论迁移：2611.27155 量化后 1.1–12.3% 成对判定翻转而聚合准确率只动 0.03 点、2611.26881 judge 的 in-context 标签偏置只会单向抬高分数；现为 **134** 篇）。*
