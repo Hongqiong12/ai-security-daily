@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "paper_counts": {
-    "t2t": 142,
-    "t2i": 182,
+    "t2t": 144,
+    "t2i": 186,
     "agentic": 40,
-    "total": 364
+    "total": 370
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-01",
-      "count": 142
+      "date": "2026-12-02",
+      "count": 144
     },
     "t2i-survey": {
-      "date": "2026-12-01",
-      "count": 182
+      "date": "2026-12-02",
+      "count": 186
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-01",
-      "version": "v3.24",
-      "total_papers": 364
+      "date": "2026-12-02",
+      "version": "v3.25",
+      "total_papers": 370
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 38,
-      "last_updated": "2026-12-01"
+      "entries": 40,
+      "last_updated": "2026-12-02"
     },
     "t2i_benchmark": {
-      "entries": 63,
-      "last_updated": "2026-12-01"
+      "entries": 65,
+      "last_updated": "2026-12-02"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-01",
-    "this_month_count": 1,
+    "latest": "2026-12-02",
+    "this_month_count": 2,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2611.35485_tidier_dual_space_repair",
-      "2611.28116_srr_selection_vs_agency",
-      "2611.32242_pape_paired_edit_benchmark",
-      "2611.37040_scopebind_edit_watermark_attribution"
+      "2611.38550_subtext_encoder_rewrite_delivery",
+      "2611.40694_opsd_erase_onpolicy_state_alignment",
+      "2611.41334_seeing_the_edit_intent_grounded",
+      "2611.38794_dievl_edit_instruction_adherence"
     ],
     "t2t_migration": [
-      "2611.37071_defensecomposer_stack_attribution",
-      "2611.35031_layered_input_output_adaptive"
+      "2611.38925_recoverable_unused_act_on_meaning",
+      "2611.36355_ledger_decision_playbook"
     ],
-    "theme": "部件合格 ≠ 链路生效 —— 把旁路 93%+ 与现网约 45% 的差额拆成可修的链路问题；TIDIER 一条约束查两个入口、SRR 单工具重试追平四个 T2I Agent 系统、DefenseComposer 0.0% ASR 只完成 5.0% 良性任务、分层防御固定评测集高估约三倍"
+    "theme": "读懂 ≠ 采纳 ≠ 执行 —— 改写生效要过交付 delivery / 采纳 adherence / 状态对齐 state alignment 三道闸门；SUBTEXT 把 32B rewriter 蒸馏进文本编码器消除 1.64× 延迟、OPSD-Erase 证明生成器塌缩不等于擦除成功、Seeing the Edit 只换输出顺序 AUC 53.1→93.1、DiE-VL 指令表示跨编辑器可调、Recoverable but Unused 揭示 ASR 把失活计成服从、LEDGER 零权重更新降误伤 24.09 点"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
