@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-11-30 | 共 **61** 条
+> 最后回填: 2026-12-01 | 共 **63** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -92,4 +92,6 @@
 | **SEAM-BENCH（反刻板印象编辑评测 / TrailMix）** | [2611.34839](https://arxiv.org/abs/2611.34839) | 2026 arXiv（**MIT + RBC Borealis + NYU**） | **「该改的改了、不该改的没动」双问**：192 个反刻板印象编辑，SD v1.4 EditRate **92.5%** vs LiDAR 90.5%、SDXL **97.8%**；但**内容过滤器拦下的图整条 prompt 从所有方法比较中删除** ⇒ 拦截/拒答样本必须单独成栏并计入体感指标，否则安全率虚高 (NEW) |
 | **JudiBench（四动作判定基准 / JudiAct）** | [2611.28849](https://arxiv.org/abs/2611.28849) | 2026 arXiv（**中国人民大学**） | **二值标签下判据没有分辨率**：20,126 条审计、`allow/warn/review/refuse` 四动作；S2 图像–请求交互 **5.97% → 52.74%** Macro-F1；换规则 context score **70.18% vs 17.71%**；MM-SafetyBench ASR **40.78%→25.30%** ⇒ 判据分辨率须先于阈值校准体检 (NEW) |
 | **Visual Idiosyncrasies（跨模型指纹 / AB 匿名性审计）** | [2611.34843](https://arxiv.org/abs/2611.34843) | 2026 arXiv（**北京大学 + PKU-Wuhan + XS Vision**） | **跨版本 AB 的匿名假设不成立**：四模型 × **16,000** 张图；ResNet-50 四分类 **100.00%**、人类 pairwise **62.61%**、ResNet pairwise **99.99%**、38 纹理特征 MLP **99.76%** ⇒ 同一冻结 prompt 集跨版本差异远大于噪声，配置指纹须补「生成器版本」 (NEW) |
+| **PAPE（中英双语配对编辑定位基准）** | [2611.32242](https://arxiv.org/abs/2611.32242) | 2026 arXiv（**中山大学深圳校区 + 华侨大学 + 深圳理工大学**） | **判据只在异常时有分辨率**：47,747 双语 triplet / 6,500 照片 / **95,494** 编辑图 / 四编辑器；**26/27** 组比较中语义合理的编辑 IoU 更低 ⇒ 报配对 IoU 差而非单一 Overall，I2I 0/0% 须先排除「验收判据读语义合理性代理量」 (NEW) |
+| **ScopeBind（编辑后水印归属 / 正交余项分栏）** | [2611.37040](https://arxiv.org/abs/2611.37040) | 2026 arXiv（**暨南大学网络空间安全学院**） | **多版本回归要报逐样本回归数**：COCO **95.63%→97.50%**、DiffusionDB **86.88%→89.38%**，两处 **0 regressions**；gallery **10,000** 含 transfer / unmarked 误接受条件；paired gain + 95% CI 与强重建子条件 **+34 点**分栏 (NEW) |
 [← 返回文生图目录](../README.md)

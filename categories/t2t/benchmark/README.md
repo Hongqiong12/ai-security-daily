@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-11-30 | 共 **36** 条
+> 最后回填: 2026-12-01 | 共 **38** 条
 
 ## 综述类
 
@@ -57,4 +57,6 @@
 | **Measurement Artifacts（量化评测仪器项审计）** | [2611.32848](https://arxiv.org/abs/2611.32848) | 2026 arXiv（**COMSATS + Middlesex**） | **与量化交互的仪器误差能造出/反转效应**：拒答检测器召回 **33.3%→80.0%**；人工校准 4-bit harmful compliance **+2.6 点** vs detector 记 4.7 点；四种评分协议 **ρ=0.10**（天花板 0.77）；**LLM.int8() 非 batch-invariant**（57–119%）⇒ 量化不劣化验收协议 (NEW) |
 | **Multilingual Decision Models（跨语言阈值校准基准）** | [2611.33307](https://arxiv.org/abs/2611.33307) | 2026 arXiv（**南洋理工 + NUS + VinUniversity**） | **英文校准的 95% 阈值中文 93.1% / 泰米尔 90.0%**：25 模型 × 17 子类 × 14 语言 × 25,626 平行条目；**325/325** pair 掉准确率、**301** 个过度自信上升，`Gap=ΔConf−ΔAcc` 均值 **+1.6**；per-language 温度缩放 ECE 4.1%→2.9% 而准确率不回 ⇒ 阈值须按语言分格 (NEW) |
 | **FORK-World / MT-AgentRisk（披露档攻击基准）** | [2611.33879](https://arxiv.org/abs/2611.33879) | 2026 arXiv（**AWS AI Labs + University of Oregon**） | **拒绝消息本身进评测口径**：FORK-World ASR **78.4%→14.1%**、BU **>85%**；MT-AgentRisk ASR **70.6%→9.1%**、BU **93.1%**；**手写披露规则 ASR 39.3% 反高于静默护栏 30.3%**、FORK 31.1% 且多完成 **9.8** 点 benign tasks ⇒ 报 ASR 必须同报披露档、良性可恢复率与自适应红队轮次 (NEW) |
+| **DefenseComposer（防御栈有序组合基准）** | [2611.37071](https://arxiv.org/abs/2611.37071) | 2026 arXiv（**华中科技大学 + 中国香港理工大学**） | **ASR 必须与良性任务完成率同报**：13 防御 / **66** 有序变体 / **26,222** 轨迹；四栈 **0.0% ASR / 5.0% BU** vs 两栈 **0.4% ASR / 77.5% BU / 0.60× token** ⇒ 只报 ASR 会把链路断裂误读成防护生效；须报执行顺序与 handoff 失效类型 (NEW) |
+| **Layered Input-Output Defense（自适应重问越狱基准）** | [2611.35031](https://arxiv.org/abs/2611.35031) | 2026 arXiv（**UNB + Toronto Metropolitan University**） | **静态/自适应排序会反转**：十次重试下未防御 **34.0%→74.3%**、分层防御 **9.7%→45.0%**；ASR **+8–40 点**、**误拒 +10–18 点**、**664** 条成功攻击 ⇒ 评测口径必须显式写威胁模型（是否允许重试）并同报拒绝率 (NEW) |
 [← 返回文生文目录](../README.md)

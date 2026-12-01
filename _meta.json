@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "paper_counts": {
-    "t2t": 140,
-    "t2i": 178,
+    "t2t": 142,
+    "t2i": 182,
     "agentic": 40,
-    "total": 358
+    "total": 364
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-11-30",
-      "count": 140
+      "date": "2026-12-01",
+      "count": 142
     },
     "t2i-survey": {
-      "date": "2026-11-30",
-      "count": 178
+      "date": "2026-12-01",
+      "count": 182
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-11-30",
-      "version": "v3.23",
-      "total_papers": 358
+      "date": "2026-12-01",
+      "version": "v3.24",
+      "total_papers": 364
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 36,
-      "last_updated": "2026-11-30"
+      "entries": 38,
+      "last_updated": "2026-12-01"
     },
     "t2i_benchmark": {
-      "entries": 61,
-      "last_updated": "2026-11-30"
+      "entries": 63,
+      "last_updated": "2026-12-01"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-11-30",
-    "this_month_count": 14,
+    "latest": "2026-12-01",
+    "this_month_count": 1,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2611.34839_trailmix_adaptive_reward_steering",
-      "2611.28809_radag_reward_adversarial_attention",
-      "2611.28764_cgg_multi_preference_safety",
-      "2611.34843_visual_idiosyncrasies_model_fingerprint",
-      "2611.28849_judiact_four_action_intervention"
+      "2611.35485_tidier_dual_space_repair",
+      "2611.28116_srr_selection_vs_agency",
+      "2611.32242_pape_paired_edit_benchmark",
+      "2611.37040_scopebind_edit_watermark_attribution"
     ],
     "t2t_migration": [
-      "2611.33879_fork_safe_disclosure"
+      "2611.37071_defensecomposer_stack_attribution",
+      "2611.35031_layered_input_output_adaptive"
     ],
-    "theme": "降风险的代价，被记在别的科目 —— 免训练生成过程干预三路径同日到货，CGG 给出「Safety 0.990 而 Realness 0.232」的效用侧硬反例，FORK 证明拒答消息本身是攻击面，模型指纹拆掉 AB 匿名性假设"
+    "theme": "部件合格 ≠ 链路生效 —— 把旁路 93%+ 与现网约 45% 的差额拆成可修的链路问题；TIDIER 一条约束查两个入口、SRR 单工具重试追平四个 T2I Agent 系统、DefenseComposer 0.0% ASR 只完成 5.0% 良性任务、分层防御固定评测集高估约三倍"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
