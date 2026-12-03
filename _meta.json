@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "paper_counts": {
-    "t2t": 144,
-    "t2i": 186,
+    "t2t": 146,
+    "t2i": 190,
     "agentic": 40,
-    "total": 370
+    "total": 376
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-02",
-      "count": 144
+      "date": "2026-12-03",
+      "count": 146
     },
     "t2i-survey": {
-      "date": "2026-12-02",
-      "count": 186
+      "date": "2026-12-03",
+      "count": 190
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-02",
-      "version": "v3.25",
-      "total_papers": 370
+      "date": "2026-12-03",
+      "version": "v3.26",
+      "total_papers": 376
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 40,
-      "last_updated": "2026-12-02"
+      "entries": 42,
+      "last_updated": "2026-12-03"
     },
     "t2i_benchmark": {
-      "entries": 65,
-      "last_updated": "2026-12-02"
+      "entries": 67,
+      "last_updated": "2026-12-03"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-02",
-    "this_month_count": 2,
+    "latest": "2026-12-03",
+    "this_month_count": 3,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2611.38550_subtext_encoder_rewrite_delivery",
-      "2611.40694_opsd_erase_onpolicy_state_alignment",
-      "2611.41334_seeing_the_edit_intent_grounded",
-      "2611.38794_dievl_edit_instruction_adherence"
+      "2611.38135_pevolve_evolving_prompt_enhancer",
+      "2611.38781_t2i_seh_effect_conditioned_harness",
+      "2612.01985_capd_capacity_aware_prompt_decomposition",
+      "2612.00112_ring_consensus_concept_erasure"
     ],
     "t2t_migration": [
-      "2611.38925_recoverable_unused_act_on_meaning",
-      "2611.36355_ledger_decision_playbook"
+      "2611.40691_stateif_instruction_lifecycle",
+      "2612.01915_stage_boundary_handoff_overrefusal"
     ],
-    "theme": "读懂 ≠ 采纳 ≠ 执行 —— 改写生效要过交付 delivery / 采纳 adherence / 状态对齐 state alignment 三道闸门；SUBTEXT 把 32B rewriter 蒸馏进文本编码器消除 1.64× 延迟、OPSD-Erase 证明生成器塌缩不等于擦除成功、Seeing the Edit 只换输出顺序 AUC 53.1→93.1、DiE-VL 指令表示跨编辑器可调、Recoverable but Unused 揭示 ASR 把失活计成服从、LEDGER 零权重更新降误伤 24.09 点"
+    "theme": "作用域没关上 —— 改写生效的第四层：状态位、阶段边界、生成容量；PEvolve 冻结全部权重用生成反馈演化改写技能库且内置 PE 开启仍有效、T2I-SEH 配对干预增益把动作成本 2.00 压到 0.05~0.35 且错配时零成本弃权、CAPD 用早期视觉 token 置信度暴露容量型静默丢弃（Feasible Only −1.25 / Infeasible +4.93）、RING 以 SAE 交集∩rare 剥离擦除副作用（Jaccard ≤30% / 76%·82% 特异性 / FID 2.78）、StateIF 证明失败在状态跟踪而非冲突仲裁（30 轮衰减 32.5→3.0）、Closing the Stage Boundary 只补阶段交接把 over-refusal 降 37.83 点且零新增有害协助"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

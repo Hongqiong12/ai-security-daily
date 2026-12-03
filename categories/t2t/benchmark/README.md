@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-02 | 共 **40** 条
+> 最后回填: 2026-12-03 | 共 **42** 条
 
 ## 综述类
 
@@ -61,4 +61,6 @@
 | **Layered Input-Output Defense（自适应重问越狱基准）** | [2611.35031](https://arxiv.org/abs/2611.35031) | 2026 arXiv（**UNB + Toronto Metropolitan University**） | **静态/自适应排序会反转**：十次重试下未防御 **34.0%→74.3%**、分层防御 **9.7%→45.0%**；ASR **+8–40 点**、**误拒 +10–18 点**、**664** 条成功攻击 ⇒ 评测口径必须显式写威胁模型（是否允许重试）并同报拒绝率 (NEW) |
 | **Recoverable but Unused（跨脚本恢复 vs 行动诊断）** | [2611.38925](https://arxiv.org/abs/2611.38925) | 2026 arXiv（**Independent Researcher**） | **ASR 会把失活计成服从**：12,000 响应仅 **116 条（1.0%）**含具体危害、**64.2%** off-topic；识别 78.5% 却只拒 5%（阿拉伯语 94%）；decode-then-answer 在 15 cell 中 11 个拒答回升、最多关闭 **79%** 差距 ⇒ ASR 须按「恢复成功 / 据以行动 / 具体危害」三栏重打标 (NEW) |
 | **LEDGER（策略条款审计与修复精度基准）** | [2611.36355](https://arxiv.org/abs/2611.36355) | 2026 arXiv（**Google + Purdue University**） | **策略命中不等于判定执行**：HateXplain Macro-F1 **58.88→68.35**、Subgroup Hate-FPR **40.88%→16.79%**；fixes **79** / regressions **37**、Cite **99.6%**；Unfair-ToS **74.89→86.01**、12.0% 默认 COMPLIANT fall-through；LOCK 需 ClauseAcc ≥80% 且 FixPrec ≥80% ⇒ 策略热更新上线前须报修复精度与回归数 (NEW) |
+| **StateIF（指令生命周期多轮状态跟踪基准）** | [2611.40691](https://arxiv.org/abs/2611.40691) | 2026 arXiv（**独立研究者 Lin Yang**） | **单轮指标不能预测多轮读数**：九个公开基准拆成六个多轮（+6.5/+11.1/+14.7）与三个单轮（+6.1/+8.7/+8.6），32B 多轮近两倍；SysBench SSR +24.9 而单轮 ComplexBench 仅 +5.1；SEQUOR 30 轮衰减 base **32.5** → StateIF **3.0** 点，Qwen3-32B 起点 73.5 最高却终点低于两个小模型 ⇒ 长程衰减曲线与起点-终点排序反转须进版本回归看板 (NEW) |
+| **Closing the Stage Boundary（过度拒答 paired resolved/added 基准）** | [2612.01915](https://arxiv.org/abs/2612.01915) | 2026 arXiv（**北京电子科技学院**） | **双向配对记账比边际率更有信息量**：Table I 同时报 `r / a`（解决/新增）与 net reduction，九 model×benchmark 组合全降且 95% paired bootstrap CI 全 >0；六条件消融排除长度与通用措辞解释；**零事件单侧 95% 精确上界 1.49%**、Holm 校正、Wilson / Clopper-Pearson 区间；HarmBench headline agreement 99.50%/99.83% 与哑预测器等价、类级只抓 **1/3** 正例 ⇒ 人工标注 6 周 0 新增下的评测可信度模板 (NEW) |
 [← 返回文生文目录](../README.md)

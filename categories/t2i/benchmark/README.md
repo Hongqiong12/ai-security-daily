@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-02 | 共 **65** 条
+> 最后回填: 2026-12-03 | 共 **67** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -96,4 +96,6 @@
 | **ScopeBind（编辑后水印归属 / 正交余项分栏）** | [2611.37040](https://arxiv.org/abs/2611.37040) | 2026 arXiv（**暨南大学网络空间安全学院**） | **多版本回归要报逐样本回归数**：COCO **95.63%→97.50%**、DiffusionDB **86.88%→89.38%**，两处 **0 regressions**；gallery **10,000** 含 transfer / unmarked 误接受条件；paired gain + 95% CI 与强重建子条件 **+34 点**分栏 (NEW) |
 | **Seeing the Edit（意图接地的四输出编辑判定基准）** | [2611.41334](https://arxiv.org/abs/2611.41334) | 2026 arXiv（**胡志明市理科大学 + 东京大学 + NII + 大连理工 + SOKENDAI**） | **判定顺序决定生效**：253,212 编辑 / 241,681 带验证理由 / 171,142 authentic；RG 先理由后判决 AUC **53.1** vs VB 先 verdict **93.1**（约 40 点）；**撤销编辑后** TruFor 仍 **96.4 AUC** ⇒ 判据读编辑器整图痕迹；unseen intent 一致率 **51.2%** vs 多数类 79.2%、有害编辑 recall **35.7%** ⇒ 须按 intent × harm 分栏并做区域消融 (NEW) |
 | **DiE-VL（编辑指令遵循度评测协议）** | [2611.38794](https://arxiv.org/abs/2611.38794) | 2026 arXiv（**北京大学 + 新加坡国立大学**） | **指令表示可单独验收**：Step1X-Edit / Qwen-Image-Edit 共享 Qwen2.5-VL，EEE clean ~9 → **1.10 / 2.39**（−80.7% / −71.6%）；图像:指令损失 **4:6**、中间层 {8,16,24,28}；单张保护图 584.7 s / 20.6 GiB ⇒ 「原始指令 vs 改写指令优先级」须按层 × 按编辑器配对报告 (NEW) |
+| **T2I-SEH（配对干预增益与错配弃权评测协议）** | [2611.38781](https://arxiv.org/abs/2611.38781) | 2026 arXiv（**南洋理工大学 + 浙江工业大学 + 中国科学院大学**） | **内部代理量与官方分数方向必须同表查**：受控数据集每生成器 360 实例 × 5 生成器 × B∈{1,2,4}；SDXL 单用 PS 内部 ISR **61.15→83.48** 而官方 GenEval 2 **7.97→6.93**；ECHL 动作成本 **2.00→0.05~0.35** 且 TSR/CSR 全涨；CoReBench / DPG-Bench 错配时 **85.67→85.67**、成本 0.002~0.058 ⇒ 「命中但不适用就不执行」须作为一等验收项 (NEW) |
+| **CAPD（长 Prompt 容量可行性四栏消融）** | [2612.01985](https://arxiv.org/abs/2612.01985) | 2026 arXiv（**国科大杭州高等研究院 + 中科院计算机网络信息中心**） | **Overall 增益掩盖一半样本零变化**：Table 4 报 `All / Initially Feasible / Initially Infeasible / Δinf.` 四栏，Full 69.03 / Feasible Only **−1.25** / Random Same-Depth +1.53 / **CAPD +4.93**，Feasible 子集三法 70.29 完全一致；64-token 前缀诊断 5.48% rollout 成本、整体 1.81×；校准集与评测集显式不相交、τ=0.06 ⇒ 分档验收与 threshold staleness 的标准模板 (NEW) |
 [← 返回文生图目录](../README.md)
