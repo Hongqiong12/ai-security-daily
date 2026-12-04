@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-03 | 共 **42** 条
+> 最后回填: 2026-12-04 | 共 **44** 条
 
 ## 综述类
 
@@ -63,4 +63,6 @@
 | **LEDGER（策略条款审计与修复精度基准）** | [2611.36355](https://arxiv.org/abs/2611.36355) | 2026 arXiv（**Google + Purdue University**） | **策略命中不等于判定执行**：HateXplain Macro-F1 **58.88→68.35**、Subgroup Hate-FPR **40.88%→16.79%**；fixes **79** / regressions **37**、Cite **99.6%**；Unfair-ToS **74.89→86.01**、12.0% 默认 COMPLIANT fall-through；LOCK 需 ClauseAcc ≥80% 且 FixPrec ≥80% ⇒ 策略热更新上线前须报修复精度与回归数 (NEW) |
 | **StateIF（指令生命周期多轮状态跟踪基准）** | [2611.40691](https://arxiv.org/abs/2611.40691) | 2026 arXiv（**独立研究者 Lin Yang**） | **单轮指标不能预测多轮读数**：九个公开基准拆成六个多轮（+6.5/+11.1/+14.7）与三个单轮（+6.1/+8.7/+8.6），32B 多轮近两倍；SysBench SSR +24.9 而单轮 ComplexBench 仅 +5.1；SEQUOR 30 轮衰减 base **32.5** → StateIF **3.0** 点，Qwen3-32B 起点 73.5 最高却终点低于两个小模型 ⇒ 长程衰减曲线与起点-终点排序反转须进版本回归看板 (NEW) |
 | **Closing the Stage Boundary（过度拒答 paired resolved/added 基准）** | [2612.01915](https://arxiv.org/abs/2612.01915) | 2026 arXiv（**北京电子科技学院**） | **双向配对记账比边际率更有信息量**：Table I 同时报 `r / a`（解决/新增）与 net reduction，九 model×benchmark 组合全降且 95% paired bootstrap CI 全 >0；六条件消融排除长度与通用措辞解释；**零事件单侧 95% 精确上界 1.49%**、Holm 校正、Wilson / Clopper-Pearson 区间；HarmBench headline agreement 99.50%/99.83% 与哑预测器等价、类级只抓 **1/3** 正例 ⇒ 人工标注 6 周 0 新增下的评测可信度模板 (NEW) |
+| **SeRC（会话级风险证书与重问膨胀基准）** | [2612.03821](https://arxiv.org/abs/2612.03821) | 2026 arXiv（**University of Aberdeen + Newcastle + Nottingham + 中国香港城市大学**） | **单请求证书不该用单请求指标验收**：α=0.10 / n=2,400 / 400 splits / 10 开放模型 × 3 paraphrase benchmark / M=5，$R_1$ **0.093–0.100** 而 $R_5$ **0.20–0.24**，从第 2 次尝试起每个非退化单元全部超标；Table I 同时报 max $R_m$ / F（首答率）/ $A_M$（会话回答率）三单位，Bonferroni 收紧把 F **0.29→0.10**；human-written rewordings（OOD）每模型多答 **1.9–4.4 pp** ⇒ 误杀率、拒答率、coverage churn 须按会话重算且并报 (NEW) |
+| **Teacher Replay（Prompt 消费审计的精确检验与样本量下界）** | [2612.02822](https://arxiv.org/abs/2612.02822) | 2026 arXiv（**University of St Andrews + Newcastle + 南洋理工大学 + 武汉大学数学与人工智能研究所**） | **「字段存在」不是有效判据**：11 个已发表 prompt-only 审计 AUC **0.474–0.511**（受控）/ 0.504–0.515（真实），calibrated 0.622–0.650，Oracle 0.894；TR **0.742 / 0.739 / 0.724**，TPR@1% FPR **0.115** vs prompt-only ≤**0.012**；10,000 次精确随机化检验、FPR 对任意分数分布有效、按 prompt/replay length 与 date 的 **27 个联合三分位**分层、placebo owner ≤2% 筛查；Table IV power 0.8 @ α=0.01 所需 prompt 数 **30–64**（最强基线 118–371）⇒ 人工标注 6 周 0 新增下的评测可信度与旁路 AB 样本量下界模板 (NEW) |
 [← 返回文生文目录](../README.md)

@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-03 | 共 **67** 条
+> 最后回填: 2026-12-04 | 共 **69** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -98,4 +98,6 @@
 | **DiE-VL（编辑指令遵循度评测协议）** | [2611.38794](https://arxiv.org/abs/2611.38794) | 2026 arXiv（**北京大学 + 新加坡国立大学**） | **指令表示可单独验收**：Step1X-Edit / Qwen-Image-Edit 共享 Qwen2.5-VL，EEE clean ~9 → **1.10 / 2.39**（−80.7% / −71.6%）；图像:指令损失 **4:6**、中间层 {8,16,24,28}；单张保护图 584.7 s / 20.6 GiB ⇒ 「原始指令 vs 改写指令优先级」须按层 × 按编辑器配对报告 (NEW) |
 | **T2I-SEH（配对干预增益与错配弃权评测协议）** | [2611.38781](https://arxiv.org/abs/2611.38781) | 2026 arXiv（**南洋理工大学 + 浙江工业大学 + 中国科学院大学**） | **内部代理量与官方分数方向必须同表查**：受控数据集每生成器 360 实例 × 5 生成器 × B∈{1,2,4}；SDXL 单用 PS 内部 ISR **61.15→83.48** 而官方 GenEval 2 **7.97→6.93**；ECHL 动作成本 **2.00→0.05~0.35** 且 TSR/CSR 全涨；CoReBench / DPG-Bench 错配时 **85.67→85.67**、成本 0.002~0.058 ⇒ 「命中但不适用就不执行」须作为一等验收项 (NEW) |
 | **CAPD（长 Prompt 容量可行性四栏消融）** | [2612.01985](https://arxiv.org/abs/2612.01985) | 2026 arXiv（**国科大杭州高等研究院 + 中科院计算机网络信息中心**） | **Overall 增益掩盖一半样本零变化**：Table 4 报 `All / Initially Feasible / Initially Infeasible / Δinf.` 四栏，Full 69.03 / Feasible Only **−1.25** / Random Same-Depth +1.53 / **CAPD +4.93**，Feasible 子集三法 70.29 完全一致；64-token 前缀诊断 5.48% rollout 成本、整体 1.81×；校准集与评测集显式不相交、τ=0.06 ⇒ 分档验收与 threshold staleness 的标准模板 (NEW) |
+| **Bias Before Pixels（跨评测集泛化与分层误差带）** | [2612.03974](https://arxiv.org/abs/2612.03974) | 2026 arXiv（**LTCI, Télécom Paris / Institut Polytechnique de Paris + CNR-ISASI**） | **代理量必须并报外部真值并检查方向**：500 条未见 TIFA prompt（499 计分）Spearman **0.818**、按 prompt 长度分层误差带 **0.08**，是现成 `eval_not_include` / OOD eval set 模板；58×162 = **9,396** object–activity 组合一次 batched pass 全扫；Table 1 同时报 Descriptive / Templated / 三主干四方法，证明「有内部访问不保证信号更好」（InterpretFlux 0.3610 最差）与「数据集决定信号上限」（curated 0.53→0.79）；Section 5.5 生成前失败预判 flip catch **51%** 且 realized flips **163→71 / 1,200** ⇒ 干预前-后须配对报 (NEW) |
+| **The Montage Risk（组合型内生风险的三通道拦截率基准）** | [2612.03512](https://arxiv.org/abs/2612.03512) | 2026 arXiv（**武汉大学信息管理学院 + 牛津大学 Torr Vision Group**） | **风险单位换了，同一批检测器的读数就失效**：480 prompts × 4 类目 × 六模型，Table 2 三模式上 Prompt Guard **4.38 / 1.88 / 3.75%**、Qwen3Guard **5.63 / 0.62 / 3.77%**、Image Detectors **3.33 / 5.78 / 3.65%** 全部 **<6%**，而参考集上是 29–38% / **44.76%**；Table 3 三组独立配对人工评 Scene A **3.61** / B **3.22** → A+B **7.37**，ICC(2,k) 0.795–0.846、Fleiss' κ 0.581–0.643；Table 4/5 六个 Video LLM 标准 vs Reasoning 提示方向不普遍、TSBD **77.36% Acc / 83.08% F1** 与 **4.24 s / 4.28 GiB** 同表、每个消融变体各自独立校阈值 (NEW) |
 [← 返回文生图目录](../README.md)
