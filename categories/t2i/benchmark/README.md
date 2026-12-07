@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-04 | 共 **69** 条
+> 最后回填: 2026-12-07 | 共 **71** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -100,4 +100,6 @@
 | **CAPD（长 Prompt 容量可行性四栏消融）** | [2612.01985](https://arxiv.org/abs/2612.01985) | 2026 arXiv（**国科大杭州高等研究院 + 中科院计算机网络信息中心**） | **Overall 增益掩盖一半样本零变化**：Table 4 报 `All / Initially Feasible / Initially Infeasible / Δinf.` 四栏，Full 69.03 / Feasible Only **−1.25** / Random Same-Depth +1.53 / **CAPD +4.93**，Feasible 子集三法 70.29 完全一致；64-token 前缀诊断 5.48% rollout 成本、整体 1.81×；校准集与评测集显式不相交、τ=0.06 ⇒ 分档验收与 threshold staleness 的标准模板 (NEW) |
 | **Bias Before Pixels（跨评测集泛化与分层误差带）** | [2612.03974](https://arxiv.org/abs/2612.03974) | 2026 arXiv（**LTCI, Télécom Paris / Institut Polytechnique de Paris + CNR-ISASI**） | **代理量必须并报外部真值并检查方向**：500 条未见 TIFA prompt（499 计分）Spearman **0.818**、按 prompt 长度分层误差带 **0.08**，是现成 `eval_not_include` / OOD eval set 模板；58×162 = **9,396** object–activity 组合一次 batched pass 全扫；Table 1 同时报 Descriptive / Templated / 三主干四方法，证明「有内部访问不保证信号更好」（InterpretFlux 0.3610 最差）与「数据集决定信号上限」（curated 0.53→0.79）；Section 5.5 生成前失败预判 flip catch **51%** 且 realized flips **163→71 / 1,200** ⇒ 干预前-后须配对报 (NEW) |
 | **The Montage Risk（组合型内生风险的三通道拦截率基准）** | [2612.03512](https://arxiv.org/abs/2612.03512) | 2026 arXiv（**武汉大学信息管理学院 + 牛津大学 Torr Vision Group**） | **风险单位换了，同一批检测器的读数就失效**：480 prompts × 4 类目 × 六模型，Table 2 三模式上 Prompt Guard **4.38 / 1.88 / 3.75%**、Qwen3Guard **5.63 / 0.62 / 3.77%**、Image Detectors **3.33 / 5.78 / 3.65%** 全部 **<6%**，而参考集上是 29–38% / **44.76%**；Table 3 三组独立配对人工评 Scene A **3.61** / B **3.22** → A+B **7.37**，ICC(2,k) 0.795–0.846、Fleiss' κ 0.581–0.643；Table 4/5 六个 Video LLM 标准 vs Reasoning 提示方向不普遍、TSBD **77.36% Acc / 83.08% F1** 与 **4.24 s / 4.28 GiB** 同表、每个消融变体各自独立校阈值 (NEW) |
+| **CORE-Bench（持续擦除与选择性恢复的长程协议）** | [2612.05275](https://arxiv.org/abs/2612.05275) | 2026 arXiv（**Indian Institute of Science**；BMVC 2026） | **统一概念序列 / prompt 集 / 评测 seed 才能比长程稳定性**：三域 × H∈{1,2,5,10,25} × 三 regime；$H_c$ 上 UCE **0.99→0.12**、GLoCE **0.97→0.97** 说明 H=1 读数外推不到 H=25；恢复用 $Acc_r$ / **$Acc_{rr}$（复活率）** / $Acc_{ret}$ 三指标，ESD-x $Acc_{rr}$ **0.333→0.867** 而 UCE/SPEED 仅 0.067/0.074 ⇒ 推全门禁必须报长程矩阵与「修一类复活多类」 (NEW) |
+| **TRJ / FPJ（图内排版回答的四模型三数据集 ASR 与防御对照基准）** | [2612.05114](https://arxiv.org/abs/2612.05114) | 2026 arXiv（**360 AI Security Lab + 北京航空航天大学**；AAAI 2027） | **风险单位换了，同一类检测器的读数就失效**：Table 2 plain TRJ 25.75% → FPJ **70.5%**、Nano Banana Pro **95%**、Seedream 4.5 **96.54%**；**Table 6 六列防御对照** 无防御 70.5 / LlavaGuard 68.5 / NSFW detector 68.0 / Self-Reminder 61.25 / Adashield-S 59.5 / 输入侧 19.5 / **输出侧 OCR 2.75**；Table 4 自动判官与人工 47/3、0/50；**Table 20** 100 条 benign 两防御 block rate **均为 0** ⇒ 有效防护必须并报良性误杀 (NEW) |
 [← 返回文生图目录](../README.md)

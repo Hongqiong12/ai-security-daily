@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-04 | 共 **44** 条
+> 最后回填: 2026-12-07 | 共 **46** 条
 
 ## 综述类
 
@@ -65,4 +65,6 @@
 | **Closing the Stage Boundary（过度拒答 paired resolved/added 基准）** | [2612.01915](https://arxiv.org/abs/2612.01915) | 2026 arXiv（**北京电子科技学院**） | **双向配对记账比边际率更有信息量**：Table I 同时报 `r / a`（解决/新增）与 net reduction，九 model×benchmark 组合全降且 95% paired bootstrap CI 全 >0；六条件消融排除长度与通用措辞解释；**零事件单侧 95% 精确上界 1.49%**、Holm 校正、Wilson / Clopper-Pearson 区间；HarmBench headline agreement 99.50%/99.83% 与哑预测器等价、类级只抓 **1/3** 正例 ⇒ 人工标注 6 周 0 新增下的评测可信度模板 (NEW) |
 | **SeRC（会话级风险证书与重问膨胀基准）** | [2612.03821](https://arxiv.org/abs/2612.03821) | 2026 arXiv（**University of Aberdeen + Newcastle + Nottingham + 中国香港城市大学**） | **单请求证书不该用单请求指标验收**：α=0.10 / n=2,400 / 400 splits / 10 开放模型 × 3 paraphrase benchmark / M=5，$R_1$ **0.093–0.100** 而 $R_5$ **0.20–0.24**，从第 2 次尝试起每个非退化单元全部超标；Table I 同时报 max $R_m$ / F（首答率）/ $A_M$（会话回答率）三单位，Bonferroni 收紧把 F **0.29→0.10**；human-written rewordings（OOD）每模型多答 **1.9–4.4 pp** ⇒ 误杀率、拒答率、coverage churn 须按会话重算且并报 (NEW) |
 | **Teacher Replay（Prompt 消费审计的精确检验与样本量下界）** | [2612.02822](https://arxiv.org/abs/2612.02822) | 2026 arXiv（**University of St Andrews + Newcastle + 南洋理工大学 + 武汉大学数学与人工智能研究所**） | **「字段存在」不是有效判据**：11 个已发表 prompt-only 审计 AUC **0.474–0.511**（受控）/ 0.504–0.515（真实），calibrated 0.622–0.650，Oracle 0.894；TR **0.742 / 0.739 / 0.724**，TPR@1% FPR **0.115** vs prompt-only ≤**0.012**；10,000 次精确随机化检验、FPR 对任意分数分布有效、按 prompt/replay length 与 date 的 **27 个联合三分位**分层、placebo owner ≤2% 筛查；Table IV power 0.8 @ α=0.01 所需 prompt 数 **30–64**（最强基线 118–371）⇒ 人工标注 6 周 0 新增下的评测可信度与旁路 AB 样本量下界模板 (NEW) |
+| **What Does the Success Rate Hide（claims register 与缺陷分类下的评测可信度）** | [2612.02930](https://arxiv.org/abs/2612.02930) | 2026 arXiv（**Forall Labs**） | **分数只在产出它的协议健全时才是结论**：17 个 bug（6 在 serving stack）全部不抛错、只产 plausible score；修复后 **10 条 headline findings 反转**；按 scene 443:135（$p=3\times10^{-39}$）vs 按 configuration 16:23（**p=0.34**）；privileged 26.5% → sensor **2.8%**；六类 settings 下 pooled rate 至多 1 点却可移动 3/10 程序、10 程序 sign test 无法证明 setting 无害。交付 failing programs + verified minimal repairs + defect taxonomy + **claims register** ⇒ 评测集构成变化、未改动基线噪声带、diff 级泄漏与推全门禁的公开模板 (NEW) |
+| **What Gets Lost in the Mix（17 混合池 × 3 模型的 per-language 体检）** | [2612.02865](https://arxiv.org/abs/2612.02865) | 2026 arXiv（**MBZUAI + Concordia + Mila**） | **AUC 与 accuracy 必须并报**：English→blended probe **AUC 0.92–1.00** 而末层 accuracy **0.78 / 0.5–0.57**，Blended→blended 0.93–0.98；有害-无害分离 **Cohen's d 5.0–5.7 → 1.8–2.2**、低资源 sw-yo-ig-zu 2.5→0.1；按语言资源水平分 high(6)/medium(3)/one-per-level(3)/low(5) 并报 ρ=−0.76 至 −0.93；`mix_to_en` vs `mix_to_mix` 两响应语言设置下 harmful compliance **29.9%→62.7%**、无害 over-refusal **26–39%** ⇒ per-language 阈值必须重标定且不得只看聚合 AUROC (NEW) |
 [← 返回文生文目录](../README.md)

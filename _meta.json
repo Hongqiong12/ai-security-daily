@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-04",
+  "last_updated": "2026-12-07",
   "paper_counts": {
-    "t2t": 148,
-    "t2i": 194,
+    "t2t": 150,
+    "t2i": 198,
     "agentic": 40,
-    "total": 382
+    "total": 388
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-04",
-      "count": 148
+      "date": "2026-12-07",
+      "count": 150
     },
     "t2i-survey": {
-      "date": "2026-12-04",
-      "count": 194
+      "date": "2026-12-07",
+      "count": 198
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-04",
-      "version": "v3.27",
-      "total_papers": 382
+      "date": "2026-12-07",
+      "version": "v3.28",
+      "total_papers": 388
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 44,
-      "last_updated": "2026-12-04"
+      "entries": 46,
+      "last_updated": "2026-12-07"
     },
     "t2i_benchmark": {
-      "entries": 69,
-      "last_updated": "2026-12-04"
+      "entries": 71,
+      "last_updated": "2026-12-07"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-04",
-    "this_month_count": 4,
+    "latest": "2026-12-07",
+    "this_month_count": 5,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.03810_twice_watermark_cloaking_generative_editing",
-      "2612.03974_bias_before_pixels_t2i_prompt_surrogate",
-      "2612.02745_visual_feature_unlearning_diffusion",
-      "2612.03512_montage_risk_t2v_semantic_harms"
+      "2612.05114_typographic_response_jailbreak_editing",
+      "2612.05807_lens_more_unified_generation_editing",
+      "2612.05275_core_bench_continual_erasure_restoration",
+      "2612.05397_native_evasion_not_removal_latent_watermark"
     ],
     "t2t_migration": [
-      "2612.03821_src_session_level_risk_control",
-      "2612.02822_teacher_replay_prompt_use_audit"
+      "2612.02930_what_success_rate_hides_pipeline_bugs",
+      "2612.02865_what_gets_lost_in_the_mix_multilingual"
     ],
-    "theme": "一个证书只保它自己那一格 —— 验收单位没兜住；SeRC 单请求 conformal 证书在改述重问后 R1 0.093–0.100 → R5 0.20–0.24 膨胀 2–3 倍、Teacher Replay 11 个 prompt-only 审计 AUC 0.474–0.518 近随机而复现隐藏步骤后达 0.742 ⇒ 链路生效必须靠行为审计而非字段存在性；Montage Risk 局部 3.61/3.22 拼成 7.37 而文本/帧检测器全部 <6% ⇒ 加严输入改写在组合型内生风险上结构性够不到；Bias Before Pixels 单次前向从 prompt 预测出图分布 0.8348 vs 0.5273 并生成前预判干预失败（flips 163→71）；What/Where/How 排除 happy 后 smiling 只剩 32% capture 给风险锚点外科替换几何级第二反证；TWICE Table 3 削弱其一检查其二给组合层生效公开模板"
+    "theme": "一个判据只查它自己那一条通路 —— 生效性要按通路重测；TRJ Table 6 输入过滤 68.5 与 NSFW 图审 68.0 对无防御 70.5 仅降 2–2.5pp 而输出侧 OCR+文本安全到 2.75 且 100 条良性 0 拦截 ⇒ 加严输入改写在图内文字语义型内生风险上结构性够不到；Native Evasion 恢复测试在 Imprint 已清除的 127 张里重检出 41 张、对齐后 NFPA 106/128，Table 4 逐通路消融 ⇒ 过了原生判据不等于生效；Lens-MoRE 双通路梯度冲突比 MoE 0.13–0.28 vs Dense 0.44–0.50 且 Text+Image 路由让 GEdit 8.21→8.55，表注把 safety filtering 失败排除在均值外；CORE-Bench UCE Hc 0.99→0.12 @H=25 且 ESD-x 恢复使 Acc_rr 0.333→0.867 给版本级全域退化与权重外热更新门禁；What Does the Success Rate Hide 17 个 pipeline bug（6 个在 serving stack）使 10 条 headline findings 反转，443:135 scenes p=3e-39 而 16:23 configs p=0.34 ⇒ 先归因不定排期下先做 Case 排查；What Gets Lost in the Mix AUC 0.92–1.00 而 accuracy 0.5–0.78、Cohen's d ≈5.5→2 给 per-language temperature scaling 只修校准不回准确率的机制解释"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
