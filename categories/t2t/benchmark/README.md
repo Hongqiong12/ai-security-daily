@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-07 | 共 **46** 条
+> 最后回填: 2026-12-08 | 共 **48** 条
 
 ## 综述类
 
@@ -67,4 +67,6 @@
 | **Teacher Replay（Prompt 消费审计的精确检验与样本量下界）** | [2612.02822](https://arxiv.org/abs/2612.02822) | 2026 arXiv（**University of St Andrews + Newcastle + 南洋理工大学 + 武汉大学数学与人工智能研究所**） | **「字段存在」不是有效判据**：11 个已发表 prompt-only 审计 AUC **0.474–0.511**（受控）/ 0.504–0.515（真实），calibrated 0.622–0.650，Oracle 0.894；TR **0.742 / 0.739 / 0.724**，TPR@1% FPR **0.115** vs prompt-only ≤**0.012**；10,000 次精确随机化检验、FPR 对任意分数分布有效、按 prompt/replay length 与 date 的 **27 个联合三分位**分层、placebo owner ≤2% 筛查；Table IV power 0.8 @ α=0.01 所需 prompt 数 **30–64**（最强基线 118–371）⇒ 人工标注 6 周 0 新增下的评测可信度与旁路 AB 样本量下界模板 (NEW) |
 | **What Does the Success Rate Hide（claims register 与缺陷分类下的评测可信度）** | [2612.02930](https://arxiv.org/abs/2612.02930) | 2026 arXiv（**Forall Labs**） | **分数只在产出它的协议健全时才是结论**：17 个 bug（6 在 serving stack）全部不抛错、只产 plausible score；修复后 **10 条 headline findings 反转**；按 scene 443:135（$p=3\times10^{-39}$）vs 按 configuration 16:23（**p=0.34**）；privileged 26.5% → sensor **2.8%**；六类 settings 下 pooled rate 至多 1 点却可移动 3/10 程序、10 程序 sign test 无法证明 setting 无害。交付 failing programs + verified minimal repairs + defect taxonomy + **claims register** ⇒ 评测集构成变化、未改动基线噪声带、diff 级泄漏与推全门禁的公开模板 (NEW) |
 | **What Gets Lost in the Mix（17 混合池 × 3 模型的 per-language 体检）** | [2612.02865](https://arxiv.org/abs/2612.02865) | 2026 arXiv（**MBZUAI + Concordia + Mila**） | **AUC 与 accuracy 必须并报**：English→blended probe **AUC 0.92–1.00** 而末层 accuracy **0.78 / 0.5–0.57**，Blended→blended 0.93–0.98；有害-无害分离 **Cohen's d 5.0–5.7 → 1.8–2.2**、低资源 sw-yo-ig-zu 2.5→0.1；按语言资源水平分 high(6)/medium(3)/one-per-level(3)/low(5) 并报 ρ=−0.76 至 −0.93；`mix_to_en` vs `mix_to_mix` 两响应语言设置下 harmful compliance **29.9%→62.7%**、无害 over-refusal **26–39%** ⇒ per-language 阈值必须重标定且不得只看聚合 AUROC (NEW) |
+| **ATA（四语言 macro-average 与 screening/confirmation 分离的 per-language 体检）** | [2612.07023](https://arxiv.org/abs/2612.07023) | 2026 arXiv（**Innopolis + MWS AI + 爱丁堡**） | **ASR / ORR / MMMLU / English switch 四列并报**：Qwen3.5 MSD ASR 1.0% 却 ORR **17.2%**、switch **27.8%**，ATA 1.1% / 10.4% / 0.0；H = 调和平均(100−ASR,100−ORR) 单独成列；阈值 screening 选、disjoint confirmation 验证（700+700 / 940+940；Indic 1,200/1,800）、每 backbone 16/19/18；同源翻译共享标签且同 split、排除与 IndicSafe 精确匹配 ⇒ per-language 校准体检、diff 级泄漏与 eval_not_include 的公开口径 (NEW) |
+| **Rewriting Can Delete but Not Restore（6,660 条 claim × 5 verifier 的方向账评测）** | [2612.06430](https://arxiv.org/abs/2612.06430) | 2026 arXiv（**Thoughtworks AI Labs**） | **禁止只报 pooled accuracy**：after-defense oracle 下 Table 1 Verifier A 23.5 / 30.3 / 35.3 / **40.0**，但 Sabotage **80.4→46.4** 而 evasion 在 C/D/E **上升**；simplification 少放过 9.6 点假 claim（95% CI [7.5,11.6]）却 accuracy 更低；Table F3 无攻击 clean false claims 判 Supported **+8.6–9.0 点**；raw counts 与 valid count（§3.4）口径一换结论局部反转，Table E3 给显著性（C: p=0.24）⇒ 分层/分批次重算、构成恒定子集与未改动基线噪声带的现成模板 (NEW) |
 [← 返回文生文目录](../README.md)

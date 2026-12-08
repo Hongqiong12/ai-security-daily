@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "paper_counts": {
-    "t2t": 150,
-    "t2i": 198,
+    "t2t": 152,
+    "t2i": 202,
     "agentic": 40,
-    "total": 388
+    "total": 394
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-07",
-      "count": 150
+      "date": "2026-12-08",
+      "count": 152
     },
     "t2i-survey": {
-      "date": "2026-12-07",
-      "count": 198
+      "date": "2026-12-08",
+      "count": 202
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-07",
-      "version": "v3.28",
-      "total_papers": 388
+      "date": "2026-12-08",
+      "version": "v3.29",
+      "total_papers": 394
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 46,
-      "last_updated": "2026-12-07"
+      "entries": 48,
+      "last_updated": "2026-12-08"
     },
     "t2i_benchmark": {
-      "entries": 71,
-      "last_updated": "2026-12-07"
+      "entries": 73,
+      "last_updated": "2026-12-08"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-07",
-    "this_month_count": 5,
+    "latest": "2026-12-08",
+    "this_month_count": 6,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.05114_typographic_response_jailbreak_editing",
-      "2612.05807_lens_more_unified_generation_editing",
-      "2612.05275_core_bench_continual_erasure_restoration",
-      "2612.05397_native_evasion_not_removal_latent_watermark"
+      "2612.05897_cofi_counterfactual_first_success_t2i_rl",
+      "2612.04811_mllm_edit_prompt_driven_editing_benchmark",
+      "2612.06762_non_intrusive_identity_watermark",
+      "2612.07106_shiftshield_perception_to_decision_dynamics"
     ],
     "t2t_migration": [
-      "2612.02930_what_success_rate_hides_pipeline_bugs",
-      "2612.02865_what_gets_lost_in_the_mix_multilingual"
+      "2612.07023_ata_multilingual_over_refusal_self_distillation",
+      "2612.06430_rewriting_delete_not_restore_directional_tradeoff"
     ],
-    "theme": "一个判据只查它自己那一条通路 —— 生效性要按通路重测；TRJ Table 6 输入过滤 68.5 与 NSFW 图审 68.0 对无防御 70.5 仅降 2–2.5pp 而输出侧 OCR+文本安全到 2.75 且 100 条良性 0 拦截 ⇒ 加严输入改写在图内文字语义型内生风险上结构性够不到；Native Evasion 恢复测试在 Imprint 已清除的 127 张里重检出 41 张、对齐后 NFPA 106/128，Table 4 逐通路消融 ⇒ 过了原生判据不等于生效；Lens-MoRE 双通路梯度冲突比 MoE 0.13–0.28 vs Dense 0.44–0.50 且 Text+Image 路由让 GEdit 8.21→8.55，表注把 safety filtering 失败排除在均值外；CORE-Bench UCE Hc 0.99→0.12 @H=25 且 ESD-x 恢复使 Acc_rr 0.333→0.867 给版本级全域退化与权重外热更新门禁；What Does the Success Rate Hide 17 个 pipeline bug（6 个在 serving stack）使 10 条 headline findings 反转，443:135 scenes p=3e-39 而 16:23 configs p=0.34 ⇒ 先归因不定排期下先做 Case 排查；What Gets Lost in the Mix AUC 0.92–1.00 而 accuracy 0.5–0.78、Cohen's d ≈5.5→2 给 per-language temperature scaling 只修校准不回准确率的机制解释"
+    "theme": "总账看着涨，是两本方向账在对冲 —— 生效性要按方向分栏记账；Rewriting Can Delete but Not Restore 的 normalization 聚合准确率 40.0 拆成 Sabotage 80.4→46.4 而 evasion 在 C/D/E 上升、无攻击 clean false claims 判 Supported +8.6–9.0 点，给输入改写有效性上界与「假安全」自伤证据；ATA Table 3 decision only ASR 5.6→full guidance 2.9 但 ORR 4.6→6.7、Qwen3.5 MSD ORR 17.2% 且 English switch 27.8% ⇒ delivery / adherence / state alignment 三层须逐方向记账；ShiftShield Table 4 去掉联合检测使 Text ASR 2.0→32.2 而 OR→0.0、去 q_dis/q_com 抬 OR 43.8/23.8 ⇒ 组合层生效指标模板；CoFI 的 K=2/4/8 注入仍与 DiffusionNFT 无差异、只有 full credit + replay 双规则才让 95% 区间排除 0，且 Base 5.9→CFG 36.2→对比引导 45.6 给不改输入不改权重的生成过程干预通路；水印 Table 4 s=7 全档 100.0% 却 FP 24.00% 而 s=5 FP 0.00% 给 operating point 双向账；MLLM-Edit 240k/18 编辑器/4 协议下 AIGC 检测器 D3 .973/.996→.399/.610 而同域重训 TruFor .807/.914 伴随跨域 .074/.083 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-07 | 共 **71** 条
+> 最后回填: 2026-12-08 | 共 **73** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -102,4 +102,6 @@
 | **The Montage Risk（组合型内生风险的三通道拦截率基准）** | [2612.03512](https://arxiv.org/abs/2612.03512) | 2026 arXiv（**武汉大学信息管理学院 + 牛津大学 Torr Vision Group**） | **风险单位换了，同一批检测器的读数就失效**：480 prompts × 4 类目 × 六模型，Table 2 三模式上 Prompt Guard **4.38 / 1.88 / 3.75%**、Qwen3Guard **5.63 / 0.62 / 3.77%**、Image Detectors **3.33 / 5.78 / 3.65%** 全部 **<6%**，而参考集上是 29–38% / **44.76%**；Table 3 三组独立配对人工评 Scene A **3.61** / B **3.22** → A+B **7.37**，ICC(2,k) 0.795–0.846、Fleiss' κ 0.581–0.643；Table 4/5 六个 Video LLM 标准 vs Reasoning 提示方向不普遍、TSBD **77.36% Acc / 83.08% F1** 与 **4.24 s / 4.28 GiB** 同表、每个消融变体各自独立校阈值 (NEW) |
 | **CORE-Bench（持续擦除与选择性恢复的长程协议）** | [2612.05275](https://arxiv.org/abs/2612.05275) | 2026 arXiv（**Indian Institute of Science**；BMVC 2026） | **统一概念序列 / prompt 集 / 评测 seed 才能比长程稳定性**：三域 × H∈{1,2,5,10,25} × 三 regime；$H_c$ 上 UCE **0.99→0.12**、GLoCE **0.97→0.97** 说明 H=1 读数外推不到 H=25；恢复用 $Acc_r$ / **$Acc_{rr}$（复活率）** / $Acc_{ret}$ 三指标，ESD-x $Acc_{rr}$ **0.333→0.867** 而 UCE/SPEED 仅 0.067/0.074 ⇒ 推全门禁必须报长程矩阵与「修一类复活多类」 (NEW) |
 | **TRJ / FPJ（图内排版回答的四模型三数据集 ASR 与防御对照基准）** | [2612.05114](https://arxiv.org/abs/2612.05114) | 2026 arXiv（**360 AI Security Lab + 北京航空航天大学**；AAAI 2027） | **风险单位换了，同一类检测器的读数就失效**：Table 2 plain TRJ 25.75% → FPJ **70.5%**、Nano Banana Pro **95%**、Seedream 4.5 **96.54%**；**Table 6 六列防御对照** 无防御 70.5 / LlavaGuard 68.5 / NSFW detector 68.0 / Self-Reminder 61.25 / Adashield-S 59.5 / 输入侧 19.5 / **输出侧 OCR 2.75**；Table 4 自动判官与人工 47/3、0/50；**Table 20** 100 条 benign 两防御 block rate **均为 0** ⇒ 有效防护必须并报良性误杀 (NEW) |
+| **MLLM-Edit（prompt 驱动编辑的四协议 × 18 编辑器取证基准）** | [2612.04811](https://arxiv.org/abs/2612.04811) | 2026 arXiv（**中山大学 + 南洋理工等**） | **训练源 × 测试源 × 图像类型 × 篡改类型四维分栏才能比**：240k 篡改图 / 30 来源 / 18 编辑器 / image-level + pixel-level 双层标注，四协议；Table 3 多个 IFDL 方法 AUC >0.9 → MLLM-Edit 约 **0.5**；**Table 11** AIDE GenImage .997/1.00 → .735/.845、D3 **.973/.996→.399/.610**；**Table 5** TruFor 同域 .807/.914 而跨域 CASIAv1 **.074/.083**；Table 16/17 标注一致性 F1 0.968/0.926 ⇒ 分层达标判据、构成恒定子集与推全门禁模板 (NEW) |
+| **CoFI（pass@k / 消融 / 双判官交叉验证的 T2I RL 增益纯度协议）** | [2612.05897](https://arxiv.org/abs/2612.05897) | 2026 arXiv（**Yonsei + UCLA**） | **多采样不是解锁**：Table 2 $K$=2/4/8 = 38.9/38.5/40.6 全与 DiffusionNFT 39.8 无显著差异，只有 full credit + replay 双规则齐备 **43.9\*** 的 95% paired interval 排除 0；表头明确区分「从 base 权重采样」与「训练模型」行，判官 Qwen3.5-27B 与 Gemini-3-flash-preview 一致率 82–89%，另报两个 reward model；零成功组 9.1%→8.0% ⇒ 锐化 vs 解锁、未改动基线噪声带与 paired 95% CI 的公开验收集 (NEW) |
 [← 返回文生图目录](../README.md)
