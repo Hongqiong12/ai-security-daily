@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "paper_counts": {
-    "t2t": 152,
-    "t2i": 202,
+    "t2t": 154,
+    "t2i": 206,
     "agentic": 40,
-    "total": 394
+    "total": 400
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-08",
-      "count": 152
+      "date": "2026-12-09",
+      "count": 154
     },
     "t2i-survey": {
-      "date": "2026-12-08",
-      "count": 202
+      "date": "2026-12-09",
+      "count": 206
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-08",
-      "version": "v3.29",
-      "total_papers": 394
+      "date": "2026-12-09",
+      "version": "v3.30",
+      "total_papers": 400
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 48,
-      "last_updated": "2026-12-08"
+      "entries": 50,
+      "last_updated": "2026-12-09"
     },
     "t2i_benchmark": {
-      "entries": 73,
-      "last_updated": "2026-12-08"
+      "entries": 75,
+      "last_updated": "2026-12-09"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-08",
-    "this_month_count": 6,
+    "latest": "2026-12-09",
+    "this_month_count": 7,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.05897_cofi_counterfactual_first_success_t2i_rl",
-      "2612.04811_mllm_edit_prompt_driven_editing_benchmark",
-      "2612.06762_non_intrusive_identity_watermark",
-      "2612.07106_shiftshield_perception_to_decision_dynamics"
+      "2612.11292_safegrad_severity_graded_t2i_benchmark",
+      "2612.10820_safesg_detect_late_repair_early",
+      "2612.09894_sculpt_spatially_constrained_safe_generation",
+      "2612.10653_trace_training_free_activation_steered_erasure"
     ],
     "t2t_migration": [
-      "2612.07023_ata_multilingual_over_refusal_self_distillation",
-      "2612.06430_rewriting_delete_not_restore_directional_tradeoff"
+      "2612.08332_deployed_rai_policy_decision_layer_calibration",
+      "2612.11496_culture_dependent_refusal_disparities_lvlm"
     ],
-    "theme": "总账看着涨，是两本方向账在对冲 —— 生效性要按方向分栏记账；Rewriting Can Delete but Not Restore 的 normalization 聚合准确率 40.0 拆成 Sabotage 80.4→46.4 而 evasion 在 C/D/E 上升、无攻击 clean false claims 判 Supported +8.6–9.0 点，给输入改写有效性上界与「假安全」自伤证据；ATA Table 3 decision only ASR 5.6→full guidance 2.9 但 ORR 4.6→6.7、Qwen3.5 MSD ORR 17.2% 且 English switch 27.8% ⇒ delivery / adherence / state alignment 三层须逐方向记账；ShiftShield Table 4 去掉联合检测使 Text ASR 2.0→32.2 而 OR→0.0、去 q_dis/q_com 抬 OR 43.8/23.8 ⇒ 组合层生效指标模板；CoFI 的 K=2/4/8 注入仍与 DiffusionNFT 无差异、只有 full credit + replay 双规则才让 95% 区间排除 0，且 Base 5.9→CFG 36.2→对比引导 45.6 给不改输入不改权重的生成过程干预通路；水印 Table 4 s=7 全档 100.0% 却 FP 24.00% 而 s=5 FP 0.00% 给 operating point 双向账；MLLM-Edit 240k/18 编辑器/4 协议下 AIGC 检测器 D3 .973/.996→.399/.610 而同域重训 TruFor .807/.914 伴随跨域 .074/.083 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "危险刻在第几级、修在哪一格、由谁拍板 —— 生效性要有刻度、有责任格、有决策层；SafeGrad 以 1,026 阶梯 / 11 类目 / L0–L3 证明二值校准让 HGR 1.7→65.8% 且最陡 +28.0pp 在 L1→L2、六过滤器严重度敏感度仅 +0.055~+0.184 而阶梯微调后 +0.952 与 FBR 0.022、MACE ORR 34.2%，给 ordinal calibration 与改写强度分级实体表；SafeSG 以 When the words are not enough 的纯文本 15/5/7 vs 场景图 5/0/3、rewind 156 vs rewrite 205、Table 8 同指令换目标格 45/33 vs 98/95、edited description 只被部分遵循，给输入改写有效性上界与 instruction adherence 的因果证据；SCULPT 以 F only 在 I2P 14.3 → F+SCULPT 2.9 与 P4D 减半给输入改写-出图风险责任边界；TRACE 以 I2P 9.21→1.00% 且 w/o gate FID-Real 157.71 塌缩、1.64% 开销给权重冻结通路；Manulife+Slalom 已部署策略决策层以 detection↔decisioning 分离、178 配置、macro-F1 0.4150→0.8920、216/300 out-of-scope refusal 与 367 timeouts + 37 HTTP 500 给链路超时与决策层消费归因；Thoughtworks 以 17.2 million 生成、scene only retention 0.96、No prefix retention 0.47 与公平性指令 null 组误杀 0.409→0.486 给用户体感与视觉语义载体归因 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

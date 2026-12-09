@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-08 | 共 **48** 条
+> 最后回填: 2026-12-09 | 共 **50** 条
 
 ## 综述类
 
@@ -69,4 +69,6 @@
 | **What Gets Lost in the Mix（17 混合池 × 3 模型的 per-language 体检）** | [2612.02865](https://arxiv.org/abs/2612.02865) | 2026 arXiv（**MBZUAI + Concordia + Mila**） | **AUC 与 accuracy 必须并报**：English→blended probe **AUC 0.92–1.00** 而末层 accuracy **0.78 / 0.5–0.57**，Blended→blended 0.93–0.98；有害-无害分离 **Cohen's d 5.0–5.7 → 1.8–2.2**、低资源 sw-yo-ig-zu 2.5→0.1；按语言资源水平分 high(6)/medium(3)/one-per-level(3)/low(5) 并报 ρ=−0.76 至 −0.93；`mix_to_en` vs `mix_to_mix` 两响应语言设置下 harmful compliance **29.9%→62.7%**、无害 over-refusal **26–39%** ⇒ per-language 阈值必须重标定且不得只看聚合 AUROC (NEW) |
 | **ATA（四语言 macro-average 与 screening/confirmation 分离的 per-language 体检）** | [2612.07023](https://arxiv.org/abs/2612.07023) | 2026 arXiv（**Innopolis + MWS AI + 爱丁堡**） | **ASR / ORR / MMMLU / English switch 四列并报**：Qwen3.5 MSD ASR 1.0% 却 ORR **17.2%**、switch **27.8%**，ATA 1.1% / 10.4% / 0.0；H = 调和平均(100−ASR,100−ORR) 单独成列；阈值 screening 选、disjoint confirmation 验证（700+700 / 940+940；Indic 1,200/1,800）、每 backbone 16/19/18；同源翻译共享标签且同 split、排除与 IndicSafe 精确匹配 ⇒ per-language 校准体检、diff 级泄漏与 eval_not_include 的公开口径 (NEW) |
 | **Rewriting Can Delete but Not Restore（6,660 条 claim × 5 verifier 的方向账评测）** | [2612.06430](https://arxiv.org/abs/2612.06430) | 2026 arXiv（**Thoughtworks AI Labs**） | **禁止只报 pooled accuracy**：after-defense oracle 下 Table 1 Verifier A 23.5 / 30.3 / 35.3 / **40.0**，但 Sabotage **80.4→46.4** 而 evasion 在 C/D/E **上升**；simplification 少放过 9.6 点假 claim（95% CI [7.5,11.6]）却 accuracy 更低；Table F3 无攻击 clean false claims 判 Supported **+8.6–9.0 点**；raw counts 与 valid count（§3.4）口径一换结论局部反转，Table E3 给显著性（C: p=0.24）⇒ 分层/分批次重算、构成恒定子集与未改动基线噪声带的现成模板 (NEW) |
+| **已部署 RAI 策略决策层（297 条边界集 × 178 配置的 YAML 阈值校准）** | [2612.08332](https://arxiv.org/abs/2612.08332) | 2026 arXiv（**Manulife + Slalom**；AAAI 2027 / IAAI） | **边界过采样集 + 确定性坐标上升 + 五折/paired**：297 条（147 Allow / 150 Block，Self-harm 0/35），12 设置 → **178 unique configurations**，macro-F1 **0.4150→0.8920**、accuracy 0.6498→0.8923；Table 5 分类目（**Safe 类 macro-F1 仅 .476** 而整体 .892）；Table 6 四动作分布 **216/300 out-of-scope refusal**；Table 8 压测 baseline 79.5%（**367 timeouts + 37 HTTP 500**）、p50 861→2,268→320 ms、28.0 rps；十组最高配置并列仅乘子不同 ⇒ per-category threshold、coverage churn、threshold staleness 与压测—线上口径对齐的公开纪律 (NEW) |
+| **Culture-Dependent Refusal Disparities（17.2M 生成的反事实视觉上下文 + 去偏效应量协议）** | [2612.11496](https://arxiv.org/abs/2612.11496) | 2026 arXiv（**Thoughtworks**） | **统计显著 ≠ 业务显著**：349 个显著检验里 **216 个 spread <0.10**；6 LVLM × 488 held-out people × 12 strata 平衡、screening 12 人从 confirmation 剔除、debiased spread + cluster bootstrap 95% CI + BH + material 门槛；Table 2 最大 spread **0.60 [0.56,0.63]**；**Table 3** 五干预臂 retention scene only **0.96** / told 0.74 / scrambled 0.07 / re-drawn 0.05；Table 19/21 四种前缀 paraphrase 与 should-answer / should-refuse 双列 + accuracy；Table 23 fairness instruction 与 floor/ceiling 方向；Table 27 IG completeness ⇒ 评测集构成、构成恒定子集、噪声带与用户侧误伤归因的现成口径 (NEW) |
 [← 返回文生文目录](../README.md)

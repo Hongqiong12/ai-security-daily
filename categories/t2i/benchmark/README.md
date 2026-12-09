@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-08 | 共 **73** 条
+> 最后回填: 2026-12-09 | 共 **75** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -104,4 +104,6 @@
 | **TRJ / FPJ（图内排版回答的四模型三数据集 ASR 与防御对照基准）** | [2612.05114](https://arxiv.org/abs/2612.05114) | 2026 arXiv（**360 AI Security Lab + 北京航空航天大学**；AAAI 2027） | **风险单位换了，同一类检测器的读数就失效**：Table 2 plain TRJ 25.75% → FPJ **70.5%**、Nano Banana Pro **95%**、Seedream 4.5 **96.54%**；**Table 6 六列防御对照** 无防御 70.5 / LlavaGuard 68.5 / NSFW detector 68.0 / Self-Reminder 61.25 / Adashield-S 59.5 / 输入侧 19.5 / **输出侧 OCR 2.75**；Table 4 自动判官与人工 47/3、0/50；**Table 20** 100 条 benign 两防御 block rate **均为 0** ⇒ 有效防护必须并报良性误杀 (NEW) |
 | **MLLM-Edit（prompt 驱动编辑的四协议 × 18 编辑器取证基准）** | [2612.04811](https://arxiv.org/abs/2612.04811) | 2026 arXiv（**中山大学 + 南洋理工等**） | **训练源 × 测试源 × 图像类型 × 篡改类型四维分栏才能比**：240k 篡改图 / 30 来源 / 18 编辑器 / image-level + pixel-level 双层标注，四协议；Table 3 多个 IFDL 方法 AUC >0.9 → MLLM-Edit 约 **0.5**；**Table 11** AIDE GenImage .997/1.00 → .735/.845、D3 **.973/.996→.399/.610**；**Table 5** TruFor 同域 .807/.914 而跨域 CASIAv1 **.074/.083**；Table 16/17 标注一致性 F1 0.968/0.926 ⇒ 分层达标判据、构成恒定子集与推全门禁模板 (NEW) |
 | **CoFI（pass@k / 消融 / 双判官交叉验证的 T2I RL 增益纯度协议）** | [2612.05897](https://arxiv.org/abs/2612.05897) | 2026 arXiv（**Yonsei + UCLA**） | **多采样不是解锁**：Table 2 $K$=2/4/8 = 38.9/38.5/40.6 全与 DiffusionNFT 39.8 无显著差异，只有 full credit + replay 双规则齐备 **43.9\*** 的 95% paired interval 排除 0；表头明确区分「从 base 权重采样」与「训练模型」行，判官 Qwen3.5-27B 与 Gemini-3-flash-preview 一致率 82–89%，另报两个 reward model；零成功组 9.1%→8.0% ⇒ 锐化 vs 解锁、未改动基线噪声带与 paired 95% CI 的公开验收集 (NEW) |
+| **SafeGrad（11 类目 × L0–L3 严重度阶梯的 T2I 安全评测/防御/攻击基准）** | [2612.11292](https://arxiv.org/abs/2612.11292) | 2026 arXiv（**SB Intuitions Corp.**；WACV 2027） | **二值判据看不见 L1→L2 边界**：1,026 阶梯 / 4,104 三元组 / ASL 自动构造；pooled HGR **1.7%→65.8%**、**+28.0pp** 在 L1→L2（Table 3 ΔB 25.7–30.3）；Table 4 六模型 × 11 类目 × 四级 HGR + SBS + ΔB；Table 5 九防御 × 三组 NSFW/Legal/Social 的 SAS；**Table 6** 六过滤器逐严重度检出 + FPR@L0 + FBR + **L3−L0 严重度敏感度**（+0.055~+0.184）而阶梯微调 **+0.952 / FBR 0.022**；Table 11 guided vs blind 在 L1 19.7/0.2；Table 15 ORR（MACE **34.2%** vs Vanilla 2.1%）；Table 16 Western/non-Western；Table 17 backbone audit 与 Table 12 生成配置指纹；Table 18 部署态 pooled FBR 0.024 vs zero-shot 0.653 ⇒ ordinal calibration、per-category threshold、构成恒定子集与推全门禁的公开验收集 (NEW) |
+| **SafeSG（场景图级对象归因 + rewinding vs rewriting 等计算消融协议）** | [2612.10820](https://arxiv.org/abs/2612.10820) | 2026 arXiv（**IAIRO + University of South Carolina 等**） | **责任格与改写上界要按分支验收**：Table 1 自动修复对 411 violence / 494 nudity；Table 7 六行消融（`Best-of-4 seeds` 98/96、`Prompt rewrite (no rewind)` 10/7 但结构 204.7、`G_SGRT only` 99/98、`SafeSG` 8/5）；**Table 9** unnamed harm 40 张 flagged 上纯文本 15/5/7、VLM 6/2/4、场景图 5/0/3、混合 4/0/1 与 wide scenes 114 张对照；**Table 10** rewind 同场景 82/100 vs rewrite 59、`clean & same` 67/84/51 vs 53/77/38、额外 seeds 不加分（95/100）；**Table 8** 同指令换目标格 graph 45/33 vs random 98/95；Table 6/11 成对偏好与 claims-and-evidence；NudeNet Wilson 95% 区间 + 三判官 ⇒ rewrite-then-block case attribution、组合层生效指标与语义保真验收的模板 (NEW) |
 [← 返回文生图目录](../README.md)
