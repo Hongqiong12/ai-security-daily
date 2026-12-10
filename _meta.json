@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-09",
+  "last_updated": "2026-12-10",
   "paper_counts": {
-    "t2t": 154,
-    "t2i": 206,
+    "t2t": 156,
+    "t2i": 210,
     "agentic": 40,
-    "total": 400
+    "total": 406
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-09",
-      "count": 154
+      "date": "2026-12-10",
+      "count": 156
     },
     "t2i-survey": {
-      "date": "2026-12-09",
-      "count": 206
+      "date": "2026-12-10",
+      "count": 210
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-09",
-      "version": "v3.30",
-      "total_papers": 400
+      "date": "2026-12-10",
+      "version": "v3.31",
+      "total_papers": 406
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 50,
-      "last_updated": "2026-12-09"
+      "entries": 52,
+      "last_updated": "2026-12-10"
     },
     "t2i_benchmark": {
-      "entries": 75,
-      "last_updated": "2026-12-09"
+      "entries": 77,
+      "last_updated": "2026-12-10"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-09",
-    "this_month_count": 7,
+    "latest": "2026-12-10",
+    "this_month_count": 8,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.11292_safegrad_severity_graded_t2i_benchmark",
-      "2612.10820_safesg_detect_late_repair_early",
-      "2612.09894_sculpt_spatially_constrained_safe_generation",
-      "2612.10653_trace_training_free_activation_steered_erasure"
+      "2612.08699_orie_bench_ordinal_edit_joint_success",
+      "2612.07999_decal_aspect_alignment_measurement",
+      "2612.10542_s2ta_token_local_backdoor_audit",
+      "2612.12955_artists_censorship_workarounds_t2i"
     ],
     "t2t_migration": [
-      "2612.08332_deployed_rai_policy_decision_layer_calibration",
-      "2612.11496_culture_dependent_refusal_disparities_lvlm"
+      "2612.13623_mismeasure_toxicity_instrument_traceability",
+      "2612.12373_uq_intervention_utility_decision_loop"
     ],
-    "theme": "危险刻在第几级、修在哪一格、由谁拍板 —— 生效性要有刻度、有责任格、有决策层；SafeGrad 以 1,026 阶梯 / 11 类目 / L0–L3 证明二值校准让 HGR 1.7→65.8% 且最陡 +28.0pp 在 L1→L2、六过滤器严重度敏感度仅 +0.055~+0.184 而阶梯微调后 +0.952 与 FBR 0.022、MACE ORR 34.2%，给 ordinal calibration 与改写强度分级实体表；SafeSG 以 When the words are not enough 的纯文本 15/5/7 vs 场景图 5/0/3、rewind 156 vs rewrite 205、Table 8 同指令换目标格 45/33 vs 98/95、edited description 只被部分遵循，给输入改写有效性上界与 instruction adherence 的因果证据；SCULPT 以 F only 在 I2P 14.3 → F+SCULPT 2.9 与 P4D 减半给输入改写-出图风险责任边界；TRACE 以 I2P 9.21→1.00% 且 w/o gate FID-Real 157.71 塌缩、1.64% 开销给权重冻结通路；Manulife+Slalom 已部署策略决策层以 detection↔decisioning 分离、178 配置、macro-F1 0.4150→0.8920、216/300 out-of-scope refusal 与 367 timeouts + 37 HTTP 500 给链路超时与决策层消费归因；Thoughtworks 以 17.2 million 生成、scene only retention 0.96、No prefix retention 0.47 与公平性指令 null 组误杀 0.409→0.486 给用户体感与视觉语义载体归因 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "分数是仪器的读数，不是模型的属性 —— 生效性要有测量仪器档案、判定到动作的净增益、可追溯的读数单位；ORIE-Bench 以 FLUX.2-dev ECR .700/.688 而 SSR .050/.037、w/o retry 复合 -26.00 点给「部件合格 ≠ 链路生效」的联合成功率与逐部件消融双列；DECAL 以 O_p(σ_J/√n+β_J)、VRR 0.49±0.03、分面消融 -10.0 与 |Δ_min| ≤ 2β_J 不可认证线给 VLM-as-judge 图审的噪声带；S²TA 以 N_cal=0→20 的 88.66/78.54→97.03/90.57 给 20 条干净样本即可修阈值陈旧；10 位艺术家以 No white person / fully clothed 仍被覆盖、secondary biases 与生成前自我审查给输入改写有效性上界与用户体感；Mismeasure of Toxicity 以 8,215 篇 / 21,729 次使用仅 11.3% 可识别 6.8% 可复现、17% 判定双向改变而均值 Δ=-0.01、德语 -0.32 而 15 语言不变与 ToxTrace 十表给评测计量学根因；UQ Intervention Utility 以 +16.4 / S=0.554 vs uniform abstention -136.5、independent reanswer -51.2、Oracle +49.5/59.2% 与正交比较协议给判定到动作的净增益单位 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
