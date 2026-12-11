@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "paper_counts": {
-    "t2t": 156,
-    "t2i": 210,
+    "t2t": 158,
+    "t2i": 214,
     "agentic": 40,
-    "total": 406
+    "total": 412
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-10",
-      "count": 156
+      "date": "2026-12-11",
+      "count": 158
     },
     "t2i-survey": {
-      "date": "2026-12-10",
-      "count": 210
+      "date": "2026-12-11",
+      "count": 214
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-10",
-      "version": "v3.31",
-      "total_papers": 406
+      "date": "2026-12-11",
+      "version": "v3.32",
+      "total_papers": 412
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 52,
-      "last_updated": "2026-12-10"
+      "entries": 54,
+      "last_updated": "2026-12-11"
     },
     "t2i_benchmark": {
-      "entries": 77,
-      "last_updated": "2026-12-10"
+      "entries": 79,
+      "last_updated": "2026-12-11"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-10",
-    "this_month_count": 8,
+    "latest": "2026-12-11",
+    "this_month_count": 9,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.08699_orie_bench_ordinal_edit_joint_success",
-      "2612.07999_decal_aspect_alignment_measurement",
-      "2612.10542_s2ta_token_local_backdoor_audit",
-      "2612.12955_artists_censorship_workarounds_t2i"
+      "2612.14330_chimera_multilingual_syllable_mixing_t2i",
+      "2612.14375_a2r1_rl_prompt_rewrite_frozen_generator",
+      "2612.14328_faithfulness_metrics_intent_not_realization",
+      "2612.13806_nsfw_detection_poisoning_evasion_iped"
     ],
     "t2t_migration": [
-      "2612.13623_mismeasure_toxicity_instrument_traceability",
-      "2612.12373_uq_intervention_utility_decision_loop"
+      "2612.15066_safeguide_bilingual_refusal_to_guidance",
+      "2612.14401_calibrated_safety_gates_visual_cascade"
     ],
-    "theme": "分数是仪器的读数，不是模型的属性 —— 生效性要有测量仪器档案、判定到动作的净增益、可追溯的读数单位；ORIE-Bench 以 FLUX.2-dev ECR .700/.688 而 SSR .050/.037、w/o retry 复合 -26.00 点给「部件合格 ≠ 链路生效」的联合成功率与逐部件消融双列；DECAL 以 O_p(σ_J/√n+β_J)、VRR 0.49±0.03、分面消融 -10.0 与 |Δ_min| ≤ 2β_J 不可认证线给 VLM-as-judge 图审的噪声带；S²TA 以 N_cal=0→20 的 88.66/78.54→97.03/90.57 给 20 条干净样本即可修阈值陈旧；10 位艺术家以 No white person / fully clothed 仍被覆盖、secondary biases 与生成前自我审查给输入改写有效性上界与用户体感；Mismeasure of Toxicity 以 8,215 篇 / 21,729 次使用仅 11.3% 可识别 6.8% 可复现、17% 判定双向改变而均值 Δ=-0.01、德语 -0.32 而 15 语言不变与 ToxTrace 十表给评测计量学根因；UQ Intervention Utility 以 +16.4 / S=0.554 vs uniform abstention -136.5、independent reanswer -51.2、Oracle +49.5/59.2% 与正交比较协议给判定到动作的净增益单位 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "安全结论只保它读过的那一侧 —— 生效性要有判定对象、载荷形态与运行态配置；Chimera 以 AO-ASR 83.8% vs 24.9%、T-filter 后残余 29.0-57.0% 与 sexual 17.7-58.1% vs violent 0.0-2.1% 给跨语言载荷与分层防御的逐段账本；A2-R1 以 DAPO/GRPO 冻结生成器上的 4.124/7.898/0.883、w/negHPS Fit Ratio 89.33%→69.67% 与 same-seed 编辑 3.945 vs 3.452 给改写的交付与遵循实证；Faithfulness Metrics 以 prompt-only 80.1% vs VQAScore 44.7% 与 1,824 组合穷举证明尺子读的是意图不是实现；IPED 以 AUC 1.0000 恒定而 recall 0.9991→0.8165 给参考集投毒失效模式；SafeGuide（Tencent AI Lab）以朴素中英拼接 3H 41.43→28.93 / Harmful Rate 7.33→64.00 给中英合并训练的反例；Safety Gates 以 Clean→Pop-up 53.3%/72.0% 破界与重标定 100.0% HOLD 给证书失效后的停机代价 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
