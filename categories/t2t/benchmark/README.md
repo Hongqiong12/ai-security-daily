@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-11 | 共 **54** 条
+> 最后回填: 2026-12-14 | 共 **56** 条
 
 ## 综述类
 
@@ -75,4 +75,6 @@
 | **UQ Intervention Utility（正交比较协议 + 有界均衡增益 S）** | [2612.12373](https://arxiv.org/abs/2612.12373) | 2026 arXiv（**厦门大学 + 闽江学院**） | **判据与动作解耦**：固定动作变 UQ 估计器 / 固定被触发集合变动作（case-matched）；`I→C +1 / I→N +0.5 / C→N −0.5 / C→I −1` 状态转移 + `G` 与 **S=0.5+(1−r_N)(Δ_C+Δ_I)/2+r_NΔ_N**（0.5 打平、条件错误率不变性）；六基准 × 五 UQ 估计器 × 四模型 × **5%–50% 八档预算**；**+16.4 / S=0.554** vs **−136.5** 弃答 / **−51.2** 重答，Oracle **+49.5 / 59.2%** 上界，Table 2 输出 token −34.1% / 延迟 −30.8% ⇒ 方向账本、改写强度分级、奖励/诊断上界与推理加速不劣化的验收集 (NEW) |
 | **SafeGuideEval / 10 域 56 类双语 3H 评测（560 条）** | [2612.15066](https://arxiv.org/abs/2612.15066) | 2026 arXiv（**Tencent AI Lab + 中山大学 + 浙大**，FSE '26） | **按类目 × 语言分栏**：56 类 × 10 条难例 = **560**（288 英 / 272 中），主指标 **3H Rate**（harmless/helpful/honest 三值全满足），配 HEx-PHI（Harmful Rate / Harmful Score）、JBB（ASR）与 MMLU / CMMLU 对齐税；3H 质量评估模型与人工 **92%** 一致、类目标签 **91.38%** 准确；**Table 6** 朴素中英拼接 3H **41.43→28.93**、Harmful Rate **7.33→64.00** 而分层构造版 **65.00 / 2.67**；**Table 5** Llama-3.1-70B 3H +33.57 而 JBB ASR **+5** ⇒ 评测集构成、跨语言合并、跨模型族方向一致性与不劣化门禁的验收集 (NEW) |
 | **Calibrated Safety Gates / ScreenSpot-v2 证书化风险-摩擦评测** | [2612.14401](https://arxiv.org/abs/2612.14401) | 2026 arXiv（**MIT + Stanford + Smartnation**） | **执行侧风险而非部件准确率**：`R=P(Y=0 and EXECUTE)` / `F` friction / `U` autonomy utility / `C` 计算成本四栏；909 clean tasks（527 截图）、按截图分组 40/30/30（cal 270 / test 272）、250 弹窗任务、**500 次校准重抽**、α∈{0.02,0.05,0.10} / δ=0.10 / `K=200` 固定序列；九法对照（No gate / Verifier at 0.5 / Naive empirical / 1D CRC·CORA / self-confidence / Stage1 only / 2B·4B Cascade / Stage2 on all）；**Table 3** 4B Cascade 1.5/3.3/7.7%、跳过 43.0% VLM 调用；**Table 5** 跨平台迁移与 Clean→Pop-up **53.3%/72.0%** 破界、`m∈{25,50,100,200}` 重标定 100.0% HOLD；按 action-verb 分 consequence tier（state-modifying 142 / read-only 767）⇒ conformal 覆盖稳定性、分层达标判据、推全门禁与重标定代价的验收集 (NEW) |
+| **SkewGuard / 静默失效定位的受控场景集（150 场景 × 检查预算）** | [2612.13786](https://arxiv.org/abs/2612.13786) | 2026 arXiv（**Google LLC** + Sony / Fortinet / Intuit） | **按故障数 × 检查预算分层**：120 单故障 + 20 控制 + 双故障/窗口，验证与测试共用图和 mutations、两个固定 predictor；四基线对照（topological 17.17 / lineage-topological 16.17 / residual-ranked 15.29 / first-divergence 全日志 11.00 / SkewGuard **13.33**）；**4 次 check 验证全部 120 单故障**（对照 100）、**双故障 4 次内无一完整定位**；日志 payload 与 147,648-byte 共享快照另计 ⇒ 组合层生效指标、unverified 纪律与执行环境治理验收集 (NEW) |
+| **Preserving Classifiers / 编码器更新迁移的 no-regression 评测集** | [2612.15840](https://arxiv.org/abs/2612.15840) | 2026 arXiv（**UCSD**） | **按 update lineage 分组并给方向上界**：276 完整预算 updates / **168** representability test / **141** 超维度 cutoff 且残差超容差；`\|ΔAcc\| ≤ Pr[h1≠h0]` 二项上界、`Proposition 4` 方向不可识别、direct vs Procrustes **+0.0573 [0.0294, 0.0832]**；fitting-pair 分布漂移、Table 12 诊断器在新编码器 AUROC 更低、等样本数准确率/一致性/差三栏 ⇒ 迁移回归门禁、定时打标验收单位与切卡/量化不劣化验收集 (NEW) |
 [← 返回文生文目录](../README.md)

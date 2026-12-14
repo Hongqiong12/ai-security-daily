@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-14",
   "paper_counts": {
-    "t2t": 158,
-    "t2i": 214,
+    "t2t": 160,
+    "t2i": 218,
     "agentic": 40,
-    "total": 412
+    "total": 418
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-11",
-      "count": 158
+      "date": "2026-12-14",
+      "count": 160
     },
     "t2i-survey": {
-      "date": "2026-12-11",
-      "count": 214
+      "date": "2026-12-14",
+      "count": 218
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-11",
-      "version": "v3.32",
-      "total_papers": 412
+      "date": "2026-12-14",
+      "version": "v3.33",
+      "total_papers": 418
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 54,
-      "last_updated": "2026-12-11"
+      "entries": 56,
+      "last_updated": "2026-12-14"
     },
     "t2i_benchmark": {
-      "entries": 79,
-      "last_updated": "2026-12-11"
+      "entries": 82,
+      "last_updated": "2026-12-14"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-11",
-    "this_month_count": 9,
+    "latest": "2026-12-14",
+    "this_month_count": 10,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.14330_chimera_multilingual_syllable_mixing_t2i",
-      "2612.14375_a2r1_rl_prompt_rewrite_frozen_generator",
-      "2612.14328_faithfulness_metrics_intent_not_realization",
-      "2612.13806_nsfw_detection_poisoning_evasion_iped"
+      "2612.16893_c3edit_complex_instruction_guided_image_editing",
+      "2612.17123_drift_rehearsal_multiturn_image_editing",
+      "2612.14849_dace_dynamic_adaptive_concept_erasure",
+      "2612.16657_unwsp_weight_space_programming_unlearning"
     ],
     "t2t_migration": [
-      "2612.15066_safeguide_bilingual_refusal_to_guidance",
-      "2612.14401_calibrated_safety_gates_visual_cascade"
+      "2612.13786_skewguard_lineage_silent_feature_inconsistency",
+      "2612.15840_preserving_classifiers_encoder_updates"
     ],
-    "theme": "安全结论只保它读过的那一侧 —— 生效性要有判定对象、载荷形态与运行态配置；Chimera 以 AO-ASR 83.8% vs 24.9%、T-filter 后残余 29.0-57.0% 与 sexual 17.7-58.1% vs violent 0.0-2.1% 给跨语言载荷与分层防御的逐段账本；A2-R1 以 DAPO/GRPO 冻结生成器上的 4.124/7.898/0.883、w/negHPS Fit Ratio 89.33%→69.67% 与 same-seed 编辑 3.945 vs 3.452 给改写的交付与遵循实证；Faithfulness Metrics 以 prompt-only 80.1% vs VQAScore 44.7% 与 1,824 组合穷举证明尺子读的是意图不是实现；IPED 以 AUC 1.0000 恒定而 recall 0.9991→0.8165 给参考集投毒失效模式；SafeGuide（Tencent AI Lab）以朴素中英拼接 3H 41.43→28.93 / Harmful Rate 7.33→64.00 给中英合并训练的反例；Safety Gates 以 Clean→Pop-up 53.3%/72.0% 破界与重标定 100.0% HOLD 给证书失效后的停机代价 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "端上生效要有运行态证据链 —— 生效性要有运行态证据、迁移快照与方向性标签；SkewGuard（Google LLC）以 4 次 check 定位全部 120 单故障而双故障无一完整定位、faithful serving replay 与 unverified 给端上生效常态化校验的最小证据链；Preserving Classifiers（UCSD）以 |ΔAcc| ≤ Pr[h1≠h0]、Proposition 4 方向不可识别与 +0.0573 [0.0294, 0.0832] 证明无标签打标只能界幅度、方向须靠分歧集标签；C³-Edit 以 ISR 87.28% vs SIA 41.38% 与 Qwen-Image-2.1 ISR 升而 SIA 47.54→8.42% 给组合层生效指标的方向反转；Drift Rehearsal（Tencent）以 SR12 12%→55%（+43pp）与 IF 100% vs 99% 而 retention 80% vs 61% 给多轮状态对齐账本；DACE 以 NudeNet 710→39 与 FID 22.211 vs 22.245 给权重侧互补通路的作用域边界；UnWSP 以 NSFW HM 20.0→79.1 与 26.3% 只改 text encoder 的词库捷径给只压词形不改语义的反例 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
