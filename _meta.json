@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "paper_counts": {
-    "t2t": 160,
-    "t2i": 218,
+    "t2t": 162,
+    "t2i": 222,
     "agentic": 40,
-    "total": 418
+    "total": 424
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-14",
-      "count": 160
+      "date": "2026-12-15",
+      "count": 162
     },
     "t2i-survey": {
-      "date": "2026-12-14",
-      "count": 218
+      "date": "2026-12-15",
+      "count": 222
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-14",
-      "version": "v3.33",
-      "total_papers": 418
+      "date": "2026-12-15",
+      "version": "v3.34",
+      "total_papers": 424
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 56,
-      "last_updated": "2026-12-14"
+      "entries": 58,
+      "last_updated": "2026-12-15"
     },
     "t2i_benchmark": {
-      "entries": 82,
-      "last_updated": "2026-12-14"
+      "entries": 85,
+      "last_updated": "2026-12-15"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-14",
-    "this_month_count": 10,
+    "latest": "2026-12-15",
+    "this_month_count": 11,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.16893_c3edit_complex_instruction_guided_image_editing",
-      "2612.17123_drift_rehearsal_multiturn_image_editing",
-      "2612.14849_dace_dynamic_adaptive_concept_erasure",
-      "2612.16657_unwsp_weight_space_programming_unlearning"
+      "2612.18001_reverse_time_intrinsic_jailbreak_sensitivity",
+      "2612.18943_qwen_image_21_unified_generation_editing",
+      "2612.17862_4bit_quantization_breaks_vlm_safety",
+      "2612.18611_semantic_prompt_injection_text_free_images"
     ],
     "t2t_migration": [
-      "2612.13786_skewguard_lineage_silent_feature_inconsistency",
-      "2612.15840_preserving_classifiers_encoder_updates"
+      "2612.18498_resgate_category_firewall_selective_serving",
+      "2612.17853_calidoc_field_level_conformal_annotation_audit"
     ],
-    "theme": "端上生效要有运行态证据链 —— 生效性要有运行态证据、迁移快照与方向性标签；SkewGuard（Google LLC）以 4 次 check 定位全部 120 单故障而双故障无一完整定位、faithful serving replay 与 unverified 给端上生效常态化校验的最小证据链；Preserving Classifiers（UCSD）以 |ΔAcc| ≤ Pr[h1≠h0]、Proposition 4 方向不可识别与 +0.0573 [0.0294, 0.0832] 证明无标签打标只能界幅度、方向须靠分歧集标签；C³-Edit 以 ISR 87.28% vs SIA 41.38% 与 Qwen-Image-2.1 ISR 升而 SIA 47.54→8.42% 给组合层生效指标的方向反转；Drift Rehearsal（Tencent）以 SR12 12%→55%（+43pp）与 IF 100% vs 99% 而 retention 80% vs 61% 给多轮状态对齐账本；DACE 以 NudeNet 710→39 与 FID 22.211 vs 22.245 给权重侧互补通路的作用域边界；UnWSP 以 NSFW HM 20.0→79.1 与 26.3% 只改 text encoder 的词库捷径给只压词形不改语义的反例 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "净指标没动，判定已经换手；改写在条件上，风险在动力学里 —— 生效性要有内生上界、单次 pass 的通路开关与判定集合台账；Back to Reverse-Time Dynamics 以 Theorem 10 双侧界与 LJS–ASR r=0.905–0.930（τ=0.7/0.8/0.9 不变）证明约 2,700+ 条出图侧内生风险有生成动力学上界；Qwen-Image-2.1（阿里 Qwen-Image Team）以统一生成-编辑与静态 KV cache 条件前缀（107.99→56.12 s、6.70×）给同一份改写 Prompt 双通路的架构级生效点；4-Bit Quantization 以 d +1.5pp vs flips 11.8%、30/64 显著抬升证明加速不劣化必须报判定集合换手；SPI 以 TAP 74.2→17.2% 而 SPI 28.0→27.8% 的排名反转与 Proposition 1 Fréchet 界证明护栏上线后 ASR 不能排名；ResGate 以同 pass ALLOW / DEFAULT-DENY、85.9%（55/64）与 >99.8% 探针一致给端上通路开关；CaliDoc 以 89.8% token 覆盖 vs 420 个完整字段 0.000 给验收单位反例 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

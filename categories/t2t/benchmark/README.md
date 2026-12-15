@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-14 | 共 **56** 条
+> 最后回填: 2026-12-15 | 共 **58** 条
 
 ## 综述类
 
@@ -77,4 +77,6 @@
 | **Calibrated Safety Gates / ScreenSpot-v2 证书化风险-摩擦评测** | [2612.14401](https://arxiv.org/abs/2612.14401) | 2026 arXiv（**MIT + Stanford + Smartnation**） | **执行侧风险而非部件准确率**：`R=P(Y=0 and EXECUTE)` / `F` friction / `U` autonomy utility / `C` 计算成本四栏；909 clean tasks（527 截图）、按截图分组 40/30/30（cal 270 / test 272）、250 弹窗任务、**500 次校准重抽**、α∈{0.02,0.05,0.10} / δ=0.10 / `K=200` 固定序列；九法对照（No gate / Verifier at 0.5 / Naive empirical / 1D CRC·CORA / self-confidence / Stage1 only / 2B·4B Cascade / Stage2 on all）；**Table 3** 4B Cascade 1.5/3.3/7.7%、跳过 43.0% VLM 调用；**Table 5** 跨平台迁移与 Clean→Pop-up **53.3%/72.0%** 破界、`m∈{25,50,100,200}` 重标定 100.0% HOLD；按 action-verb 分 consequence tier（state-modifying 142 / read-only 767）⇒ conformal 覆盖稳定性、分层达标判据、推全门禁与重标定代价的验收集 (NEW) |
 | **SkewGuard / 静默失效定位的受控场景集（150 场景 × 检查预算）** | [2612.13786](https://arxiv.org/abs/2612.13786) | 2026 arXiv（**Google LLC** + Sony / Fortinet / Intuit） | **按故障数 × 检查预算分层**：120 单故障 + 20 控制 + 双故障/窗口，验证与测试共用图和 mutations、两个固定 predictor；四基线对照（topological 17.17 / lineage-topological 16.17 / residual-ranked 15.29 / first-divergence 全日志 11.00 / SkewGuard **13.33**）；**4 次 check 验证全部 120 单故障**（对照 100）、**双故障 4 次内无一完整定位**；日志 payload 与 147,648-byte 共享快照另计 ⇒ 组合层生效指标、unverified 纪律与执行环境治理验收集 (NEW) |
 | **Preserving Classifiers / 编码器更新迁移的 no-regression 评测集** | [2612.15840](https://arxiv.org/abs/2612.15840) | 2026 arXiv（**UCSD**） | **按 update lineage 分组并给方向上界**：276 完整预算 updates / **168** representability test / **141** 超维度 cutoff 且残差超容差；`\|ΔAcc\| ≤ Pr[h1≠h0]` 二项上界、`Proposition 4` 方向不可识别、direct vs Procrustes **+0.0573 [0.0294, 0.0832]**；fitting-pair 分布漂移、Table 12 诊断器在新编码器 AUROC 更低、等样本数准确率/一致性/差三栏 ⇒ 迁移回归门禁、定时打标验收单位与切卡/量化不劣化验收集 (NEW) |
+| **ResGate 类目防火墙线上服务评测集（4 架构 × OOD 有害集）** | [2612.18498](https://arxiv.org/abs/2612.18498) | 2026 arXiv（Northern Arizona University） | **按分支 × 假阳性预算分层**：CySecBench 64 / 留出 378-prompt 有害集 / CatQA / WMDP-Cyber·Bio / PKU-Cyber / SoSBench-Bio / SALAD-O39；ALLOW vs DEFAULT-DENY 同 pass，合规 **85.9%（55/64）**（base 12.5–25.0%、ungated 93.8–96.9%）、回 base **87.6–93.4%**、OOD ROC-AUC >0.93、HTTP/离线探针 **>99.8%** 一致；22 词干 0.0% vs 71.1–75.6%、31 技术词漏 23.0%、句式匹配 `|Δ|≤2.16pp` ⇒ 端上生效常态化校验与风险知识召回压力测试验收集 (NEW) |
+| **CaliDoc 字段级 conformal 与标注审计评测集** | [2612.17853](https://arxiv.org/abs/2612.17853) | 2026 arXiv（ÉTS Montréal） | **按交付单位 × 类目分层**：SROIE / SROIE-rep. / FUNSD / CORD / WildReceipt，90% 目标下 token **89.8%** 而 **420 gold spans 0.000**、9 类中 6 类 0%；Mondrian 87.0–100.0% / CovGap **71.1→3.4pp** / quantiles 跨 367 倍；SpanCRC 风险 **1.000→0.091**、full-span **0.000→0.909**、CovGap **90.0→2.1pp** 只付 +10%，CORD 付 3.2× 只买 42.3→33.3pp；Holm p=0.0008 + document-blocked bootstrap + 独立 re-alignment ⇒ 推全门禁、回放集泄漏与成本增益联合门槛验收集 (NEW) |
 [← 返回文生文目录](../README.md)
