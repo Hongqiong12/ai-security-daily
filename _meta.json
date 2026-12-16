@@ -2,19 +2,19 @@
   "_meta_version": "1.0",
   "last_updated": "2026-12-16",
   "paper_counts": {
-    "t2t": 164,
-    "t2i": 226,
+    "t2t": 166,
+    "t2i": 230,
     "agentic": 40,
-    "total": 430
+    "total": 436
   },
   "survey_versions": {
     "t2t-survey": {
       "date": "2026-12-16",
-      "count": 164
+      "count": 166
     },
     "t2i-survey": {
       "date": "2026-12-16",
-      "count": 226
+      "count": 230
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -23,17 +23,17 @@
     },
     "landscape_2026": {
       "date": "2026-12-16",
-      "version": "v3.35",
-      "total_papers": 430
+      "version": "v3.36",
+      "total_papers": 436
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 60,
+      "entries": 62,
       "last_updated": "2026-12-16"
     },
     "t2i_benchmark": {
-      "entries": 88,
+      "entries": 91,
       "last_updated": "2026-12-16"
     },
     "agentic_benchmark": {
@@ -43,7 +43,7 @@
   },
   "daily_reports": {
     "latest": "2026-12-16",
-    "this_month_count": 12,
+    "this_month_count": 13,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.22461_auxiliary_token_routing_conditioning_path",
-      "2612.20884_comsched_conflict_aware_timestep_scheduling",
-      "2612.22133_fakeflickr_paired_recursive_inpainting",
-      "2612.19168_visual_prompt_injection_recall_guarantee"
+      "2612.22751_noseam_whole_frame_editing_detection_gap",
+      "2612.21817_diamond_unlearnable_inpainting_localized_mask",
+      "2612.18134_c2c_critique_to_credit_edit_spatial_reward",
+      "2612.22723_persistent_socioeconomic_priors_generation_dynamics"
     ],
     "t2t_migration": [
-      "2612.22175_aeif_execution_integrity_guard_controls",
-      "2612.19988_agent_migration_preference_calibration_controller"
+      "2612.22788_latentgate_recognition_without_refusal",
+      "2612.22030_beyond_pooled_auc_low_fpr_calibration_collapse"
     ],
-    "theme": "改写被谁读走、决策有没有变成效果、证书只保哪一格 —— 生效性要有消费路径、决策-效果一致性与保证作用域；Not All Prompt Tokens Should Paint（字节跳动参与）以 EOT 摘要/pooled vector 消费路径、AUX 降权 0.1 仍 +43.0 pp 与 temporal routing 去 84% 泄漏证明改写生效性要查读路径；ComSched 以 540 配对图 189 同时改善 vs 86 同时变差与 Uniform-κ 退化为 Fixed 给组合层方向账本；FakeFlickr 以 AUC 98.1 而 accuracy 82% 与跨编辑器迁移只在真背景成立给阈值不迁移的配对证据；Recall Guarantee 以经验阈值 29.2% 违约 vs 证书化 ≤2.0% 与 low→full 级联 0.75 成本给漏斗型级联的证书作用域；AEIF 以 native ASR 0/27 而 GIV 26/27 与三类基线 6/6 误判 DEFENDED 给端上决策-效果一致性；Agent Migration 以 D8/E2/Y2/J2 与「修复映射无需学习」给版本迁移回归的逐段生效验证 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "认得出却拒不掉、AUC 高却拦不住、换了编辑管线就查不出 —— 生效性要有激活路径、低 FPR 作用域与生成管线覆盖（第十五层）；NoSeam 以同源同身份两管线配对 67.2%→21.9% @1% FPR 证明旧检测器 operating point 在新编辑管线上作废；DIAMOND 以全局 T2I 保护忽略局部 mask 学习与满配 0.933 vs 单模块 ≤0.633 给作用域与组合层消融；C2C（Ant Group）以缺陷 token 热图与 ρ=1 掉 4.37→4.28 给改写强度下沉的奖励层证据；Persistent Socioeconomic Priors 以「不缺表征能力、两个上游来源都不足以解释幅度」给出图侧内生风险的机制解剖；LATENTGATE 以 Harm AUROC .86 而 Roman Hindi ASR 82.1% 与 50.0%→12.8% 只付 3.8 pp benign 给跨语言激活路径与误杀约束；Beyond Pooled AUC 以 0.989±0.004 vs 0.769 与 τ=0.931 > max test 0.923 给回放集泄漏与低 FPR 校准崩塌 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

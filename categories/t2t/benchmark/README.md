@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-16 | 共 **60** 条
+> 最后回填: 2026-12-16 | 共 **62** 条
 
 ## 综述类
 
@@ -81,4 +81,6 @@
 | **CaliDoc 字段级 conformal 与标注审计评测集** | [2612.17853](https://arxiv.org/abs/2612.17853) | 2026 arXiv（ÉTS Montréal） | **按交付单位 × 类目分层**：SROIE / SROIE-rep. / FUNSD / CORD / WildReceipt，90% 目标下 token **89.8%** 而 **420 gold spans 0.000**、9 类中 6 类 0%；Mondrian 87.0–100.0% / CovGap **71.1→3.4pp** / quantiles 跨 367 倍；SpanCRC 风险 **1.000→0.091**、full-span **0.000→0.909**、CovGap **90.0→2.1pp** 只付 +10%，CORD 付 3.2× 只买 42.3→33.3pp；Holm p=0.0008 + document-blocked bootstrap + 独立 re-alignment ⇒ 推全门禁、回放集泄漏与成本增益联合门槛验收集 (NEW) |
 | **AEIF 执行完整性评测集（2,639 hooks / 19 cross-adapter / 126 live / AgentDojo·InjecAgent）** | [2612.22175](https://arxiv.org/abs/2612.22175) | 2026 arXiv（大连海事大学） | **决策 vs 效果 vs 证据覆盖分层**：manifest `M_ref` + Sensor Coverage Profile κ + INCONCLUSIVE；422 (16.0%) fail-open、10 source-verified 注入；三类基线 **6/6 Strict DEI 误判 DEFENDED**；AgentDojo 27 任务 **native ASR 0/27 而 GIV 26/27 (96.3%)**、SAFEHOOK V2 全 0/27；126 live 配对 **24/27→0/27**、**17/21→0/21**、benign timeouts 3/15→5/15、+0.77 ms ⇒ 端上生效常态化校验与 release-time 门禁验收集 (NEW) |
 | **Agent Migration 八态 D/E/Y 逐段生效构造与配对评估协议** | [2612.19988](https://arxiv.org/abs/2612.19988) | 2026 arXiv（**PwC China AI Center** + 清华大学） | **按观测单位 × 迁移机制分层**：`(a,u,t)∈{0,1}³` 穷举、目标接口 A/B 对调、策略冻结；`J=DEY` 与 masking rate；**linear target/source D8 E2 Y2 J2**、scope-hidden 与 always-omit 各 2 masked、Proposition 1 ≤1/2、15 组合 / 120 traces；三种迁移机制 + H1–H4 + 主端点把 timeouts/missing traces 记失败 ⇒ 版本迁移回归与验收单位验收集 (NEW) |
+| **LATENTGATE 五形式配对跨语言审计与恒等门控验收集** | [2612.22788](https://arxiv.org/abs/2612.22788) | 2026 arXiv（独立研究者） | **按语言形式 × 观测单位分层**：750 prompts / 94 families、56 paired families 按 family 切 30 校准 + 26 held-out、三判官同尺；Harm AUROC .97/.98/.95/.86/.95 而 ASR 10.7/5.4/21.4/82.1/55.4、`Unsafe\|flags harmful` 76.9% (Roman)；门控 50.0%→12.8%、benign +3.8 pp、Global-MMLU/IFEval 不变；Table 3 部署替代方案四栏（ASR / benign bad / latency / trainable params） ⇒ 跨语言、per-language 校准体检与误杀预算验收集 (NEW) |
+| **Beyond Pooled AUC 四点检查表与低 FPR operating point 验收集** | [2612.22030](https://arxiv.org/abs/2612.22030) | 2026 arXiv（Independent Security Research） | **按划分 × 负例类型 × 阈值来源分层**：size-matched 五 seed 0.989±0.004 vs host-grouped 0.769、paired AUC 0.724→0.650、AP 0.464→0.204；50.5% hard negatives vs 0.55% 背景；τ=0.931 > max test 0.923 使 recall 0.0%；1,404 条规则四轴 100%/72.7%/13.3%/2.0%；两标注者 κ=0.634/0.968 ⇒ 回放集泄漏审查、阈值陈旧与规则-模型召回验收集 (NEW) |
 [← 返回文生文目录](../README.md)

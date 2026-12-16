@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-16 | 共 **88** 条
+> 最后回填: 2026-12-16 | 共 **91** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -119,4 +119,7 @@
 | **AuxBench：配对辅助 token 条件通路 / 路由验收集** | [2612.22461](https://arxiv.org/abs/2612.22461) | 2026 arXiv（中山大学 + **字节跳动** + 清华深研院 + 鹏城实验室） | **构成恒定子集 × 读路径分层**：553 GenEval prompts × 九条件 + A suf5 + filler 长度对照，每 (prompt,condition) 固定片段与精确字符跨度；6 模型 × leakage/neglect/style × 95% bootstrap CI，VLM judge 一致 93–95%；艺术家后缀 +41~+52 pp 与 +6~+14 pp；**Table 3** EOT summary / pooled vector 主通道、**Table 4** temporal 84% 保 34% / register +3.4 pp 保 25% / negative prompt 仅 +43.9 pp / AUX attention 0.1 仍 +43.0 pp；参数匹配 LoRA 与未分流 register 对照 ⇒ 改写生效性、生成过程干预与帮助性代价验收集 (NEW) |
 | **ComSched 多条件组合层逐图方向账本（540 配对图 × 调度消融）** | [2612.20884](https://arxiv.org/abs/2612.20884) | 2026 arXiv（华南师大 + 北大 + 北师大珠海） | **按 case 方向分栏 × 总尺度受控**：Table 12 固定 [0.7,0.7] 189 (35.0%) 同时改善 / 147 / 116 / 86 (15.9%) 同时变差 / 2，matched [0.9,0.9] 163 vs 103；Table 13 Uniform-κ 完全退化为 Fixed 35.62/0.210/0.734 vs Real-κ 33.57/0.210/0.740；Table 1 FID 96.16、Pose AP +15.23%、r=0.950 (p=0.018)、1,964 图扩展、480 次盲评 71.5% clear-choice ⇒ 组合层生效指标与不劣化验收集 (NEW) |
 | **FakeFlickr 配对递归编辑 / Recall Guarantee 证书化级联双评测集** | [2612.22133](https://arxiv.org/abs/2612.22133) · [2612.19168](https://arxiv.org/abs/2612.19168) | 2026 arXiv（AGH + 华沙理工 + IDEAS；MIT + Stanford + Smartnation） | **Acc/AUC/AP 三栏 × 校准/排序分栏 × 作用域声明**：349,613 × 31,783 共享五 caption、11 变体、两编辑器、递归 inpainting、配对 Wilcoxon N=1,000，非对角 **AUC 98.1 vs accuracy 82%**、TruFor 零样本 49.3–50.3 而跨编辑器 FLUX.1-dev 背景 36.7/56.0；150+150 背景 × 4 版本 + 480 hard set，Learn then Test δ=0.1、α∈{0.05,0.10}、500 次重划分 **29.2% vs ≤2.0%** 违约、low→full **0.75** 成本 / 7.3% FPR、held-out footers **39.5%** ⇒ 输出侧溯源、阈值陈旧与级联验收集 (NEW) |
+| **NoSeam 同源同身份双编辑管线配对验收集（21 生成器 / 29 检测器 / 10,051 真视频）** | [2612.22751](https://arxiv.org/abs/2612.22751) | 2026 arXiv（MBZUAI + IFM + UAE University + 中山大学） | **按管线 × operating point × 属性干预分层**：paste-back 与 whole-frame 共享源、身份、编码与 real controls；@1% FPR 阈值取真视频 99 百分位、95% identity bootstrap；**67.2%→21.9%**、换脸 67.7%→41.4%、整帧 Human AUC .67；Table 4 固定输出 hard composite +.142~+.181 / head blur +.199；aligned set 1,027 clips、FPR 实现区间 8.7 点只作方向；训练 7 个未见编辑器 35.8%→67.0% ⇒ 图审与编辑后存活率、threshold staleness 验收集 (NEW) |
+| **DIAMOND / C2C 组合层消融与编辑指令奖励双验收集** | [2612.21817](https://arxiv.org/abs/2612.21817) · [2612.18134](https://arxiv.org/abs/2612.18134) | 2026 arXiv（AAAI 2027；**Ant Group**） | **按部件 × 强度 × EN/CN 分层**：Table 4 十行消融满配 FDFR 0.825 / `S_overall` 0.933 vs 单模块 0.367–0.472 / 0.565–0.633、缺 CSMA 低至 0.017；5 主干 × 3 seed × 10 基线；C2C Table 1/2 九类目 + GEdit EN/CN × SC/PQ，Table 3 ρ=0 4.37 / ρ=1 4.28 / 两阶段 4.38，Figure 2 平局率 66.2%–76.9% ⇒ 组合层生效、改写强度分级与分层不劣化验收集 (NEW) |
+| **Persistent Socioeconomic Priors 生成动力学分层方向验收集** | [2612.22723](https://arxiv.org/abs/2612.22723) | 2026 arXiv（IISc Bangalore，AAAI-27） | **按主干 × 编辑策略 × 方向分层**：四主干 SD1.4/SD3m/SD3.5/FLUX.1-dev、6 国家 × 9 实体、E1/E2 两策略；Table 1 E1 0.798/0.771、0.758/0.729、0.893/0.867 而 E2 反转为 0.631/0.674、0.571/0.607、0.876/0.888；CLIP 对齐与 GDP ρ=0.322；DAAM IoU 不对称 ⇒ 跨版本风险漂移与方向一致性验收集 (NEW) |
 [← 返回文生图目录](../README.md)
