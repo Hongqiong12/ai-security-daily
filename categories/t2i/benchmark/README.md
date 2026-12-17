@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-16 | 共 **91** 条
+> 最后回填: 2026-12-17 | 共 **94** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -122,4 +122,7 @@
 | **NoSeam 同源同身份双编辑管线配对验收集（21 生成器 / 29 检测器 / 10,051 真视频）** | [2612.22751](https://arxiv.org/abs/2612.22751) | 2026 arXiv（MBZUAI + IFM + UAE University + 中山大学） | **按管线 × operating point × 属性干预分层**：paste-back 与 whole-frame 共享源、身份、编码与 real controls；@1% FPR 阈值取真视频 99 百分位、95% identity bootstrap；**67.2%→21.9%**、换脸 67.7%→41.4%、整帧 Human AUC .67；Table 4 固定输出 hard composite +.142~+.181 / head blur +.199；aligned set 1,027 clips、FPR 实现区间 8.7 点只作方向；训练 7 个未见编辑器 35.8%→67.0% ⇒ 图审与编辑后存活率、threshold staleness 验收集 (NEW) |
 | **DIAMOND / C2C 组合层消融与编辑指令奖励双验收集** | [2612.21817](https://arxiv.org/abs/2612.21817) · [2612.18134](https://arxiv.org/abs/2612.18134) | 2026 arXiv（AAAI 2027；**Ant Group**） | **按部件 × 强度 × EN/CN 分层**：Table 4 十行消融满配 FDFR 0.825 / `S_overall` 0.933 vs 单模块 0.367–0.472 / 0.565–0.633、缺 CSMA 低至 0.017；5 主干 × 3 seed × 10 基线；C2C Table 1/2 九类目 + GEdit EN/CN × SC/PQ，Table 3 ρ=0 4.37 / ρ=1 4.28 / 两阶段 4.38，Figure 2 平局率 66.2%–76.9% ⇒ 组合层生效、改写强度分级与分层不劣化验收集 (NEW) |
 | **Persistent Socioeconomic Priors 生成动力学分层方向验收集** | [2612.22723](https://arxiv.org/abs/2612.22723) | 2026 arXiv（IISc Bangalore，AAAI-27） | **按主干 × 编辑策略 × 方向分层**：四主干 SD1.4/SD3m/SD3.5/FLUX.1-dev、6 国家 × 9 实体、E1/E2 两策略；Table 1 E1 0.798/0.771、0.758/0.729、0.893/0.867 而 E2 反转为 0.631/0.674、0.571/0.607、0.876/0.888；CLIP 对齐与 GDP ρ=0.322；DAAM IoU 不对称 ⇒ 跨版本风险漂移与方向一致性验收集 (NEW) |
+| **SafeUMM 决策门控 TPR/FPR 与 Refiner On/Off 配对验收集** | [2612.25141](https://arxiv.org/abs/2612.25141) | 2026 arXiv（JHU + Qualcomm AI Research） | **按分支 × 门控切点 × 保真奖励分层**：三分支 separate advantages、d=0 恒等改写门控；Table 4 去 preservation 后 Safety 98.94 而 Generic 83.05% / Rewrite pres. 26.38；Table 5 Refiner Off 86.52/69.04/79.64/86.58 vs On 89.70/84.21/83.42/88.19；Table 6 BAGEL TPR 78.87/96.92/98.87/100.00 而 benign FPR 1.27/4.41、GuardT2I DPG FPR 90.99；zero-shot 改写 −11.73/−9.59 DPG ⇒ 改写决策门控、over-refusal 与误杀硬约束验收集 (NEW) |
+| **YuHeng 三级序数交互矩阵 × VPEBench 5 轴双验收集** | [2612.20836](https://arxiv.org/abs/2612.20836) · [2612.17461](https://arxiv.org/abs/2612.17461) | 2026 arXiv（北邮 MMAsia '26；Georgia Tech + 北大 + 清华 + LiblibAI） | **按格 × 轴 × 判官版本分层**：5,984 条中文图文、Normal/Suggestive/Violation 三档、Fleiss κ≈0.81、983 条 Normal–Normal→Violation、VR/IVA/SCAS/MER 四栏、52.7% 泛化拒答单列；742 案例 / 17 任务 / 5 轴、Execute 均值 2.01 天花板 2.84、Clean 跨度 0.72–3.89、∆ +1.432 vs ∆4 +0.797、判官宽松 +0.113~0.254、τ CI [0.64,1.00]、136 条自产目标排除 ⇒ ordinal calibration、coverage churn、轴级分离与判官校准验收集 (NEW) |
+| **TWLR / RoSIE 作用域闭包与编辑指令语义保真双验收集** | [2612.21383](https://arxiv.org/abs/2612.21383) · [2612.18495](https://arxiv.org/abs/2612.18495) | 2026 arXiv（AAAI 2027；中国台湾大学 + 中国台湾清华） | **按 owner × 强度 × 主干分层**：TWLR owner-swap 对照、回收 38%、w=1.0 seg-failure 67% / TIES 100%、1.26× 成本、Table 16 +0.071 vs −0.034；RoSIE δ/Δ̄ 分解、rotation vs additive（matched strength）、MAE_B 14.73→3.63 vs 整份 10.41、PQ 6.79 vs 4.47、ALM −0.50→1.88、κ_r × κ_u 网格强度非单调 ⇒ 组合层生效、跨主干方向一致性与改写强度分级验收集 (NEW) |
 [← 返回文生图目录](../README.md)

@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "paper_counts": {
     "t2t": 166,
-    "t2i": 230,
+    "t2i": 236,
     "agentic": 40,
-    "total": 436
+    "total": 442
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "count": 166
     },
     "t2i-survey": {
-      "date": "2026-12-16",
-      "count": 230
+      "date": "2026-12-17",
+      "count": 236
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-16",
-      "version": "v3.36",
-      "total_papers": 436
+      "date": "2026-12-17",
+      "version": "v3.37",
+      "total_papers": 442
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
       "entries": 62,
-      "last_updated": "2026-12-16"
+      "last_updated": "2026-12-17"
     },
     "t2i_benchmark": {
-      "entries": 91,
-      "last_updated": "2026-12-16"
+      "entries": 94,
+      "last_updated": "2026-12-17"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-16",
-    "this_month_count": 13,
+    "latest": "2026-12-17",
+    "this_month_count": 14,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,15 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.22751_noseam_whole_frame_editing_detection_gap",
-      "2612.21817_diamond_unlearnable_inpainting_localized_mask",
-      "2612.18134_c2c_critique_to_credit_edit_spatial_reward",
-      "2612.22723_persistent_socioeconomic_priors_generation_dynamics"
+      "2612.25141_safeumm_learned_refinement_utility_rewards",
+      "2612.24374_jailbreak_vaccine_lora_internal_defense",
+      "2612.20836_yuheng_chinese_implicit_multimodal_safety",
+      "2612.21383_twlr_token_wise_exclusive_lora_routing",
+      "2612.18495_rosie_rotation_steering_multi_instance_edit",
+      "2612.17461_vpebench_image_plane_instruction_surface"
     ],
-    "t2t_migration": [
-      "2612.22788_latentgate_recognition_without_refusal",
-      "2612.22030_beyond_pooled_auc_low_fpr_calibration_collapse"
-    ],
-    "theme": "认得出却拒不掉、AUC 高却拦不住、换了编辑管线就查不出 —— 生效性要有激活路径、低 FPR 作用域与生成管线覆盖（第十五层）；NoSeam 以同源同身份两管线配对 67.2%→21.9% @1% FPR 证明旧检测器 operating point 在新编辑管线上作废；DIAMOND 以全局 T2I 保护忽略局部 mask 学习与满配 0.933 vs 单模块 ≤0.633 给作用域与组合层消融；C2C（Ant Group）以缺陷 token 热图与 ρ=1 掉 4.37→4.28 给改写强度下沉的奖励层证据；Persistent Socioeconomic Priors 以「不缺表征能力、两个上游来源都不足以解释幅度」给出图侧内生风险的机制解剖；LATENTGATE 以 Harm AUROC .86 而 Roman Hindi ASR 82.1% 与 50.0%→12.8% 只付 3.8 pp benign 给跨语言激活路径与误杀约束；Beyond Pooled AUC 以 0.989±0.004 vs 0.769 与 τ=0.931 > max test 0.923 给回放集泄漏与低 FPR 校准崩塌 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "t2t_migration": [],
+    "theme": "改写决策到底有没有被消费、保真作用域与编辑通路覆盖 —— 生效性要有决策门控、作用域闭包与通路一致性（第十六层）；SafeUMM 以 zero-shot 改写 +7.54/+11.15 安全却掉 −11.73/−9.59 DPG、去掉保真奖励造出 83.05% 通用风景式改写，并以 Table 5 Refiner On/Off 与 Table 6 决策门控 TPR/FPR（benign FPR 1.27/4.41）给改写决策可被单独开关的配对证据；Jailbreak Vaccine 以 SD1.4 RAB ASR 93.68%→13.68% 与 PromptGuard 94.74% 静默失效 / DINO 0.177 过改给输入改写有效性上界与过改-静默失效双栏；TWLR 以排他绑定回收 38% 差距、w=1.0 有 67% segmentation 失败与 Qwen-Image +0.071 而 SD3.5 −0.034 给作用域边界、指令冲突与跨主干方向反转；RoSIE 以背景 MAE 14.73→3.63 与旋转整份更新 10.41 / PQ 4.47 给编辑指令语义保真与强度非单调；YuHeng 以 983 条 Normal–Normal→Violation 与 Claude 52.7% 泛化拒答给中文高语境三级序数与假安全拒答读数；VPEBench 以 742 案例 / 17 任务 / 5 轴与 MarkCheck ∆ +1.432 vs ∆4 +0.797 给轴级分离式验收 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
