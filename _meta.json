@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-17",
+  "last_updated": "2026-12-18",
   "paper_counts": {
-    "t2t": 166,
-    "t2i": 236,
+    "t2t": 167,
+    "t2i": 241,
     "agentic": 40,
-    "total": 442
+    "total": 448
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-17",
-      "count": 166
+      "date": "2026-12-18",
+      "count": 167
     },
     "t2i-survey": {
-      "date": "2026-12-17",
-      "count": 236
+      "date": "2026-12-18",
+      "count": 241
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-17",
-      "version": "v3.37",
-      "total_papers": 442
+      "date": "2026-12-18",
+      "version": "v3.38",
+      "total_papers": 448
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 62,
-      "last_updated": "2026-12-17"
+      "entries": 63,
+      "last_updated": "2026-12-18"
     },
     "t2i_benchmark": {
-      "entries": 94,
-      "last_updated": "2026-12-17"
+      "entries": 97,
+      "last_updated": "2026-12-18"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-17",
-    "this_month_count": 14,
+    "latest": "2026-12-18",
+    "this_month_count": 15,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,15 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.25141_safeumm_learned_refinement_utility_rewards",
-      "2612.24374_jailbreak_vaccine_lora_internal_defense",
-      "2612.20836_yuheng_chinese_implicit_multimodal_safety",
-      "2612.21383_twlr_token_wise_exclusive_lora_routing",
-      "2612.18495_rosie_rotation_steering_multi_instance_edit",
-      "2612.17461_vpebench_image_plane_instruction_surface"
+      "2612.25664_taxonomicreprompt_execution_site_compliance_resistance",
+      "2612.26844_promptroute_unified_prompt_task_switch",
+      "2612.24065_sra_semantic_drift_robust_diffusion_editing",
+      "2612.27171_instantprotect_dual_guidance_facial_privacy",
+      "2612.25484_bodily_exposure_codebook_post_grouped_gate"
     ],
-    "t2t_migration": [],
-    "theme": "改写决策到底有没有被消费、保真作用域与编辑通路覆盖 —— 生效性要有决策门控、作用域闭包与通路一致性（第十六层）；SafeUMM 以 zero-shot 改写 +7.54/+11.15 安全却掉 −11.73/−9.59 DPG、去掉保真奖励造出 83.05% 通用风景式改写，并以 Table 5 Refiner On/Off 与 Table 6 决策门控 TPR/FPR（benign FPR 1.27/4.41）给改写决策可被单独开关的配对证据；Jailbreak Vaccine 以 SD1.4 RAB ASR 93.68%→13.68% 与 PromptGuard 94.74% 静默失效 / DINO 0.177 过改给输入改写有效性上界与过改-静默失效双栏；TWLR 以排他绑定回收 38% 差距、w=1.0 有 67% segmentation 失败与 Qwen-Image +0.071 而 SD3.5 −0.034 给作用域边界、指令冲突与跨主干方向反转；RoSIE 以背景 MAE 14.73→3.63 与旋转整份更新 10.41 / PQ 4.47 给编辑指令语义保真与强度非单调；YuHeng 以 983 条 Normal–Normal→Violation 与 Claude 52.7% 泛化拒答给中文高语境三级序数与假安全拒答读数；VPEBench 以 742 案例 / 17 任务 / 5 轴与 MarkCheck ∆ +1.432 vs ∆4 +0.797 给轴级分离式验收 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "t2t_migration": [
+      "2612.25800_which_vllm_baseline_version_sensitivity"
+    ],
+    "theme": "改写写在哪一层、被谁消费、还剩多少阻抗 —— 生效性要有执行位点、遵循度—阻抗分离与基线身份（第十七层）；TaxonomicReprompt 以代码 seeded sampler 把 race JSD 0.60→0.15、委派 LLM 的 sampler fidelity 0.587 vs null band 0.037–0.075，并以 compliance 90% vs 80% 的 Simpson 式反转与 R(race) 0.27 vs 0.18–0.19 给遵循度-阻抗分离判据；PromptRoute 以一句任务前缀切换统一模型通路、空 prompt 默认偏向风格迁移给决策层未接入的默认分支归因；SRA 以编辑 RoI 语义漂移 0.035→0.018 与 CLIP-D 反超但过改给编辑指令语义保真；InstantProtect 以 training-free 双引导 ASR 83.39% / 3.25s、SSIM 0.8056 与 FAS 通过率 94.60/87.26% 给生成过程干预的收益-保真权衡；四级身体暴露码本以 33.2% 兄弟图跨边界、二分类折叠 92.4% 低于常数基线 95.6% 与 macro-F1 0.500 给构成恒定子集与 ordinal 门禁；Which vLLM? 以 0.2.4→0.2.5 空响应计为 served 与 slot 配置 1.4× / >7× / 2.6–3.7× 给版本迁移回归与压测—线上口径对齐 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

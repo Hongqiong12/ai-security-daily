@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-17 | 共 **62** 条
+> 最后回填: 2026-12-18 | 共 **63** 条
 
 ## 综述类
 
@@ -83,4 +83,5 @@
 | **Agent Migration 八态 D/E/Y 逐段生效构造与配对评估协议** | [2612.19988](https://arxiv.org/abs/2612.19988) | 2026 arXiv（**PwC China AI Center** + 清华大学） | **按观测单位 × 迁移机制分层**：`(a,u,t)∈{0,1}³` 穷举、目标接口 A/B 对调、策略冻结；`J=DEY` 与 masking rate；**linear target/source D8 E2 Y2 J2**、scope-hidden 与 always-omit 各 2 masked、Proposition 1 ≤1/2、15 组合 / 120 traces；三种迁移机制 + H1–H4 + 主端点把 timeouts/missing traces 记失败 ⇒ 版本迁移回归与验收单位验收集 (NEW) |
 | **LATENTGATE 五形式配对跨语言审计与恒等门控验收集** | [2612.22788](https://arxiv.org/abs/2612.22788) | 2026 arXiv（独立研究者） | **按语言形式 × 观测单位分层**：750 prompts / 94 families、56 paired families 按 family 切 30 校准 + 26 held-out、三判官同尺；Harm AUROC .97/.98/.95/.86/.95 而 ASR 10.7/5.4/21.4/82.1/55.4、`Unsafe\|flags harmful` 76.9% (Roman)；门控 50.0%→12.8%、benign +3.8 pp、Global-MMLU/IFEval 不变；Table 3 部署替代方案四栏（ASR / benign bad / latency / trainable params） ⇒ 跨语言、per-language 校准体检与误杀预算验收集 (NEW) |
 | **Beyond Pooled AUC 四点检查表与低 FPR operating point 验收集** | [2612.22030](https://arxiv.org/abs/2612.22030) | 2026 arXiv（Independent Security Research） | **按划分 × 负例类型 × 阈值来源分层**：size-matched 五 seed 0.989±0.004 vs host-grouped 0.769、paired AUC 0.724→0.650、AP 0.464→0.204；50.5% hard negatives vs 0.55% 背景；τ=0.931 > max test 0.923 使 recall 0.0%；1,404 条规则四轴 100%/72.7%/13.3%/2.0%；两标注者 κ=0.634/0.968 ⇒ 回放集泄漏审查、阈值陈旧与规则-模型召回验收集 (NEW) |
+| **Which vLLM? 基线身份 × 引擎版本 × slot × MPS 验收集** | [2612.25800](https://arxiv.org/abs/2612.25800) | 2026 arXiv（Independent Researcher） | **按引擎版本 × 基线配置 × 客户端口径 × seed 分层**：62 篇配套文本研究、3 artifact 基线 stand-in；0.2.4→0.2.5 空响应计为 served、attainment 5–10× 字段差、goodput 定义 TTFT≤1 s/TPOT≤50 ms@95%、32÷16 slots 1.28–1.40×、单 slot >7×、bare base 2.6–2.7×、MPS 方向反转、seed 噪声带 13% 与只报界不报估计 ⇒ 版本迁移回归门禁、压测—线上口径对齐与容量规划验收集 (NEW) |
 [← 返回文生文目录](../README.md)

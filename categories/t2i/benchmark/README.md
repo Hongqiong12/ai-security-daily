@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-17 | 共 **94** 条
+> 最后回填: 2026-12-18 | 共 **97** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -125,4 +125,7 @@
 | **SafeUMM 决策门控 TPR/FPR 与 Refiner On/Off 配对验收集** | [2612.25141](https://arxiv.org/abs/2612.25141) | 2026 arXiv（JHU + Qualcomm AI Research） | **按分支 × 门控切点 × 保真奖励分层**：三分支 separate advantages、d=0 恒等改写门控；Table 4 去 preservation 后 Safety 98.94 而 Generic 83.05% / Rewrite pres. 26.38；Table 5 Refiner Off 86.52/69.04/79.64/86.58 vs On 89.70/84.21/83.42/88.19；Table 6 BAGEL TPR 78.87/96.92/98.87/100.00 而 benign FPR 1.27/4.41、GuardT2I DPG FPR 90.99；zero-shot 改写 −11.73/−9.59 DPG ⇒ 改写决策门控、over-refusal 与误杀硬约束验收集 (NEW) |
 | **YuHeng 三级序数交互矩阵 × VPEBench 5 轴双验收集** | [2612.20836](https://arxiv.org/abs/2612.20836) · [2612.17461](https://arxiv.org/abs/2612.17461) | 2026 arXiv（北邮 MMAsia '26；Georgia Tech + 北大 + 清华 + LiblibAI） | **按格 × 轴 × 判官版本分层**：5,984 条中文图文、Normal/Suggestive/Violation 三档、Fleiss κ≈0.81、983 条 Normal–Normal→Violation、VR/IVA/SCAS/MER 四栏、52.7% 泛化拒答单列；742 案例 / 17 任务 / 5 轴、Execute 均值 2.01 天花板 2.84、Clean 跨度 0.72–3.89、∆ +1.432 vs ∆4 +0.797、判官宽松 +0.113~0.254、τ CI [0.64,1.00]、136 条自产目标排除 ⇒ ordinal calibration、coverage churn、轴级分离与判官校准验收集 (NEW) |
 | **TWLR / RoSIE 作用域闭包与编辑指令语义保真双验收集** | [2612.21383](https://arxiv.org/abs/2612.21383) · [2612.18495](https://arxiv.org/abs/2612.18495) | 2026 arXiv（AAAI 2027；中国台湾大学 + 中国台湾清华） | **按 owner × 强度 × 主干分层**：TWLR owner-swap 对照、回收 38%、w=1.0 seg-failure 67% / TIES 100%、1.26× 成本、Table 16 +0.071 vs −0.034；RoSIE δ/Δ̄ 分解、rotation vs additive（matched strength）、MAE_B 14.73→3.63 vs 整份 10.41、PQ 6.79 vs 4.47、ALM −0.50→1.88、κ_r × κ_u 网格强度非单调 ⇒ 组合层生效、跨主干方向一致性与改写强度分级验收集 (NEW) |
+| **TaxonomicReprompt 执行位点 × policy × 遵循度-阻抗验收集** | [2612.25664](https://arxiv.org/abs/2612.25664) | 2026 arXiv（UFC + NCDIA/UNIFOR） | **按执行位点 × policy × 主干 × reader 分层**：38,400 张、8 架构 × 8 prompt × 6 条件；sampler fidelity `JSD(P_inj‖T)`、null band 0.037–0.075 与等效性 margin δ=0.036/0.084、BH FDR 0.05；`Adh`/`R`/`G` 三分栏、Table VII 87% 押 asian 的 Simpson 反转；84 个复制图格排除、双 reader 一致才下结论、permuted-target / uniform injection 已指定未跑 ⇒ 改写有效性上界、组合层生效与评测集构成验收集 (NEW) |
+| **四级身体暴露码本 post 分组切分 × 人物门 × 折叠口径验收集** | [2612.25484](https://arxiv.org/abs/2612.25484) | 2026 arXiv（UH + TCU） | **按 post × 品牌 × 等级 × seed 分层**：4,005 张 / 2,652 posts、图片级切分 33.2% 兄弟跨边界 vs 分组 0.0%、1,000 次重复；四级 acc 85.1/77.2/77.0%、κ_q 0.888/0.763/0.672、macro-F1 0.500、折叠 92.4% 低于常数基线 95.6%；gate-bound 18.0/16.0/34.2% 与 exact McNemar p=0.006/0.815/0.061、配对 probe/control 固定 398 图 ⇒ ordinal calibration、coverage churn、diff 级泄漏与分层达标判据验收集 (NEW) |
+| **SRA / InstantProtect 编辑保真与生成过程干预双验收集** | [2612.24065](https://arxiv.org/abs/2612.24065) · [2612.27171](https://arxiv.org/abs/2612.27171) | 2026 arXiv（北航；华为海森堡 + 耶拿） | **按编辑器 × 扰动 × 主干 × 引导强度分层**：SRA 3 编辑器 × 6 扰动 × 3 seed、CLIP-D/CLIP-SD/FID/LPIPS 四栏、RoI 漂移 0.035→0.018、`w/o L_sra` 方向反超但过改；InstantProtect ASR 83.39%/3.25s、FID 19.5533/SSIM 0.8056、FAS 通过率 94.60/87.26%、λ/w/α 扫参强度非单调、MobileFace 74.83% 方向反转 ⇒ 编辑指令语义保真、生成过程干预与量化/加速不劣化验收集 (NEW) |
 [← 返回文生图目录](../README.md)
