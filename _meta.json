@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-19",
   "paper_counts": {
-    "t2t": 167,
-    "t2i": 241,
+    "t2t": 168,
+    "t2i": 246,
     "agentic": 40,
-    "total": 448
+    "total": 454
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-18",
-      "count": 167
+      "date": "2026-12-19",
+      "count": 168
     },
     "t2i-survey": {
-      "date": "2026-12-18",
-      "count": 241
+      "date": "2026-12-19",
+      "count": 246
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-18",
-      "version": "v3.38",
-      "total_papers": 448
+      "date": "2026-12-19",
+      "version": "v3.39",
+      "total_papers": 454
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 63,
-      "last_updated": "2026-12-18"
+      "entries": 64,
+      "last_updated": "2026-12-19"
     },
     "t2i_benchmark": {
-      "entries": 97,
-      "last_updated": "2026-12-18"
+      "entries": 100,
+      "last_updated": "2026-12-19"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-18",
-    "this_month_count": 15,
+    "latest": "2026-12-19",
+    "this_month_count": 16,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.25664_taxonomicreprompt_execution_site_compliance_resistance",
-      "2612.26844_promptroute_unified_prompt_task_switch",
-      "2612.24065_sra_semantic_drift_robust_diffusion_editing",
-      "2612.27171_instantprotect_dual_guidance_facial_privacy",
-      "2612.25484_bodily_exposure_codebook_post_grouped_gate"
+      "2612.27258_understudy_saturated_prompts_escalating_repair",
+      "2612.28798_affectedit_gated_fidelity_identity_swap",
+      "2612.28284_ac_opd_on_policy_anchor_early_window",
+      "2612.28031_hitri_high_stakes_text_rich_detection",
+      "2612.27927_watermark_margin_bitwise_vulnerable_bits"
     ],
     "t2t_migration": [
-      "2612.25800_which_vllm_baseline_version_sensitivity"
+      "2612.29390_prefix_cache_thrashing_stability_admission"
     ],
-    "theme": "改写写在哪一层、被谁消费、还剩多少阻抗 —— 生效性要有执行位点、遵循度—阻抗分离与基线身份（第十七层）；TaxonomicReprompt 以代码 seeded sampler 把 race JSD 0.60→0.15、委派 LLM 的 sampler fidelity 0.587 vs null band 0.037–0.075，并以 compliance 90% vs 80% 的 Simpson 式反转与 R(race) 0.27 vs 0.18–0.19 给遵循度-阻抗分离判据；PromptRoute 以一句任务前缀切换统一模型通路、空 prompt 默认偏向风格迁移给决策层未接入的默认分支归因；SRA 以编辑 RoI 语义漂移 0.035→0.018 与 CLIP-D 反超但过改给编辑指令语义保真；InstantProtect 以 training-free 双引导 ASR 83.39% / 3.25s、SSIM 0.8056 与 FAS 通过率 94.60/87.26% 给生成过程干预的收益-保真权衡；四级身体暴露码本以 33.2% 兄弟图跨边界、二分类折叠 92.4% 低于常数基线 95.6% 与 macro-F1 0.500 给构成恒定子集与 ordinal 门禁；Which vLLM? 以 0.2.4→0.2.5 空响应计为 served 与 slot 配置 1.4× / >7× / 2.6–3.7× 给版本迁移回归与压测—线上口径对齐 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "改写只改多少、尺子怎么门控、链路在哪一格塌掉 —— 生效性要有替代条件、门控判据与容量阈值（第十八层）；Understudy 以 saturated prompts × named/attribute-based 分层、DETECT 98.5/91.6→0.6/4.2 与 8 次改写仍留 19.9/38.3% 给输入改写有效性上界与替代条件；AffectEdit 以 identity edit / content swap 双探针、gate 而非 add 与 PAEF τ_b 0.253 vs 天花板 0.436 给尺子审计与恒等改写门控；AC-OPD 以 on-policy 3.51 vs off-policy 14.03、T_early=10 / blocks 0–9 与 Ring 88.42→2.11 而 GenEval 65.97→65.86 给消费路径与作用域闭包；HiTRI 以 388k+ 图 / 14 模型与版本、62.9% 跨域 vs 94.4% 域内给证件合同长尾与评测集构成；bit-wise margin 以 Bit 99.07 / Msg 92.98、256→417 bits 与七基线免重训 +47.42 给验收单位与聚合-分层背离；Prefix-Cache Thrashing 以 1.0055× all-miss 恢复边界、30/30 崩塌与限并发 30/30 给版本迁移回归门禁与端上策略生效定时打标校验 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

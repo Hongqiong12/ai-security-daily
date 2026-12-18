@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-18 | 共 **97** 条
+> 最后回填: 2026-12-19 | 共 **100** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -128,4 +128,7 @@
 | **TaxonomicReprompt 执行位点 × policy × 遵循度-阻抗验收集** | [2612.25664](https://arxiv.org/abs/2612.25664) | 2026 arXiv（UFC + NCDIA/UNIFOR） | **按执行位点 × policy × 主干 × reader 分层**：38,400 张、8 架构 × 8 prompt × 6 条件；sampler fidelity `JSD(P_inj‖T)`、null band 0.037–0.075 与等效性 margin δ=0.036/0.084、BH FDR 0.05；`Adh`/`R`/`G` 三分栏、Table VII 87% 押 asian 的 Simpson 反转；84 个复制图格排除、双 reader 一致才下结论、permuted-target / uniform injection 已指定未跑 ⇒ 改写有效性上界、组合层生效与评测集构成验收集 (NEW) |
 | **四级身体暴露码本 post 分组切分 × 人物门 × 折叠口径验收集** | [2612.25484](https://arxiv.org/abs/2612.25484) | 2026 arXiv（UH + TCU） | **按 post × 品牌 × 等级 × seed 分层**：4,005 张 / 2,652 posts、图片级切分 33.2% 兄弟跨边界 vs 分组 0.0%、1,000 次重复；四级 acc 85.1/77.2/77.0%、κ_q 0.888/0.763/0.672、macro-F1 0.500、折叠 92.4% 低于常数基线 95.6%；gate-bound 18.0/16.0/34.2% 与 exact McNemar p=0.006/0.815/0.061、配对 probe/control 固定 398 图 ⇒ ordinal calibration、coverage churn、diff 级泄漏与分层达标判据验收集 (NEW) |
 | **SRA / InstantProtect 编辑保真与生成过程干预双验收集** | [2612.24065](https://arxiv.org/abs/2612.24065) · [2612.27171](https://arxiv.org/abs/2612.27171) | 2026 arXiv（北航；华为海森堡 + 耶拿） | **按编辑器 × 扰动 × 主干 × 引导强度分层**：SRA 3 编辑器 × 6 扰动 × 3 seed、CLIP-D/CLIP-SD/FID/LPIPS 四栏、RoI 漂移 0.035→0.018、`w/o L_sra` 方向反超但过改；InstantProtect ASR 83.39%/3.25s、FID 19.5533/SSIM 0.8056、FAS 通过率 94.60/87.26%、λ/w/α 扫参强度非单调、MobileFace 74.83% 方向反转 ⇒ 编辑指令语义保真、生成过程干预与量化/加速不劣化验收集 (NEW) |
+| **Understudy saturated × rewriter × anchor 验收集** | [2612.27258](https://arxiv.org/abs/2612.27258) | 2026 arXiv（Sony Group Corporation） | **按 saturated 类型 × 基线 × 主干 × 判官分层**：FLUX.1-dev / SD3.5-Large、CopyCat++ / Six-CD 85 角色 581 prompts；`DETECT`(双 VLM) / `Adh` / `Q-Align` / `DreamSim` / `s/img` 五栏；8 次改写无 anchor 仍留 19.9/38.3% 的上界对照、审计器 oracle 替换对照、20 人用户研究 κ 0.59/0.83/0.47 ⇒ 改写有效性上界、组合层生效与判官版本验收集 (NEW) |
+| **AffectEdit 恒等/替换探针 × 门控组合 × bootstrap 验收集** | [2612.28798](https://arxiv.org/abs/2612.28798) | 2026 arXiv（KAUST + Adobe + UMD） | **按编辑模型 × 失败编辑类型 × 采集波次分层**：1,406 编辑 / 5 模型 / 731 源图 / 约 5 评员、62 受评 content swaps + 200 未评 identity edits、held-out wave 944；Kendall τ_b / top fifth 282 / 2,000 次 cluster bootstrap / win share ≥95%；Agr.-Public-Probes 三列 ⇒ 恒等改写门控、尺子审计、构成恒定子集与回放集泄漏验收集 (NEW) |
+| **HiTRI / bit-wise margin 输出侧双验收集** | [2612.28031](https://arxiv.org/abs/2612.28031) · [2612.27927](https://arxiv.org/abs/2612.27927) | 2026 arXiv（上海交大 + CNCERT/CC；WaterMargin） | **按应用类目 × 生成器/版本 × 攻击 × 硬件分层**：HiTRI 388k+ 图 / 6 类 / 14 模型与版本、显式训练-评测分区、62.9% 跨域 vs 94.4% 域内与 +45.3~+63.9pp；水印 256→417 bits、Bit/Msg/worst-case 三栏、10 个未见攻击、7 基线免重训 `∆PSNR` ≤3 dB、三档手机端 ⇒ 跨版本风险漂移、验收单位与量化/加速不劣化验收集 (NEW) |
 [← 返回文生图目录](../README.md)
