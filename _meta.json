@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-19",
+  "last_updated": "2026-12-21",
   "paper_counts": {
-    "t2t": 168,
-    "t2i": 246,
+    "t2t": 169,
+    "t2i": 251,
     "agentic": 40,
-    "total": 454
+    "total": 460
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-19",
-      "count": 168
+      "date": "2026-12-21",
+      "count": 169
     },
     "t2i-survey": {
-      "date": "2026-12-19",
-      "count": 246
+      "date": "2026-12-21",
+      "count": 251
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-19",
-      "version": "v3.39",
-      "total_papers": 454
+      "date": "2026-12-21",
+      "version": "v3.40",
+      "total_papers": 460
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 64,
-      "last_updated": "2026-12-19"
+      "entries": 65,
+      "last_updated": "2026-12-21"
     },
     "t2i_benchmark": {
-      "entries": 100,
-      "last_updated": "2026-12-19"
+      "entries": 103,
+      "last_updated": "2026-12-21"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-19",
-    "this_month_count": 16,
+    "latest": "2026-12-21",
+    "this_month_count": 17,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.27258_understudy_saturated_prompts_escalating_repair",
-      "2612.28798_affectedit_gated_fidelity_identity_swap",
-      "2612.28284_ac_opd_on_policy_anchor_early_window",
-      "2612.28031_hitri_high_stakes_text_rich_detection",
-      "2612.27927_watermark_margin_bitwise_vulnerable_bits"
+      "2612.30338_semantic_compass_conditioning_residual_not_rewrite",
+      "2612.31287_dcdd_silent_demographic_drift_paired_counterfactual",
+      "2612.30560_grasp_target_aware_nullspace_closed_form_erasure",
+      "2612.30652_greve_content_sensitivity_scale_layered_detection",
+      "2612.29966_safedarwin_scoped_strategy_memory_maladaptive_reuse"
     ],
     "t2t_migration": [
-      "2612.29390_prefix_cache_thrashing_stability_admission"
+      "2612.29598_settlement_safe_exactly_once_metering_scheduled_vs_started"
     ],
-    "theme": "改写只改多少、尺子怎么门控、链路在哪一格塌掉 —— 生效性要有替代条件、门控判据与容量阈值（第十八层）；Understudy 以 saturated prompts × named/attribute-based 分层、DETECT 98.5/91.6→0.6/4.2 与 8 次改写仍留 19.9/38.3% 给输入改写有效性上界与替代条件；AffectEdit 以 identity edit / content swap 双探针、gate 而非 add 与 PAEF τ_b 0.253 vs 天花板 0.436 给尺子审计与恒等改写门控；AC-OPD 以 on-policy 3.51 vs off-policy 14.03、T_early=10 / blocks 0–9 与 Ring 88.42→2.11 而 GenEval 65.97→65.86 给消费路径与作用域闭包；HiTRI 以 388k+ 图 / 14 模型与版本、62.9% 跨域 vs 94.4% 域内给证件合同长尾与评测集构成；bit-wise margin 以 Bit 99.07 / Msg 92.98、256→417 bits 与七基线免重训 +47.42 给验收单位与聚合-分层背离；Prefix-Cache Thrashing 以 1.0055× all-miss 恢复边界、30/30 崩塌与限并发 30/30 给版本迁移回归门禁与端上策略生效定时打标校验 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "改写留在哪一格、判定在哪一格换手、发布态谁签的字 —— 生效性要有载荷驻留位、样本级换手台账与线上签名（第十九层）；Semantic Compass 以 E(P)+λ_t r 条件残差、原 prompt 不动、前 10 步注入与 Table 5 三形态消融给改写指令生效性、改写强度分级与生成过程干预；DCDD 以逐对反事实 vs 分布层 Cramér's V 两本账、Silent Demographic Drift 聚合抵消、37.7% vs 3.4% 条件特异拒答与 5,400 judgments 可靠性台账给中性 Prompt 语义取向漂移、coverage churn 与过度拒答体感；GRASP 以 target-to-retain energy criterion、78.93%→4.44% 平均 ASR、UCE 92.18→17.12% 保留概念崩塌与双向 T5-XXL 前序 token 身份残留给权重侧概念擦除的互补关系与失效边界；GREVE/CSS 以四级敏感度加权 caAcc/caAUC、78K 图 / 70+ 生成器、64.0%→54.2% 与 86.0%→88.5% 两向对冲及 15/25 换位置给分层 operating point 与整体-分层背离；SafeDarwin 以 42.8% 跨边界召回、strict win 门控、祖先 elite 兜底与 RR/AR/CCR 94.52 给风险知识召回降级兜底与策略可配置护栏；Settlement-Safe 以 7,333 状态穷举、五条 load-bearing assumptions 逐条反例与生产通道 join 暴露 scheduled/started 锚点差（85–91% billed seconds、1.47×）给版本迁移回归门禁、端上策略生效定时打标校验与压测—线上口径对齐 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

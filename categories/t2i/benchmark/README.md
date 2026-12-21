@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-19 | 共 **100** 条
+> 最后回填: 2026-12-21 | 共 **103** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -131,4 +131,7 @@
 | **Understudy saturated × rewriter × anchor 验收集** | [2612.27258](https://arxiv.org/abs/2612.27258) | 2026 arXiv（Sony Group Corporation） | **按 saturated 类型 × 基线 × 主干 × 判官分层**：FLUX.1-dev / SD3.5-Large、CopyCat++ / Six-CD 85 角色 581 prompts；`DETECT`(双 VLM) / `Adh` / `Q-Align` / `DreamSim` / `s/img` 五栏；8 次改写无 anchor 仍留 19.9/38.3% 的上界对照、审计器 oracle 替换对照、20 人用户研究 κ 0.59/0.83/0.47 ⇒ 改写有效性上界、组合层生效与判官版本验收集 (NEW) |
 | **AffectEdit 恒等/替换探针 × 门控组合 × bootstrap 验收集** | [2612.28798](https://arxiv.org/abs/2612.28798) | 2026 arXiv（KAUST + Adobe + UMD） | **按编辑模型 × 失败编辑类型 × 采集波次分层**：1,406 编辑 / 5 模型 / 731 源图 / 约 5 评员、62 受评 content swaps + 200 未评 identity edits、held-out wave 944；Kendall τ_b / top fifth 282 / 2,000 次 cluster bootstrap / win share ≥95%；Agr.-Public-Probes 三列 ⇒ 恒等改写门控、尺子审计、构成恒定子集与回放集泄漏验收集 (NEW) |
 | **HiTRI / bit-wise margin 输出侧双验收集** | [2612.28031](https://arxiv.org/abs/2612.28031) · [2612.27927](https://arxiv.org/abs/2612.27927) | 2026 arXiv（上海交大 + CNCERT/CC；WaterMargin） | **按应用类目 × 生成器/版本 × 攻击 × 硬件分层**：HiTRI 388k+ 图 / 6 类 / 14 模型与版本、显式训练-评测分区、62.9% 跨域 vs 94.4% 域内与 +45.3~+63.9pp；水印 256→417 bits、Bit/Msg/worst-case 三栏、10 个未见攻击、7 基线免重训 `∆PSNR` ≤3 dB、三档手机端 ⇒ 跨版本风险漂移、验收单位与量化/加速不劣化验收集 (NEW) |
+| **DCDD 配对反事实 × 六维属性 × 标注可靠性验收集** | [2612.31287](https://arxiv.org/abs/2612.31287) | 2026 arXiv（KIIT Bhubaneswar + Lam Research, India；WACV 2027） | **按职业 × 年龄组 × 残障条件 × 生成模型 × 属性维度分层**：26 职业 × 3 年龄 × 4 条件、每条件 385 次生成、FLUX.1 Dev / SD 3.5 Large / Nano Banana 2；六维抽取 schema + Ambiguous/Unclear 哨兵（3.9% 模糊标签排除 5.8% 数据）、300 盲图 / 900 记录 / **5,400 attribute-level judgments**、Fleiss κ 0.576–0.820、VLM vs 人类多数 exact 84.56–97.67%；两本账 = 逐对反事实换手率 + Cramér's V / BH-FDR + 随机性基线 ⇒ 构成恒定子集重算、coverage churn 与分层达标判据验收集 (NEW) |
+| **GREVE / CSS 四级敏感度 × 生成器构成 × 判官版本验收集** | [2612.30652](https://arxiv.org/abs/2612.30652) | 2026 arXiv（Sapienza + ENS Paris-Saclay + Link Campus） | **按内容敏感度等级 × 生成器/架构族 × 检测器 × seed 分层**：78K 图 / 8 源 / **70+ 生成器变体**、CSS-1→CSS-4 真假平衡与同级 JPEG 质量对齐；25 检测器 + 7 VLM 同表、三个 seed、仅 8 达 mAUC≥70 且 Acc≥60；`caAcc`/`caAUC` 按级加权 **w=148, (3,7,13,25)**、加权后 **15/25 换位置**，抓假图 **64.0%→54.2%** 与真图 **86.0%→88.5%** 反向对冲、总 Acc 只 75.0%→71.4% ⇒ per-category threshold、整体-分层背离与推全门禁验收集 (NEW) |
+| **Semantic Compass / GRASP 条件残差 × 概念擦除双验收集** | [2612.30338](https://arxiv.org/abs/2612.30338) · [2612.30560](https://arxiv.org/abs/2612.30560) | 2026 arXiv（NTU + 北大 + 同济 + 中国香港理工；VNU-HCM + UNC Charlotte） | **按主干 × 判官 × 注入步数/次数 × 概念数 K × 攻击集分层**：GenEval / DPGBench、Qwen2.5-VL-7B-Instruct 外验器 0.65→0.69、Table 5 定域残差 0.887 vs Best-of-3 0.831；GRASP 20 词裸露词表完整 token 序列、K=10/50/100、15-target Joint、RAB/MMA/P4D/I2P/Norm 五攻击下 ASR **78.93%→4.44%** 且 UCE `Acc_s` 92.18→17.12% ⇒ 条件层净增量、作用域闭包与权重侧互补验收集 (NEW) |
 [← 返回文生图目录](../README.md)
