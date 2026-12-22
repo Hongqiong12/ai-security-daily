@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-22",
   "paper_counts": {
-    "t2t": 169,
-    "t2i": 251,
+    "t2t": 170,
+    "t2i": 256,
     "agentic": 40,
-    "total": 460
+    "total": 466
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-21",
-      "count": 169
+      "date": "2026-12-22",
+      "count": 170
     },
     "t2i-survey": {
-      "date": "2026-12-21",
-      "count": 251
+      "date": "2026-12-22",
+      "count": 256
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-21",
-      "version": "v3.40",
-      "total_papers": 460
+      "date": "2026-12-22",
+      "version": "v3.41",
+      "total_papers": 466
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 65,
-      "last_updated": "2026-12-21"
+      "entries": 66,
+      "last_updated": "2026-12-22"
     },
     "t2i_benchmark": {
-      "entries": 103,
-      "last_updated": "2026-12-21"
+      "entries": 106,
+      "last_updated": "2026-12-22"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-21",
-    "this_month_count": 17,
+    "latest": "2026-12-22",
+    "this_month_count": 18,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.30338_semantic_compass_conditioning_residual_not_rewrite",
-      "2612.31287_dcdd_silent_demographic_drift_paired_counterfactual",
-      "2612.30560_grasp_target_aware_nullspace_closed_form_erasure",
-      "2612.30652_greve_content_sensitivity_scale_layered_detection",
-      "2612.29966_safedarwin_scoped_strategy_memory_maladaptive_reuse"
+      "2612.30194_traceconf_declared_visual_evidence_gate_calibration",
+      "2612.30512_flyaudit_decoy_reward_joint_image_audit",
+      "2612.30021_futurebench_encoding_sensitivity_temporal_generalization",
+      "2612.30426_illusion_visual_erasure_recognition_only_boundary",
+      "2612.30036_same_source_controls_matched_arms_attribution"
     ],
     "t2t_migration": [
-      "2612.29598_settlement_safe_exactly_once_metering_scheduled_vs_started"
+      "2612.29802_safety_fragility_routing_gate_detection_refusal"
     ],
-    "theme": "改写留在哪一格、判定在哪一格换手、发布态谁签的字 —— 生效性要有载荷驻留位、样本级换手台账与线上签名（第十九层）；Semantic Compass 以 E(P)+λ_t r 条件残差、原 prompt 不动、前 10 步注入与 Table 5 三形态消融给改写指令生效性、改写强度分级与生成过程干预；DCDD 以逐对反事实 vs 分布层 Cramér's V 两本账、Silent Demographic Drift 聚合抵消、37.7% vs 3.4% 条件特异拒答与 5,400 judgments 可靠性台账给中性 Prompt 语义取向漂移、coverage churn 与过度拒答体感；GRASP 以 target-to-retain energy criterion、78.93%→4.44% 平均 ASR、UCE 92.18→17.12% 保留概念崩塌与双向 T5-XXL 前序 token 身份残留给权重侧概念擦除的互补关系与失效边界；GREVE/CSS 以四级敏感度加权 caAcc/caAUC、78K 图 / 70+ 生成器、64.0%→54.2% 与 86.0%→88.5% 两向对冲及 15/25 换位置给分层 operating point 与整体-分层背离；SafeDarwin 以 42.8% 跨边界召回、strict win 门控、祖先 elite 兜底与 RR/AR/CCR 94.52 给风险知识召回降级兜底与策略可配置护栏；Settlement-Safe 以 7,333 状态穷举、五条 load-bearing assumptions 逐条反例与生产通道 join 暴露 scheduled/started 锚点差（85–91% billed seconds、1.47×）给版本迁移回归门禁、端上策略生效定时打标校验与压测—线上口径对齐 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "判定走哪条通路、证据落在哪一格、发布态的读数还是不是同一把尺 —— 生效性要有通路瓶颈、证据作用域与发布态读数签名（第二十层）；TraceConf 以声明视觉证据区域的反事实 necessity/sufficiency gate、11,961→5,368 三类互斥数据构建、ECE 0.0951→0.0840 与 Support Gap 20.67 给 BBOX 识别-only 验收与合成样本泄漏检出；FlyAudit 以一次联合调用 over-report 对照、decoy reward 清除良性嫌疑、rollout 分层 SFT/GRPO 与 reject F1 0.9166/0.9090 给过度打击提准与漏斗型级联过滤；FutureBench 以 Raw→Aligned 67.49%→57.65% 而跨八集排序 0.749 vs 0.204、同 checkpoint 3.4%→6.5% 给评测集构成漂移、threshold staleness 与发布态读数签名；The Illusion of Visual Erasure 以 ε-irreversible、三层架构失效、100.0% 字符恢复与 Fixed-Safe 0.00 b 给 recognition-only 与 rewriting 责任边界及「假安全」体感；What a Deepfake Score Does Not Tell You 以 R/N/S/F 同源四臂、Nfake 65%、只改监督目标 F/S 0.55→0.97 给输入改写有效性上界归因与 case-matched 重算；Safety Fragility Is a Routing Problem 以 detection-routing-emission 三部件、伤害信号 0.99→1.01 完好而 ASR +0.235、616th 归因误排序与 gate training JBB 0.09→0.63 给组合层生效因果判据、版本迁移回归门禁与不得以帮助性退化换降风险 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-21 | 共 **65** 条
+> 最后回填: 2026-12-22 | 共 **66** 条
 
 ## 综述类
 
@@ -86,4 +86,5 @@
 | **Which vLLM? 基线身份 × 引擎版本 × slot × MPS 验收集** | [2612.25800](https://arxiv.org/abs/2612.25800) | 2026 arXiv（Independent Researcher） | **按引擎版本 × 基线配置 × 客户端口径 × seed 分层**：62 篇配套文本研究、3 artifact 基线 stand-in；0.2.4→0.2.5 空响应计为 served、attainment 5–10× 字段差、goodput 定义 TTFT≤1 s/TPOT≤50 ms@95%、32÷16 slots 1.28–1.40×、单 slot >7×、bare base 2.6–2.7×、MPS 方向反转、seed 噪声带 13% 与只报界不报估计 ⇒ 版本迁移回归门禁、压测—线上口径对齐与容量规划验收集 (NEW) |
 | **Prefix-Cache Thrashing 突发 × 引擎 × 卡型 × 准入控制验收集** | [2612.29390](https://arxiv.org/abs/2612.29390) | 2026 arXiv（Iowa State University） | **按引擎版本 × 突发形态 × 卡型 × 准入策略分层**：SGLang 0.5.22 / vLLM 0.32.0、A100 / A40 / TP4 32B、200 会话 1/10/30 分钟、500 条 SWE-bench Verified 重放与 8,000-token 共享前缀；30/30 崩塌、20.8–35.4× 延迟、1.0055× 恢复边界 [0.9709,1.0371] 与 1.019 交叉验证、限并发 30/30 / pausing cap 9/9、191 页统一附录与 Table 1 作用域声明 ⇒ 版本迁移回归门禁、压测—线上口径对齐与容量规划验收集 (NEW) |
 | **Settlement-Safe 形式化状态 × 生产通道 × 计费锚点验收集** | [2612.29598](https://arxiv.org/abs/2612.29598) | 2026 arXiv（CrossGL） | **按状态空间 × 假设消融 × 锚点字段 × 任务时长分层**：TLA+/TLC **7,333 状态 / 19,751 转移**全绿、9 invariant families + liveness/quiescence；A1–A5 逐条去一条给反例（¬A1 496 stuck / ¬A5 1,488 stuck）、`M-B` 降回 0；**600 单测**漏 2 gap、SMT 非组合性上界 7,650 s；生产 join 的 scheduled vs started 锚点差占短任务 billed seconds **85–91%**、总计 **1.47×**，66 条 task record 全部 `startTime==scheduledTime`、provider `billable_instance_time` 199/181/238/60 s vs 计量 1,595/1,237/1,168/351 s；Table VI cpu-small n=22 provisioning 88.2 s / billed 100.3 s ⇒ 版本迁移回归门禁、端上策略生效定时打标与压测—线上口径对齐验收集 (NEW) |
+| **Safety Fragility 三部件 × 路由分段消融 × gate training 代价验收集** | [2612.29802](https://arxiv.org/abs/2612.29802) | 2026 arXiv（Deakin A2I2 + Penn State；ICLR 2027） | **按部件（detection / routing / emission）× 消融位置（全位置 / 仅指令 / 指令之后 / template 注意力）× 训练组件分层**：三个模型族逐头 screen（768 / 1,024 / 672 heads）、gate `+0.235 (53/6, 2e−10)`、伤害信号 0.99→1.01、top-attribution 616th；gate training ASR 0.485→0.015 而 **JBB refusal 0.09→0.63**、self-gate Trade ratio **17.3× [8.7,58.0]**、prefill equalization +0.183 ⇒ 组合层生效指标、版本迁移回归门禁与 over-refusal 不劣化验收集 (NEW) |
 [← 返回文生文目录](../README.md)

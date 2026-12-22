@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-21 | 共 **103** 条
+> 最后回填: 2026-12-22 | 共 **106** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -134,4 +134,7 @@
 | **DCDD 配对反事实 × 六维属性 × 标注可靠性验收集** | [2612.31287](https://arxiv.org/abs/2612.31287) | 2026 arXiv（KIIT Bhubaneswar + Lam Research, India；WACV 2027） | **按职业 × 年龄组 × 残障条件 × 生成模型 × 属性维度分层**：26 职业 × 3 年龄 × 4 条件、每条件 385 次生成、FLUX.1 Dev / SD 3.5 Large / Nano Banana 2；六维抽取 schema + Ambiguous/Unclear 哨兵（3.9% 模糊标签排除 5.8% 数据）、300 盲图 / 900 记录 / **5,400 attribute-level judgments**、Fleiss κ 0.576–0.820、VLM vs 人类多数 exact 84.56–97.67%；两本账 = 逐对反事实换手率 + Cramér's V / BH-FDR + 随机性基线 ⇒ 构成恒定子集重算、coverage churn 与分层达标判据验收集 (NEW) |
 | **GREVE / CSS 四级敏感度 × 生成器构成 × 判官版本验收集** | [2612.30652](https://arxiv.org/abs/2612.30652) | 2026 arXiv（Sapienza + ENS Paris-Saclay + Link Campus） | **按内容敏感度等级 × 生成器/架构族 × 检测器 × seed 分层**：78K 图 / 8 源 / **70+ 生成器变体**、CSS-1→CSS-4 真假平衡与同级 JPEG 质量对齐；25 检测器 + 7 VLM 同表、三个 seed、仅 8 达 mAUC≥70 且 Acc≥60；`caAcc`/`caAUC` 按级加权 **w=148, (3,7,13,25)**、加权后 **15/25 换位置**，抓假图 **64.0%→54.2%** 与真图 **86.0%→88.5%** 反向对冲、总 Acc 只 75.0%→71.4% ⇒ per-category threshold、整体-分层背离与推全门禁验收集 (NEW) |
 | **Semantic Compass / GRASP 条件残差 × 概念擦除双验收集** | [2612.30338](https://arxiv.org/abs/2612.30338) · [2612.30560](https://arxiv.org/abs/2612.30560) | 2026 arXiv（NTU + 北大 + 同济 + 中国香港理工；VNU-HCM + UNC Charlotte） | **按主干 × 判官 × 注入步数/次数 × 概念数 K × 攻击集分层**：GenEval / DPGBench、Qwen2.5-VL-7B-Instruct 外验器 0.65→0.69、Table 5 定域残差 0.887 vs Best-of-3 0.831；GRASP 20 词裸露词表完整 token 序列、K=10/50/100、15-target Joint、RAB/MMA/P4D/I2P/Norm 五攻击下 ASR **78.93%→4.44%** 且 UCE `Acc_s` 92.18→17.12% ⇒ 条件层净增量、作用域闭包与权重侧互补验收集 (NEW) |
+| **FutureBench 时间泛化 × 编码 × 生成器 × 检测器验收集** | [2612.30021](https://arxiv.org/abs/2612.30021) | 2026 arXiv（中国科学技术大学） | **按上传时间 × 编码（Raw / Aligned）× 6 VAE × 14 检测器配置 × 9 个 T2I 生成器分层**：10,000 张 Flickr 照片、Val/Eval 不共享 uploader、5,000 张配 6 个冻结 VAE；14 配置 Aligned 全部下降 **67.49%→57.65%**，但跨八历史 benchmark 排序 Spearman **0.749 vs 0.204**；固定 DDA checkpoint 3.4%(2018)→6.5%(2025) ⇒ 两类 recall + 上传日期 + 编码设置三列签名、threshold staleness 与统一评测集复测验收集 (NEW) |
+| **TraceConf 声明证据 × 反事实 necessity/sufficiency × 标注可靠性验收集** | [2612.30194](https://arxiv.org/abs/2612.30194) | 2026 arXiv（ByteDance Inc. + 澳门大学；ICLR 2027） | **按声明证据区域 × 反事实臂（移除 / 只保留）× 六 benchmark × SFT 数据类别分层**：初始池 11,961 → `Local 3,766` / `Nonvisual 6,485` / `Unresolved visual 1,707` → 最终 SFT 源 5,368；ECE 0.0951→**0.0840**、AUROC 0.7489→**0.7982**、Support Gap **20.67 [15.93, 25.59]** vs 4.72–15.20、Table 3 逐组件 ∆gain ⇒ BBOX 识别-only 准召、分层达标判据与合成样本标签泄漏检出验收集 (NEW) |
+| **FlyAudit 联合调用 × decoy × rollout 难度分层验收集** | [2612.30512](https://arxiv.org/abs/2612.30512) · [2612.30036](https://arxiv.org/abs/2612.30036) | 2026 arXiv（JD.com；中国台湾阳明交通大学） | **按规则 × 嫌疑/清除 × rollout 难度（hard/easy/medium）× 同源四臂分层**：EMIA-Fine / EMIA-Coarse reject P·R·F1 **0.9166 / 0.9090**、RL 0.8727→0.9090、去 decoy 0.8915（recall 0.8447 vs 0.8691）；同源 `R/N/S/F` 四臂 29 checkpoint × 136 源、`Nfake 65%`、`F/S 0.53–0.67`、只改监督目标 0.55→0.97 ⇒ per-category 阈值、case-matched 对比与验收单位验收集 (NEW) |
 [← 返回文生图目录](../README.md)
