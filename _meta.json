@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "paper_counts": {
-    "t2t": 171,
-    "t2i": 261,
+    "t2t": 172,
+    "t2i": 266,
     "agentic": 40,
-    "total": 472
+    "total": 478
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-23",
-      "count": 171
+      "date": "2026-12-24",
+      "count": 172
     },
     "t2i-survey": {
-      "date": "2026-12-23",
-      "count": 261
+      "date": "2026-12-24",
+      "count": 266
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-23",
-      "version": "v3.42",
-      "total_papers": 472
+      "date": "2026-12-24",
+      "version": "v3.43",
+      "total_papers": 478
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 67,
-      "last_updated": "2026-12-23"
+      "entries": 68,
+      "last_updated": "2026-12-24"
     },
     "t2i_benchmark": {
-      "entries": 109,
-      "last_updated": "2026-12-23"
+      "entries": 113,
+      "last_updated": "2026-12-24"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-23",
-    "this_month_count": 19,
+    "latest": "2026-12-24",
+    "this_month_count": 20,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.33002_auic_multimodal_query_rewrite_proactive_retrieval",
-      "2612.34704_joint_attention_localized_unsafe_suppression_mmdit",
-      "2612.32205_decodable_not_routed_visual_refusal_direction",
-      "2612.32764_agentic_verification_faithful_image_editing",
-      "2612.32317_apple_prompt_layer_12category_t2i_guardrail"
+      "2612.36844_ewim_spatially_targeted_concept_unlearning",
+      "2612.37383_self_authenticating_diffusion_watermark_tamper",
+      "2612.31664_tracing_compositional_instability_mmdit",
+      "2612.36351_elasticrank_fine_grained_quality_latency",
+      "2612.37735_cross_model_t2i_bias_assessment_mitigation"
     ],
     "t2t_migration": [
-      "2612.32842_stale_cache_live_safety_interventions"
+      "2612.36131_suffix_cache_staleness_self_persisting_injection"
     ],
-    "theme": "改写写进哪一格、判定经哪条路、版本换了策略还在不在端上 —— 生效性要有消费位点、条件路由与端上版本指纹（第二十一层）；AUIC 以 QR→PI→RAD 顺序消融（w/o QR SIUO 87.42→53.29、PI before QR 83.83）、retrieval-based matching reward 与 Over-Safety/Helpfulness 双账给输入侧改写的执行位点与风险知识召回顺序；Where Safety Lives in Joint Attention 以 family×depth activation patching、文本侧 KV Top-8 块（I2P* 0.060 / FID 15.39 vs 全局 QKV 0.070/17.22）与 patching–fine-tuning gap 给出图侧内生风险干预；Decodable but Not Routed 以 AUROC ≥0.99 被 bag-of-words 打平、28% 窄带路由（layers 16–21）与消融 0.98→0.00 给 decodable/expressed/causal 三格分离与图审 AB 验收列；Agentic Verification for Faithful Image Editing 以 candidate-independent recipe、乘性 gate 聚合、0.84/0.58 同保留率对照与 1,811,018→711,388（39.3%）给 I2I 编辑指令语义保真验收与分层达标判据；Recovering Apple's Prompt-Engineering Layer 以 12 类 T2I 护栏、50.3 MB int8 表、44 活体探针与 19.7→40.0 GiB / 210→323 bundles 纵向复盘给端上版本指纹与多入口一致性校验；Stale Cache Weakens Live Safety Interventions 以 R1/R2 两类风险分列、18% vs 3%、kill switch 94–100% 被忽略与只重算最后一轮 18%→4% / 25%→5% 给迁移回归门禁、定时打标与恢复窗口 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "改在哪一区域、判定凭哪份证据、状态藏在哪一格 —— 生效性要有区域作用域、证据分工与执行环境指纹（第二十二层）；EWiM 以概念/对象双掩码与 GEP 内外分列、SCR(Mo) 消融（U 0.580→0.614）和 NudeNet 595→122.7 而 FID 仅 +1.3 给 BBOX 识别-only 责任边界与「stronger erasure alone does not improve unbranding」；Self-Authenticating Diffusion Watermarking 以 provenance↔integrity 两列分账、tamper map 1.6 ms 与 E2E 2.200 s 给输出侧溯源与证据分工；Tracing Compositional Instability 以 depth×time 两轴、90.3% 初始正确中途翻转与 self-anchored steering（66.92→79.74）给改写指令生效性与生成过程干预；ElasticRank 以 36 格 operating menu 全格改善（中位 +10.0%）、optimality-gap 证书与 β×规则分层方向不一致给推理加速不劣化与推全门禁；跨模型 T2I 偏置评测以 420 prompts × 84,000 图 × 4 模型 × 3 分类器、pooled MAD −81~98% 而职业分层残留给输入改写有效性上界与整体-分层背离；Suffix-Cache Staleness 以 95.8% cache ghosts、clean/poisoned 文本完全相同、0% 检出与 100% 误报给版本迁移回归门禁、端上生效常态化校验、多入口送审事件覆盖与执行环境治理 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

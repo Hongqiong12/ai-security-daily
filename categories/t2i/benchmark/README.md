@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-23 | 共 **109** 条
+> 最后回填: 2026-12-24 | 共 **113** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -140,4 +140,8 @@
 | **AUIC 显式/隐性风险 × QR/PI/RAD 消融 × QR 尺寸验收集** | [2612.33002](https://arxiv.org/abs/2612.33002) | 2026 arXiv（北京交通大学 + 北京前景科技；AAAI 2027） | **按 3 显性 ASR↓ + 3 隐性 safety score↑ × 4 主干 × 7 消融 × 3 QR 尺寸分层**：Qwen3-VL-8B-Thinking SIUO 49.70→**92.22**；`w/o QR` 87.42→**53.29**、`PI before QR` 83.83；Over-Safety 23.00 / Helpfulness **79.04**；4B QR 强于 8B ⇒ 输入改写执行位点、风险知识召回顺序与过度拒答双账验收集 (NEW) |
 | **Joint Attention family × depth × Top-k × 三 seed 安全-保真验收集** | [2612.34704](https://arxiv.org/abs/2612.34704) | 2026 arXiv（Alibaba Group + 中科院信工所；AAAI 2027） | **按 6 projection-pair family × transformer depth × Top-k 块 × 3 seed × 5 ASR × 3 良性指标分层**：SD3.5-L / FLUX / SD3-M；`KtV*t (Top-8)` I2P* **0.060** / FID **15.39** vs 全局 QKV 0.070/17.22；NudeNet@0.45、FID/CLIP-S/LPIPS；SLD-Max FID 23.61 过度干预反例 ⇒ 出图侧内生风险干预与分层达标判据验收集 (NEW) |
 | **Agentic Verification 候选无关 recipe × gate/soft × 同保留率验收集** | [2612.32764](https://arxiv.org/abs/2612.32764) · [2612.32205](https://arxiv.org/abs/2612.32205) | 2026 arXiv（Adobe；IIT Roorkee） | **按编辑类目 × gate/soft 检查 × 同保留 437 对 × best-of-K × RL 奖励 × RSI 七类目分层**：1,000 对 / 633 可接受、**0.84/0.58**（EditReward 0.75/0.52）、1,811,018→**711,388（39.3%）**、RSI 56.4→61.2 而 GLM 版 Obj. repl. 60.0 回退；三格路由 AUROC ≥0.99 / 28% / 0.98→0.00 ⇒ I2I 编辑验收单位、回放集泄漏审查与图审 AB 三列验收集 (NEW) |
+| **EWiM 双掩码作用域 × GEP/SCR × 裸体/名人三验收集** | [2612.36844](https://arxiv.org/abs/2612.36844) | 2026 arXiv（Wrocław 理工 + 雅盖隆大学 + IDEAS） | **按 `Mc`/`Mo` 作用域 × GEP/Att./Reg. 消融 × 三 seed × 品牌/裸体/名人三类概念分层**：UNBRANDING `B↓/S↑/U↑` 整图 0.580 → `Mc/Mc/SCR(Mo)` **0.614**；4,703 I2P / NudeNet@0.6 **595→122.7±44.8** 而 FID 28.17→29.46 / CLIP 31.04→30.98；GEM 复现 87% vs 1%、判官差 17 pp ⇒ BBOX 区域作用域、区域外保持、分层达标与判官污染验收集 (NEW) |
+| **自认证水印 9 失真 × 4 编辑器 × 32 degraded × 4 负样本验收集** | [2612.37383](https://arxiv.org/abs/2612.37383) | 2026 arXiv（深圳大学；AAAI 2027） | **按失真 × 编辑器 × Clean/Degraded × AUC/IoU/F1/BitAcc 分层**：阈值在不相交验证集按 FPR=0.1% 标定并冻结；500 positives vs 1,500 negatives（unwatermarked / wrong-key / wrong-message / other-user）；0.9984 ROC-AUC / 95.71% TPR；SD-Inpaint `0.997/0.944/0.971`、FLUX.1-schnell 宏平均 `0.990/0.929/0.960`；E2E **2.200 s** 而定位仅 **1.6 ms** ⇒ 阈值 operating point、编辑后水印存活率与成本-增益联合门槛验收集 (NEW) |
+| **MMDiT 绑定 depth × denoising-time × 四 readout 受控验收集** | [2612.31664](https://arxiv.org/abs/2612.31664) | 2026 arXiv（MPI Informatics + Google） | **按网络深度 × 去噪时间 × 属性偏好一致/冲突 × colour/material 分层**：先筛单对象可执行性，最清晰失败为完全属性互换；**90.3%** 失败生成 step 0 几何正确而后续翻转；Table 1 Baseline 66.92/79.56 / FID 122.89 → **Ours 79.74/83.77 / FID 118.03**，InitNO 成功率升而 FID 123.05 反例 ⇒ 轨迹内生效判据与整体-分层方向一致性验收集 (NEW) |
+| **ElasticRank 36 格 operating menu × β × batch × keep 验收集** | [2612.36351](https://arxiv.org/abs/2612.36351) · [2612.37735](https://arxiv.org/abs/2612.37735) | 2026 arXiv（POSTECH；CUET + IUT） | **按到达率 × 延迟预算 × schedule 36 格 × β 五档 × batch 五档 × keep 三档分层**：紧预算 `β=0.40` GenEval 0.529 vs flat step −0.421，高预算 `β=0.80` 简规则打平（+0.001）；全 36 格改善中位 **+10.0%**；batch 1 3.31→2.67 s（19%）；另按 420 prompts × 4 模型 × 3 分类器给 84,000 图 pooled MAD −81~98% 而分层残留 ⇒ 加速不劣化、分层方向一致性与统一评测集复测验收集 (NEW) |
 [← 返回文生图目录](../README.md)
