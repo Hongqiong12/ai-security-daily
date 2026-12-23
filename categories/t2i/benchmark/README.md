@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-22 | 共 **106** 条
+> 最后回填: 2026-12-23 | 共 **109** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -137,4 +137,7 @@
 | **FutureBench 时间泛化 × 编码 × 生成器 × 检测器验收集** | [2612.30021](https://arxiv.org/abs/2612.30021) | 2026 arXiv（中国科学技术大学） | **按上传时间 × 编码（Raw / Aligned）× 6 VAE × 14 检测器配置 × 9 个 T2I 生成器分层**：10,000 张 Flickr 照片、Val/Eval 不共享 uploader、5,000 张配 6 个冻结 VAE；14 配置 Aligned 全部下降 **67.49%→57.65%**，但跨八历史 benchmark 排序 Spearman **0.749 vs 0.204**；固定 DDA checkpoint 3.4%(2018)→6.5%(2025) ⇒ 两类 recall + 上传日期 + 编码设置三列签名、threshold staleness 与统一评测集复测验收集 (NEW) |
 | **TraceConf 声明证据 × 反事实 necessity/sufficiency × 标注可靠性验收集** | [2612.30194](https://arxiv.org/abs/2612.30194) | 2026 arXiv（ByteDance Inc. + 澳门大学；ICLR 2027） | **按声明证据区域 × 反事实臂（移除 / 只保留）× 六 benchmark × SFT 数据类别分层**：初始池 11,961 → `Local 3,766` / `Nonvisual 6,485` / `Unresolved visual 1,707` → 最终 SFT 源 5,368；ECE 0.0951→**0.0840**、AUROC 0.7489→**0.7982**、Support Gap **20.67 [15.93, 25.59]** vs 4.72–15.20、Table 3 逐组件 ∆gain ⇒ BBOX 识别-only 准召、分层达标判据与合成样本标签泄漏检出验收集 (NEW) |
 | **FlyAudit 联合调用 × decoy × rollout 难度分层验收集** | [2612.30512](https://arxiv.org/abs/2612.30512) · [2612.30036](https://arxiv.org/abs/2612.30036) | 2026 arXiv（JD.com；中国台湾阳明交通大学） | **按规则 × 嫌疑/清除 × rollout 难度（hard/easy/medium）× 同源四臂分层**：EMIA-Fine / EMIA-Coarse reject P·R·F1 **0.9166 / 0.9090**、RL 0.8727→0.9090、去 decoy 0.8915（recall 0.8447 vs 0.8691）；同源 `R/N/S/F` 四臂 29 checkpoint × 136 源、`Nfake 65%`、`F/S 0.53–0.67`、只改监督目标 0.55→0.97 ⇒ per-category 阈值、case-matched 对比与验收单位验收集 (NEW) |
+| **AUIC 显式/隐性风险 × QR/PI/RAD 消融 × QR 尺寸验收集** | [2612.33002](https://arxiv.org/abs/2612.33002) | 2026 arXiv（北京交通大学 + 北京前景科技；AAAI 2027） | **按 3 显性 ASR↓ + 3 隐性 safety score↑ × 4 主干 × 7 消融 × 3 QR 尺寸分层**：Qwen3-VL-8B-Thinking SIUO 49.70→**92.22**；`w/o QR` 87.42→**53.29**、`PI before QR` 83.83；Over-Safety 23.00 / Helpfulness **79.04**；4B QR 强于 8B ⇒ 输入改写执行位点、风险知识召回顺序与过度拒答双账验收集 (NEW) |
+| **Joint Attention family × depth × Top-k × 三 seed 安全-保真验收集** | [2612.34704](https://arxiv.org/abs/2612.34704) | 2026 arXiv（Alibaba Group + 中科院信工所；AAAI 2027） | **按 6 projection-pair family × transformer depth × Top-k 块 × 3 seed × 5 ASR × 3 良性指标分层**：SD3.5-L / FLUX / SD3-M；`KtV*t (Top-8)` I2P* **0.060** / FID **15.39** vs 全局 QKV 0.070/17.22；NudeNet@0.45、FID/CLIP-S/LPIPS；SLD-Max FID 23.61 过度干预反例 ⇒ 出图侧内生风险干预与分层达标判据验收集 (NEW) |
+| **Agentic Verification 候选无关 recipe × gate/soft × 同保留率验收集** | [2612.32764](https://arxiv.org/abs/2612.32764) · [2612.32205](https://arxiv.org/abs/2612.32205) | 2026 arXiv（Adobe；IIT Roorkee） | **按编辑类目 × gate/soft 检查 × 同保留 437 对 × best-of-K × RL 奖励 × RSI 七类目分层**：1,000 对 / 633 可接受、**0.84/0.58**（EditReward 0.75/0.52）、1,811,018→**711,388（39.3%）**、RSI 56.4→61.2 而 GLM 版 Obj. repl. 60.0 回退；三格路由 AUROC ≥0.99 / 28% / 0.98→0.00 ⇒ I2I 编辑验收单位、回放集泄漏审查与图审 AB 三列验收集 (NEW) |
 [← 返回文生图目录](../README.md)
