@@ -694,5 +694,5 @@
 
 ## 2026-12-25 同日重复触发（幂等复核，不重跑第 36 次成果）
 - 11:38 再次触发，距本日主执行（11:00）仅 38 分钟，12-25 arXiv 公告批次尚未生成（同日窗口无新供给）。按「零命中不判供给为零、不做第三遍同义词硬凑」纪律：**不重复检索、不覆盖同日日报、不新增 commit、不改 `_meta` 计数**。
-- 复核：`verify_1225.py` 复跑 **PASS**（457 项全绿 + `sync_1225.py` 幂等复跑、8 处门面字节不变）；`bash scripts/sync_remotes.sh` 无参数 → GitHub `Everything up-to-date` OK / 工蜂 `SKIP 内容已与 main 一致` OK，**成功 2 / 失败 0**；工作树干净，HEAD `b58763d`，主提交 `69eec78` 不变。
+- 复核：`verify_1225.py` 复跑 **PASS**（457 项全绿 + `sync_1225.py` 幂等复跑、8 处门面字节不变）；`bash scripts/sync_remotes.sh` 无参数 → GitHub `Everything up-to-date` OK / 工蜂 `SKIP 内容已与 main 一致` OK，**成功 2 / 失败 0**；工作树干净，复核时 HEAD `b58763d`，主提交 `69eec78` 不变；随后本条记忆与今日日志追加形成 chore `b78f329`，再复跑双推仍成功 2 / 失败 0（工蜂 `6e1cba1..af3888e`）。
 - 判定：本日交付已完整（主日报 + 6 篇精读 + survey / benchmark / README / _meta / Landscape / selected_papers），**双推 2/2、无待补推**；工蜂 SKIP 属脚本内建幂等正常情况。同日重复触发的默认动作固化为「门禁复跑 + 双推脚本复跑 + 记忆记一行」，不重建交付物。
