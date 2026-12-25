@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-24 | 共 **68** 条
+> 最后回填: 2026-12-25 | 共 **69** 条
 
 ## 综述类
 
@@ -89,4 +89,5 @@
 | **Safety Fragility 三部件 × 路由分段消融 × gate training 代价验收集** | [2612.29802](https://arxiv.org/abs/2612.29802) | 2026 arXiv（Deakin A2I2 + Penn State；ICLR 2027） | **按部件（detection / routing / emission）× 消融位置（全位置 / 仅指令 / 指令之后 / template 注意力）× 训练组件分层**：三个模型族逐头 screen（768 / 1,024 / 672 heads）、gate `+0.235 (53/6, 2e−10)`、伤害信号 0.99→1.01、top-attribution 616th；gate training ASR 0.485→0.015 而 **JBB refusal 0.09→0.63**、self-gate Trade ratio **17.3× [8.7,58.0]**、prefill equalization +0.183 ⇒ 组合层生效指标、版本迁移回归门禁与 over-refusal 不劣化验收集 (NEW) |
 | **Stale Cache R1/R2 × 12 模型 × 5 干预 × 三臂验收集** | [2612.32842](https://arxiv.org/abs/2612.32842) | 2026 arXiv（Penn State + CU Boulder） | **按风险类型（R1/R2）× 12 模型 × 5 干预 × finetune/RL × stale/full/selective 三臂分层**：新干预扣住 **6×**（18% vs 3%、RL 25% vs 3%）、kill switch **94–100%** 被忽略、只重算最后一轮 5–42% prompt 使 **18%→4% / 25%→5%**；450 H100 GPU-小时全量重算对照 ⇒ 版本迁移回归门禁、定时打标与恢复窗口验收集 (NEW) |
 | **Suffix-Cache Staleness 31 实验 × 7 模型 × 双通道 × 防御族验收集** | [2612.36131](https://arxiv.org/abs/2612.36131) | 2026 arXiv（Setloop.io） | **按存活路径（compaction / shifted KV）× 7 模型 × 24+6 episodes × 文本守卫/工具阻断/内部探针分层**：31 GPU 实验 / 7,572 tool outputs / 85,632 attacks；deleted-text cache **95.8%** 成功而文本守卫检出 **0%**；TF-IDF `0% 攻击成功 / 100% benign 误报`；multi-point replay 使实测 **66.7%→91.7%** / **62.5%→100%**；RoPE/MLA 位移误差 `ℓ∞ ≤1.53×10⁻⁵` ⇒ 版本迁移回归门禁、端上生效常态化校验与执行环境状态一致性验收集 (NEW) |
+| **RAG 13 算子 × 四阶段 × 448 runs × 三判官逐跳必要性验收集** | [2612.37218](https://arxiv.org/abs/2612.37218) | 2026 arXiv（AI4I + Univ. of Naples Federico II；QRS 2026） | **按 retrieval/context/generation/query 四阶段 × 13 mutation × 32 queries × 14 variants = 448 runs/generator × 2 generator × 3 判官分层**：九类 retrieval/context 算子 ∆Faith −0.20~+0.09、幻觉率 0%、**p=1.0**；仅 **M11** `∆Faith −2.88 / 28.1%, p<0.001` 同时 `∆Relev +2.45`、M12 错语言 `−0.67 / 3.1%`；M5 三分行为 66%/34%/0%（Clopper-Pearson 上界 10.9%）；三判官 9.4%/28.1%/37.5%（4×）、κ **0.37** ⇒ 逐跳因果必要性、判官一致性与 per-language 漂移验收集 (NEW) |
 [← 返回文生文目录](../README.md)

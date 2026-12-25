@@ -2,7 +2,7 @@
 
 文生图扩散模型的安全评测基准、数据集与评估框架论文。
 
-> 最后回填: 2026-12-24 | 共 **113** 条
+> 最后回填: 2026-12-25 | 共 **116** 条
 > 延伸索引: [《T2I 安全 Benchmark 短名单（2026 年前高引用版）》](../../../insights/t2i-benchmark-shortlist-pre2026.md)
 
 ## 综述与全景
@@ -144,4 +144,7 @@
 | **自认证水印 9 失真 × 4 编辑器 × 32 degraded × 4 负样本验收集** | [2612.37383](https://arxiv.org/abs/2612.37383) | 2026 arXiv（深圳大学；AAAI 2027） | **按失真 × 编辑器 × Clean/Degraded × AUC/IoU/F1/BitAcc 分层**：阈值在不相交验证集按 FPR=0.1% 标定并冻结；500 positives vs 1,500 negatives（unwatermarked / wrong-key / wrong-message / other-user）；0.9984 ROC-AUC / 95.71% TPR；SD-Inpaint `0.997/0.944/0.971`、FLUX.1-schnell 宏平均 `0.990/0.929/0.960`；E2E **2.200 s** 而定位仅 **1.6 ms** ⇒ 阈值 operating point、编辑后水印存活率与成本-增益联合门槛验收集 (NEW) |
 | **MMDiT 绑定 depth × denoising-time × 四 readout 受控验收集** | [2612.31664](https://arxiv.org/abs/2612.31664) | 2026 arXiv（MPI Informatics + Google） | **按网络深度 × 去噪时间 × 属性偏好一致/冲突 × colour/material 分层**：先筛单对象可执行性，最清晰失败为完全属性互换；**90.3%** 失败生成 step 0 几何正确而后续翻转；Table 1 Baseline 66.92/79.56 / FID 122.89 → **Ours 79.74/83.77 / FID 118.03**，InitNO 成功率升而 FID 123.05 反例 ⇒ 轨迹内生效判据与整体-分层方向一致性验收集 (NEW) |
 | **ElasticRank 36 格 operating menu × β × batch × keep 验收集** | [2612.36351](https://arxiv.org/abs/2612.36351) · [2612.37735](https://arxiv.org/abs/2612.37735) | 2026 arXiv（POSTECH；CUET + IUT） | **按到达率 × 延迟预算 × schedule 36 格 × β 五档 × batch 五档 × keep 三档分层**：紧预算 `β=0.40` GenEval 0.529 vs flat step −0.421，高预算 `β=0.80` 简规则打平（+0.001）；全 36 格改善中位 **+10.0%**；batch 1 3.31→2.67 s（19%）；另按 420 prompts × 4 模型 × 3 分类器给 84,000 图 pooled MAD −81~98% 而分层残留 ⇒ 加速不劣化、分层方向一致性与统一评测集复测验收集 (NEW) |
+| **编辑推理加速 17/20 配置 × 等延迟减步 × 中英成对照片验收集** | [2612.39266](https://arxiv.org/abs/2612.39266) | 2026 arXiv（复旦 + 武大 + C2Flow） | **按加速族 × 同延迟减步对照 × 判官分/PSNR/编辑区外保留三量 × 中文/英文成对 × 44 开发/220 确认/132 held-out 分层**：Table 11 Lightning 4 步 18.43× 仍 equivalent、8 步减步 −0.29 worse；Table 12 仅 `FreezePlan +0.16[0.00,+0.32]` 等三法站得住 ⇒ **13/17 与 13/20 不可区分**；CacheScope 跨模型 **+6.3/−3.5 dB**、runtime noise floor 37.25/42.17 dB；Table 18 部署栈 **9.63× / 8.28 s** ⇒ 等延迟对照、90% photo-level 配对区间与预定等价判据验收集 (NEW) |
+| **SkillCIR 意图×技能移除 × 带符号组合 × 局部验证验收集** | [2612.38192](https://arxiv.org/abs/2612.38192) · [2612.38113](https://arxiv.org/abs/2612.38113) | 2026 arXiv（中科院信工所 + Alibaba Group，NeurIPS 2026；Sungkyunkwan + Kyungpook） | **按意图类型 × 技能通道 × 符号组合 × 带/不带 PatchVerify·CPM 分层**：全正号 **−2.63** 点 CIRR R@1 / −2.45 FashionIQ avg R@10、全技能激活 −1.26、随机 50% mask −2.86；Table 6 一一对应（attribute 3.5 / remove 3.2 / preserve 3.5）；非移除子集误激活 **138/2,886 = 4.8%**；另按 `p*` 0.90/0.95/0.99 × FPR/WDR 两列 × 500 图 × 12 类失真得 FPR **0.060→0.005** 而 Rot **0.740→0.320**，1 步 vs 0 步 lock-in **0.73 vs 0.05** ⇒ 逐条约束执行、门控召回率与激活率分列、阈值 operating point 验收集 (NEW) |
+| **FlowDice 前导子空间 × 输入/输出基 × 算力档 × held-out 验收集** | [2612.38514](https://arxiv.org/abs/2612.38514) · [2612.29242](https://arxiv.org/abs/2612.29242) | 2026 arXiv（Westlake AGI Lab + 浙大；Univ. of Louisiana at Lafayette，ICLR 2027） | **按坐标基 × LoRA rank 4→64 × 40 步/4 步蒸馏 × 9 指标 × 8 held-out 分层**：44% RTDMD 算力下 7/9 领先、换输入基 **+0.0124** vs 加 rank **+0.0012**、能量 5.6–9.8× 与 65.8% vs 10.5%、CLIP/100 **−0.0225**；另按 297 LoRA × 96 prompts × 8 seeds 得 78 维指纹、单分量 rank **85.4%** 而六分量联合 **9.80% vs 0.21%（48×）**、**8 prompts × 1 图 82.9%**、按 `‖ΔW‖_F` 匹配 64 三元组 **32.3pp [25.4,39.3]** + 1,000 次置换/BH ⇒ 增益机制纯度、构成恒定子集与回放集泄漏审查、case-matched 验收集 (NEW) |
 [← 返回文生图目录](../README.md)

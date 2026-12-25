@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-25",
   "paper_counts": {
-    "t2t": 172,
-    "t2i": 266,
+    "t2t": 173,
+    "t2i": 271,
     "agentic": 40,
-    "total": 478
+    "total": 484
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-24",
-      "count": 172
+      "date": "2026-12-25",
+      "count": 173
     },
     "t2i-survey": {
-      "date": "2026-12-24",
-      "count": 266
+      "date": "2026-12-25",
+      "count": 271
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-24",
-      "version": "v3.43",
-      "total_papers": 478
+      "date": "2026-12-25",
+      "version": "v3.44",
+      "total_papers": 484
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 68,
-      "last_updated": "2026-12-24"
+      "entries": 69,
+      "last_updated": "2026-12-25"
     },
     "t2i_benchmark": {
-      "entries": 113,
-      "last_updated": "2026-12-24"
+      "entries": 116,
+      "last_updated": "2026-12-25"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-24",
-    "this_month_count": 20,
+    "latest": "2026-12-25",
+    "this_month_count": 21,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.36844_ewim_spatially_targeted_concept_unlearning",
-      "2612.37383_self_authenticating_diffusion_watermark_tamper",
-      "2612.31664_tracing_compositional_instability_mmdit",
-      "2612.36351_elasticrank_fine_grained_quality_latency",
-      "2612.37735_cross_model_t2i_bias_assessment_mitigation"
+      "2612.39266_rethinking_inference_acceleration_instruction_based_image_editing",
+      "2612.38192_skillcir_intent_execution_gap_constraint_routing",
+      "2612.38113_nullguard_nullspace_driftless_image_watermarking",
+      "2612.38514_flowdice_backprop_free_alignment_flow_models",
+      "2612.29242_training_recipes_leak_behavioral_fingerprints"
     ],
     "t2t_migration": [
-      "2612.36131_suffix_cache_staleness_self_persisting_injection"
+      "2612.37218_mutation_testing_rag_grounding_instruction"
     ],
-    "theme": "改在哪一区域、判定凭哪份证据、状态藏在哪一格 —— 生效性要有区域作用域、证据分工与执行环境指纹（第二十二层）；EWiM 以概念/对象双掩码与 GEP 内外分列、SCR(Mo) 消融（U 0.580→0.614）和 NudeNet 595→122.7 而 FID 仅 +1.3 给 BBOX 识别-only 责任边界与「stronger erasure alone does not improve unbranding」；Self-Authenticating Diffusion Watermarking 以 provenance↔integrity 两列分账、tamper map 1.6 ms 与 E2E 2.200 s 给输出侧溯源与证据分工；Tracing Compositional Instability 以 depth×time 两轴、90.3% 初始正确中途翻转与 self-anchored steering（66.92→79.74）给改写指令生效性与生成过程干预；ElasticRank 以 36 格 operating menu 全格改善（中位 +10.0%）、optimality-gap 证书与 β×规则分层方向不一致给推理加速不劣化与推全门禁；跨模型 T2I 偏置评测以 420 prompts × 84,000 图 × 4 模型 × 3 分类器、pooled MAD −81~98% 而职业分层残留给输入改写有效性上界与整体-分层背离；Suffix-Cache Staleness 以 95.8% cache ghosts、clean/poisoned 文本完全相同、0% 检出与 100% 误报给版本迁移回归门禁、端上生效常态化校验、多入口送审事件覆盖与执行环境治理 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "哪一跳真正改了结果、加速凭哪一格签字、配置藏在哪份指纹 —— 生效性要有逐跳因果必要性、延迟匹配对照与黑盒配置指纹（第二十三层）；Rethinking Inference Acceleration 给每个加速方法配等延迟减步对照，13/17（Qwen）与 13/20（FLUX）配置不可区分、部署栈 9.63× / 8.28 s、CacheScope 跨模型 +6.3/−3.5 dB 与 runtime noise floor，并定义 90% photo-level 配对区间与中英成对编辑指令；SkillCIR 点名 intent execution gap，一约束一证据通道与带符号组合使全正号组合掉 2.63 点、全技能激活掉 1.26 点、EntityNeg 非移除类误激活 4.8%，且明说激活率不是 gate-recall 估计；NullGuard 以 8D semantics-null basis 得 PSNR 53.95/54.10 dB 与 LPIPS 0.008，1 步 lock-in 0.73 vs 0 步 0.05 证明保真最高不等于链路生效，p* 0.90→0.99 使 FPR 0.060→0.005 而 Rot WDR 0.740→0.320；FlowDice 以纯前向成对权重扰动的奖励差在 44% RTDMD 算力下 7/9 指标领先，换输入基 +0.0124 vs rank 4→64 仅 +0.0012 与 velocity-drift gate 给增益机制纯度和恒等改写门控；Training Recipes Leak 以 297 LoRA × 96 prompts × 8 seeds 得 78 维黑盒指纹，rank 85.4% 而六分量联合精确恢复仅 9.80% vs 0.21%（48×）、8 prompts × 1 图仍 82.9%、匹配三元组 32.3pp [25.4,39.3]；RAG Mutation Testing 以 13 算子 × 448 runs 证明只有 M11 去掉 grounding instruction 显著（∆Faith −2.88 / 28.1% 而 ∆Relev +2.45，p<0.001），retrieval/context 算子 p=1.0，三判官 9.4/28.1/37.5% 且 κ=0.37 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
