@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-25",
+  "last_updated": "2026-12-27",
   "paper_counts": {
-    "t2t": 173,
-    "t2i": 271,
+    "t2t": 174,
+    "t2i": 276,
     "agentic": 40,
-    "total": 484
+    "total": 490
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-25",
-      "count": 173
+      "date": "2026-12-27",
+      "count": 174
     },
     "t2i-survey": {
-      "date": "2026-12-25",
-      "count": 271
+      "date": "2026-12-27",
+      "count": 276
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-25",
-      "version": "v3.44",
-      "total_papers": 484
+      "date": "2026-12-27",
+      "version": "v3.45",
+      "total_papers": 490
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 69,
-      "last_updated": "2026-12-25"
+      "entries": 70,
+      "last_updated": "2026-12-27"
     },
     "t2i_benchmark": {
-      "entries": 116,
-      "last_updated": "2026-12-25"
+      "entries": 119,
+      "last_updated": "2026-12-27"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-25",
-    "this_month_count": 21,
+    "latest": "2026-12-27",
+    "this_month_count": 22,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.39266_rethinking_inference_acceleration_instruction_based_image_editing",
-      "2612.38192_skillcir_intent_execution_gap_constraint_routing",
-      "2612.38113_nullguard_nullspace_driftless_image_watermarking",
-      "2612.38514_flowdice_backprop_free_alignment_flow_models",
-      "2612.29242_training_recipes_leak_behavioral_fingerprints"
+      "2612.41004_conformal_filtering_selection_t2i_diffusion_outputs",
+      "2612.41416_videogear_algebra_of_editing_instructions",
+      "2612.40975_draft_continuous_text_latents_prompt_delivery",
+      "2612.40825_tvsa_text_based_visual_safety_alignment",
+      "2612.40312_watermark_vs_fingerprint_paired_deployment_controls"
     ],
     "t2t_migration": [
-      "2612.37218_mutation_testing_rag_grounding_instruction"
+      "2612.41238_csif_drift_parsing_code_switching"
     ],
-    "theme": "哪一跳真正改了结果、加速凭哪一格签字、配置藏在哪份指纹 —— 生效性要有逐跳因果必要性、延迟匹配对照与黑盒配置指纹（第二十三层）；Rethinking Inference Acceleration 给每个加速方法配等延迟减步对照，13/17（Qwen）与 13/20（FLUX）配置不可区分、部署栈 9.63× / 8.28 s、CacheScope 跨模型 +6.3/−3.5 dB 与 runtime noise floor，并定义 90% photo-level 配对区间与中英成对编辑指令；SkillCIR 点名 intent execution gap，一约束一证据通道与带符号组合使全正号组合掉 2.63 点、全技能激活掉 1.26 点、EntityNeg 非移除类误激活 4.8%，且明说激活率不是 gate-recall 估计；NullGuard 以 8D semantics-null basis 得 PSNR 53.95/54.10 dB 与 LPIPS 0.008，1 步 lock-in 0.73 vs 0 步 0.05 证明保真最高不等于链路生效，p* 0.90→0.99 使 FPR 0.060→0.005 而 Rot WDR 0.740→0.320；FlowDice 以纯前向成对权重扰动的奖励差在 44% RTDMD 算力下 7/9 指标领先，换输入基 +0.0124 vs rank 4→64 仅 +0.0012 与 velocity-drift gate 给增益机制纯度和恒等改写门控；Training Recipes Leak 以 297 LoRA × 96 prompts × 8 seeds 得 78 维黑盒指纹，rank 85.4% 而六分量联合精确恢复仅 9.80% vs 0.21%（48×）、8 prompts × 1 图仍 82.9%、匹配三元组 32.3pp [25.4,39.3]；RAG Mutation Testing 以 13 算子 × 448 runs 证明只有 M11 去掉 grounding instruction 显著（∆Faith −2.88 / 28.1% 而 ∆Relev +2.45，p<0.001），retrieval/context 算子 p=1.0，三判官 9.4/28.1/37.5% 且 κ=0.37 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "留下的那批凭什么算安全、指令凭什么算生效、跨语言差距凭哪一维归因 —— 生效性要有留存集合证书、指令代数不变量与分量分解（第二十四层）；Efficient Filtering 以 LTT + Clopper–Pearson 上界 + 冻结 cutoff 控 bad-among-kept（test success 98.1–99.5%），但校准集 1,000 → NFE −61.76%、预览 15/50 → −31.99%、r=0.10 → −30.17% 给出证书适用域；VideoGEAR 以六条代数不变量与 1,440 paths 证明 94% 两步路径在定律被测之前就失败、visual 0.713 vs operation 0.252、Table 5 只有两跳显著；DRAFT 以四格图像条件消融（空 D 槽 40.89 vs 连续 D 64.46）与生成前审计（10.8% 漏词 / 只抓约 1/5 失败 / 词全在仍 23.8% Position）给 delivery 与语义保真上界；TVSA 以文本规则 89.58% vs 生成图 41.67% / 检索图 4.17%、ASR 8.59–35.05%→0.34–1.37% 与 benign 12.33–12.67% vs 98.67% 揭穿「假安全」并发现 16 条 exact match；Watermark vs Fingerprinting 以 230/240 家族 vs 0/240 精确版本、同 cutoff 只开关 decoder 净增 0 对 0 错与 −2.1pp [−7.9,+3.3] 未达 5 点判据不等于等价给不劣化口径；CS-IF 以 5,977 CS + 5,977 英文 twin 把 24–56pp 掉分拆成 drift 与 parsing，只改否定短语 +24.2 vs control +12.1、要求英文回复 ≤23% 而自蒸馏 90–93%、中文 drift share 49% ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }

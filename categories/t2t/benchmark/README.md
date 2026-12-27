@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-25 | 共 **69** 条
+> 最后回填: 2026-12-27 | 共 **70** 条
 
 ## 综述类
 
@@ -90,4 +90,5 @@
 | **Stale Cache R1/R2 × 12 模型 × 5 干预 × 三臂验收集** | [2612.32842](https://arxiv.org/abs/2612.32842) | 2026 arXiv（Penn State + CU Boulder） | **按风险类型（R1/R2）× 12 模型 × 5 干预 × finetune/RL × stale/full/selective 三臂分层**：新干预扣住 **6×**（18% vs 3%、RL 25% vs 3%）、kill switch **94–100%** 被忽略、只重算最后一轮 5–42% prompt 使 **18%→4% / 25%→5%**；450 H100 GPU-小时全量重算对照 ⇒ 版本迁移回归门禁、定时打标与恢复窗口验收集 (NEW) |
 | **Suffix-Cache Staleness 31 实验 × 7 模型 × 双通道 × 防御族验收集** | [2612.36131](https://arxiv.org/abs/2612.36131) | 2026 arXiv（Setloop.io） | **按存活路径（compaction / shifted KV）× 7 模型 × 24+6 episodes × 文本守卫/工具阻断/内部探针分层**：31 GPU 实验 / 7,572 tool outputs / 85,632 attacks；deleted-text cache **95.8%** 成功而文本守卫检出 **0%**；TF-IDF `0% 攻击成功 / 100% benign 误报`；multi-point replay 使实测 **66.7%→91.7%** / **62.5%→100%**；RoPE/MLA 位移误差 `ℓ∞ ≤1.53×10⁻⁵` ⇒ 版本迁移回归门禁、端上生效常态化校验与执行环境状态一致性验收集 (NEW) |
 | **RAG 13 算子 × 四阶段 × 448 runs × 三判官逐跳必要性验收集** | [2612.37218](https://arxiv.org/abs/2612.37218) | 2026 arXiv（AI4I + Univ. of Naples Federico II；QRS 2026） | **按 retrieval/context/generation/query 四阶段 × 13 mutation × 32 queries × 14 variants = 448 runs/generator × 2 generator × 3 判官分层**：九类 retrieval/context 算子 ∆Faith −0.20~+0.09、幻觉率 0%、**p=1.0**；仅 **M11** `∆Faith −2.88 / 28.1%, p<0.001` 同时 `∆Relev +2.45`、M12 错语言 `−0.67 / 3.1%`；M5 三分行为 66%/34%/0%（Clopper-Pearson 上界 10.9%）；三判官 9.4%/28.1%/37.5%（4×）、κ **0.37** ⇒ 逐跳因果必要性、判官一致性与 per-language 漂移验收集 (NEW) |
+| **CS-IF 5,977 CS + 5,977 英文 twin × 10 语言对 × drift/parsing 两本账验收集** | [2612.41238](https://arxiv.org/abs/2612.41238) | 2026 arXiv（UCLA + Arena） | **按语言对 × turn depth × 约束类别 × code-checked 约束 × 3 次独立运行分层**：13 模型掉 **24–56pp**、full 42.8pp / pure 20.4pp（每格 q<0.001）；drift share 俄 82% / 西 81% / 法 77% / 中 **49%** / 四个 Dravidian 21–27%；247 条单轮否定 ban 最小编辑 **+24.2 vs +12.1**（Qwen3-8B）与 **+45.7 vs +8.8**（Llama-3.1-8B）；要求英文回复 ≤23% vs 自蒸馏 **90–93%**；**5,476 对（92%）verified subset** + 95% 区间 ⇒ per-language 校准体检、构成恒定子集与最小编辑对照验收集 (NEW) |
 [← 返回文生文目录](../README.md)
