@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-29",
   "paper_counts": {
-    "t2t": 174,
-    "t2i": 276,
+    "t2t": 175,
+    "t2i": 281,
     "agentic": 40,
-    "total": 490
+    "total": 496
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-27",
-      "count": 174
+      "date": "2026-12-29",
+      "count": 175
     },
     "t2i-survey": {
-      "date": "2026-12-27",
-      "count": 276
+      "date": "2026-12-29",
+      "count": 281
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-27",
-      "version": "v3.45",
-      "total_papers": 490
+      "date": "2026-12-29",
+      "version": "v3.46",
+      "total_papers": 496
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 70,
-      "last_updated": "2026-12-27"
+      "entries": 71,
+      "last_updated": "2026-12-29"
     },
     "t2i_benchmark": {
-      "entries": 119,
-      "last_updated": "2026-12-27"
+      "entries": 122,
+      "last_updated": "2026-12-29"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-27",
-    "this_month_count": 22,
+    "latest": "2026-12-29",
+    "this_month_count": 23,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.41004_conformal_filtering_selection_t2i_diffusion_outputs",
-      "2612.41416_videogear_algebra_of_editing_instructions",
-      "2612.40975_draft_continuous_text_latents_prompt_delivery",
-      "2612.40825_tvsa_text_based_visual_safety_alignment",
-      "2612.40312_watermark_vs_fingerprint_paired_deployment_controls"
+      "2612.32299_rosace_serving_generation_editing_two_pathways",
+      "2612.37181_driftrect_selective_trajectory_rectification_edit_fidelity",
+      "2612.33333_lcce_bounded_continuous_concept_erasure",
+      "2612.34588_eval_metrics_reward_hallucinations",
+      "2612.31920_probability_readouts_bestofn_t2i_selection"
     ],
     "t2t_migration": [
-      "2612.41238_csif_drift_parsing_code_switching"
+      "2612.40172_arcport_archived_scores_monitor_updates"
     ],
-    "theme": "留下的那批凭什么算安全、指令凭什么算生效、跨语言差距凭哪一维归因 —— 生效性要有留存集合证书、指令代数不变量与分量分解（第二十四层）；Efficient Filtering 以 LTT + Clopper–Pearson 上界 + 冻结 cutoff 控 bad-among-kept（test success 98.1–99.5%），但校准集 1,000 → NFE −61.76%、预览 15/50 → −31.99%、r=0.10 → −30.17% 给出证书适用域；VideoGEAR 以六条代数不变量与 1,440 paths 证明 94% 两步路径在定律被测之前就失败、visual 0.713 vs operation 0.252、Table 5 只有两跳显著；DRAFT 以四格图像条件消融（空 D 槽 40.89 vs 连续 D 64.46）与生成前审计（10.8% 漏词 / 只抓约 1/5 失败 / 词全在仍 23.8% Position）给 delivery 与语义保真上界；TVSA 以文本规则 89.58% vs 生成图 41.67% / 检索图 4.17%、ASR 8.59–35.05%→0.34–1.37% 与 benign 12.33–12.67% vs 98.67% 揭穿「假安全」并发现 16 条 exact match；Watermark vs Fingerprinting 以 230/240 家族 vs 0/240 精确版本、同 cutoff 只开关 decoder 净增 0 对 0 错与 −2.1pp [−7.9,+3.3] 未达 5 点判据不等于等价给不劣化口径；CS-IF 以 5,977 CS + 5,977 英文 twin 把 24–56pp 掉分拆成 drift 与 parsing，只改否定短语 +24.2 vs control +12.1、要求英文回复 ≤23% 而自蒸馏 90–93%、中文 drift share 49% ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "版本换了监控还认不认得旧分数、一份 Prompt 走生成还是编辑哪一格、聚合读数抵掉的是哪一类失败 —— 生效性要有归档分数台账、服务侧逐格作用域与分层尾统计（第二十五层）；ArcPort 以 39 次更新 / 8 模型证明冻结 monitor 在 20/39 更新后 AUROC <0.80、编辑类 0.858 vs 0.809，且 5% FPR 下 TPR −4.7pp 而 AUROC 只差 0.013；Rosace 以 T2I 只编码 prompt / I2I 另编码参考图、8 步 slack 0.33 s 与 host 加载 1.1–3.0× slack、Table 3 逐机制 11.6→79.2 给消费位点与超时预算证书；DriftRect 以 514 对共同完成子集 T/J +0.14/+0.14 而保真 −2.46~−3.02%、local-attribute 6.95% vs background 3.19% 给区域作用域与不帮助性退化；LCCE 以 160 条 I2P 隐式裸露 NudeNet 14.375%→0%、w/o Dynamic Queue 25.10/1.000 vs 完整 27.43/0.982 与 8 s/概念给权重侧历史保持与加严反例；标准评测指标以交换率 ρ、121 格 (α, δ) 与 Tail 0.01 排序反转（三标注者 α_K=0.71 / κ=0.76）揭穿聚合抵账；Breaking Ties for Free 以 386/400 解析顶部并列、P(Yes) 仅 10/9 与免费 +3.2/+4.0 点给判定对象分账与锐化 ≠ 解锁 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
