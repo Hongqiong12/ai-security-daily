@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "paper_counts": {
-    "t2t": 175,
-    "t2i": 281,
+    "t2t": 176,
+    "t2i": 286,
     "agentic": 40,
-    "total": 496
+    "total": 502
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-29",
-      "count": 175
+      "date": "2026-12-30",
+      "count": 176
     },
     "t2i-survey": {
-      "date": "2026-12-29",
-      "count": 281
+      "date": "2026-12-30",
+      "count": 286
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-29",
-      "version": "v3.46",
-      "total_papers": 496
+      "date": "2026-12-30",
+      "version": "v3.47",
+      "total_papers": 502
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 71,
-      "last_updated": "2026-12-29"
+      "entries": 72,
+      "last_updated": "2026-12-30"
     },
     "t2i_benchmark": {
-      "entries": 122,
-      "last_updated": "2026-12-29"
+      "entries": 125,
+      "last_updated": "2026-12-30"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-29",
-    "this_month_count": 23,
+    "latest": "2026-12-30",
+    "this_month_count": 24,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.32299_rosace_serving_generation_editing_two_pathways",
-      "2612.37181_driftrect_selective_trajectory_rectification_edit_fidelity",
-      "2612.33333_lcce_bounded_continuous_concept_erasure",
-      "2612.34588_eval_metrics_reward_hallucinations",
-      "2612.31920_probability_readouts_bestofn_t2i_selection"
+      "2612.41747_stepo_t2i_planner_prompt_causal_attribution",
+      "2612.43195_causalflow_multiturn_edit_habit_instruction_leakage",
+      "2612.42610_rcg_reward_contrastive_guidance_testtime",
+      "2612.43493_polarityvqa_ownership_probes_judge_reliability",
+      "2612.44956_variety_debt_grpo_kl_decay_mosaic"
     ],
     "t2t_migration": [
-      "2612.40172_arcport_archived_scores_monitor_updates"
+      "2612.44307_policyclosurebench_silent_policy_misses"
     ],
-    "theme": "版本换了监控还认不认得旧分数、一份 Prompt 走生成还是编辑哪一格、聚合读数抵掉的是哪一类失败 —— 生效性要有归档分数台账、服务侧逐格作用域与分层尾统计（第二十五层）；ArcPort 以 39 次更新 / 8 模型证明冻结 monitor 在 20/39 更新后 AUROC <0.80、编辑类 0.858 vs 0.809，且 5% FPR 下 TPR −4.7pp 而 AUROC 只差 0.013；Rosace 以 T2I 只编码 prompt / I2I 另编码参考图、8 步 slack 0.33 s 与 host 加载 1.1–3.0× slack、Table 3 逐机制 11.6→79.2 给消费位点与超时预算证书；DriftRect 以 514 对共同完成子集 T/J +0.14/+0.14 而保真 −2.46~−3.02%、local-attribute 6.95% vs background 3.19% 给区域作用域与不帮助性退化；LCCE 以 160 条 I2P 隐式裸露 NudeNet 14.375%→0%、w/o Dynamic Queue 25.10/1.000 vs 完整 27.43/0.982 与 8 s/概念给权重侧历史保持与加严反例；标准评测指标以交换率 ρ、121 格 (α, δ) 与 Tail 0.01 排序反转（三标注者 α_K=0.71 / κ=0.76）揭穿聚合抵账；Breaking Ties for Free 以 386/400 解析顶部并列、P(Yes) 仅 10/9 与免费 +3.2/+4.0 点给判定对象分账与锐化 ≠ 解锁 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "每一层都在报成功、指令从哪条注意力通路漏进背景、准确率不变时丢掉的是哪一类正确 —— 生效性要有独立判据台账、逐通路因果分解与等准确率留存证书（第二十六层）；PolicyClosureBench 以 128 runs 揭出 4/5 严格合格 run 为 silent policy miss（全层与两 grader 都接受）、v1 pilot 五项仪器缺陷（9/10 未尝试必需动作、17 条极性错配、2/50 applicable）撤回 headline；StePO（Tencent）明确「prompt 是产品要求抵达生成器的唯一通道」、55k 字符系统 prompt、Table 1 自预测 +5.5~+7.0pp 而实测 −5.5、SPR 收窄全局规则作用域与 CDR/render rate/输出契约三列约束；CausalFlow 以 v_θ = u* + b + λ + η 单状态三分、同状态习惯余弦 0.965→0.996、Table 2 17.66→1.47 与 off-trajectory 反例 18.93 给两类归因的物理分账；RCG 以 D_s = D+ + (s−1)(D+ − D−) 在同 2,835 NFE 下取得 +4.45% / +6.77% 而 s=5.0 classifier 崩到 0.0875、CLIP 0.2946→0.2947 判不支持实质改善；PolarityVQA 以 expected-NO ownership probes、800 条 AOC 与 ACCEPT 73.2% 揭出正向全过 1,509 张图里 332（22.0%）仍有人确认归属违规；Variety Debt 以 5/12 丢 distinct correct 而 0/12 丢 pass@8、债务峰 39% 与 β_eff = β√(p(1−p)) → 0 给等准确率留存证书 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
