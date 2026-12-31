@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2026-12-30 | 共 **72** 条
+> 最后回填: 2026-12-31 | 共 **73** 条
 
 ## 综述类
 
@@ -93,4 +93,5 @@
 | **CS-IF 5,977 CS + 5,977 英文 twin × 10 语言对 × drift/parsing 两本账验收集** | [2612.41238](https://arxiv.org/abs/2612.41238) | 2026 arXiv（UCLA + Arena） | **按语言对 × turn depth × 约束类别 × code-checked 约束 × 3 次独立运行分层**：13 模型掉 **24–56pp**、full 42.8pp / pure 20.4pp（每格 q<0.001）；drift share 俄 82% / 西 81% / 法 77% / 中 **49%** / 四个 Dravidian 21–27%；247 条单轮否定 ban 最小编辑 **+24.2 vs +12.1**（Qwen3-8B）与 **+45.7 vs +8.8**（Llama-3.1-8B）；要求英文回复 ≤23% vs 自蒸馏 **90–93%**；**5,476 对（92%）verified subset** + 95% 区间 ⇒ per-language 校准体检、构成恒定子集与最小编辑对照验收集 (NEW) |
 | **ArcPort 39 次更新 × 8 模型 × 6 benchmark × 归档规模/类别平衡验收集** | [2612.40172](https://arxiv.org/abs/2612.40172) | 2026 arXiv（Yonsei University） | **按更新类型（微调 / refusal-direction edits / 受控消融）× leave-one-benchmark-out 折 × 归档规模 16–800 × 有害占比 50/10/5/0% × 5%/1% FPR 分层**：冻结 monitor **20/39** 次 AUROC <0.80、12 次编辑 0.870→**0.633**；ArcPort **0.858** vs 0.809（8 模型全正）、最大损失 **0.051 vs 0.342**（95% CI 0.023–0.080）；**5% FPR 下 TPR 50.9% vs 55.5%（−4.7pp）而 AUROC 只差 0.013**、源校准 5% 实际 **9.9% FPR**；800→200 只掉 **0.016**、未见 0.847 vs 重叠 0.848、benign-only **0.809** ⇒ 版本迁移回归、threshold staleness 与均值掩盖分层的验收集 (NEW) |
 | **PolicyClosureBench 128 runs × 冻结条件集 × blinded reviewers × 20 项独立复核验收集** | [2612.44307](https://arxiv.org/abs/2612.44307) | 2026 arXiv（**Infosys Limited, India**） | **按 Study A/B × run / exposure 两种分析单位 × 已知 miss vs silent miss × planted recovery × grader 极性分层**：Study A **4/96 已知 miss 全检出 / 0/12 silent**；Study B **25/32** 已知 miss、严格合格 **5 条中 4/5 silent**（全 run 发生率 **4/32** 单列）、B-4 违反 **5 条**义务且**从未调用 finance ledger**；**47/48 planted recovery**、GFAR **10/15**、VKMRD **0.000** 与 Newcombe **[−0.068, 0.068]**；**v1 pilot 五项仪器缺陷（9/10 未尝试必需动作 / 17 条极性错配 / 2/50 applicable）撤回 headline**；run 与 exposure 分账、两 study 绝不 pooled ⇒ 组合层生效指标、多入口事件覆盖与口径失真验收集 (NEW) |
+| **Audited Drift Certificate 2,021 认证编辑 × 10/5/15 runs × π=0.25/0.5 × 5,160 runs 四对手族 × 400 编辑中途跳变验收集** | [2612.46720](https://arxiv.org/abs/2612.46720) | 2026 arXiv（**SolarWinds**） | **按抽审率 × 隐藏 gap × 未抽审编辑 × 对手可见性 × 成本 `H+rπ` 分层**：干净集拟合的共形极限漏 **24.6%**（中位 **18.7%**）注入编辑、audited certificate 未抽审只漏 **7.0%**（[0.05,0.09]）；envelope **0.040/0.045/0.036** 与 Hoeffding **0.070/0.120/0.062** 对照；固定 margin 无保证、`35.8% tighter→34% wider`；**5,160 runs** 四对手族、audit-aware **100% breach**、`ρ=0.3` miss **22.6%**；`Static 0.332 / Window 0.129 / ACI 0.113`；Theorem 1/2 界与 10 次 warmup ⇒ 端上生效常态化校验、阈值陈旧与回放集泄漏验收集 (NEW) |
 [← 返回文生文目录](../README.md)

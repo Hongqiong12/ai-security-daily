@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "paper_counts": {
-    "t2t": 176,
-    "t2i": 286,
+    "t2t": 177,
+    "t2i": 291,
     "agentic": 40,
-    "total": 502
+    "total": 508
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-30",
-      "count": 176
+      "date": "2026-12-31",
+      "count": 177
     },
     "t2i-survey": {
-      "date": "2026-12-30",
-      "count": 286
+      "date": "2026-12-31",
+      "count": 291
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-30",
-      "version": "v3.47",
-      "total_papers": 502
+      "date": "2026-12-31",
+      "version": "v3.48",
+      "total_papers": 508
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 72,
-      "last_updated": "2026-12-30"
+      "entries": 73,
+      "last_updated": "2026-12-31"
     },
     "t2i_benchmark": {
-      "entries": 125,
-      "last_updated": "2026-12-30"
+      "entries": 128,
+      "last_updated": "2026-12-31"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-30",
-    "this_month_count": 24,
+    "latest": "2026-12-31",
+    "this_month_count": 25,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -62,16 +62,16 @@
   "workflow_version": "2.3",
   "today_selection": {
     "t2i": [
-      "2612.41747_stepo_t2i_planner_prompt_causal_attribution",
-      "2612.43195_causalflow_multiturn_edit_habit_instruction_leakage",
-      "2612.42610_rcg_reward_contrastive_guidance_testtime",
-      "2612.43493_polarityvqa_ownership_probes_judge_reliability",
-      "2612.44956_variety_debt_grpo_kl_decay_mosaic"
+      "2612.39266_i2i_inference_accel_latency_matched_equivalence",
+      "2612.47005_for_collapse_frame_decoupled_caption_local_margin",
+      "2612.47191_precisegen_unified_gen_edit_plan_injection",
+      "2612.42901_batcon_concept_binding_bindbench",
+      "2612.43233_rankbench_marginrm_candidateset_reward"
     ],
     "t2t_migration": [
-      "2612.44307_policyclosurebench_silent_policy_misses"
+      "2612.46720_audited_drift_certificate_hidden_audit"
     ],
-    "theme": "每一层都在报成功、指令从哪条注意力通路漏进背景、准确率不变时丢掉的是哪一类正确 —— 生效性要有独立判据台账、逐通路因果分解与等准确率留存证书（第二十六层）；PolicyClosureBench 以 128 runs 揭出 4/5 严格合格 run 为 silent policy miss（全层与两 grader 都接受）、v1 pilot 五项仪器缺陷（9/10 未尝试必需动作、17 条极性错配、2/50 applicable）撤回 headline；StePO（Tencent）明确「prompt 是产品要求抵达生成器的唯一通道」、55k 字符系统 prompt、Table 1 自预测 +5.5~+7.0pp 而实测 −5.5、SPR 收窄全局规则作用域与 CDR/render rate/输出契约三列约束；CausalFlow 以 v_θ = u* + b + λ + η 单状态三分、同状态习惯余弦 0.965→0.996、Table 2 17.66→1.47 与 off-trajectory 反例 18.93 给两类归因的物理分账；RCG 以 D_s = D+ + (s−1)(D+ − D−) 在同 2,835 NFE 下取得 +4.45% / +6.77% 而 s=5.0 classifier 崩到 0.0875、CLIP 0.2946→0.2947 判不支持实质改善；PolarityVQA 以 expected-NO ownership probes、800 条 AOC 与 ACCEPT 73.2% 揭出正向全过 1,509 张图里 332（22.0%）仍有人确认归属违规；Variety Debt 以 5/12 丢 distinct correct 而 0/12 丢 pass@8、债务峰 39% 与 β_eff = β√(p(1−p)) → 0 给等准确率留存证书 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "没测的那一格谁签、一份指令在哪一帧被读走、加速后的等价由谁认定 —— 生效性要有隐藏抽审证书、局部作用位点与等延迟对照（第二十七层）；Audited Drift Certificate（SolarWinds）以隐藏 Bernoulli(π) 抽审 + ACI 只消费抽审结果，把「只在干净集拟合的共形极限漏掉 24.6% 的注入编辑（中位 18.7%）」压到未抽审编辑 7.0%，并揭出固定 margin 无保证、35.8% tighter 实为 34% wider；PreciseGen（Adobe Research）以 Table 6 同一计划只换注入位点把 SuccessRate 31.13→53.12、BBox MAE 125.46→6.69 px，且 Plan as Prompt Enhancement 82.9 ≈ No Thinking 82.8，把「计划已下发」与「计划被消费」分开；FoR-Aware T2I 以 denoising margin probe 揭出翻方向词只动全图去噪损失 ∼1‰、必须由单帧 hard negative caption + 局部区域/高噪声步 soft-hinge 放大，同 4,000 步预算下 49.35→62.00% Strict、Collapse 36.74→18.50%，中英 500 prompt 四列体检中文 Collapse 25.26% 对英文 12.80%；I2I 推理加速以等延迟减步对照 + 预指定等价判据 + PF/PQ/PVC 次级警告 + runtime noise floor 揭出 9.6× 中约 6.3× 来自四族、1.54× 来自编译与 INT8、多数配置相对等延迟对照区间跨零；BATCON / BindBench 以 seen/partly seen/unseen 三档与六目标给权重侧概念绑定的跨表述证书（MACE unseen 41.32 vs seen 78.96），Rank-Bench / MarginRM（小米，ICLR 2027）以 902 rankings / 6,236 图 / 11 维揭出配对准确率相近不代表集合排序一致（61.07% / τ_b 0.519 vs 54.47% / 0.487）⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
