@@ -392,6 +392,7 @@ assert _meta_json_total == total
 | **v2.4** | 2027-01-01 | 月初自同步：核对 `daily-reports/2027-01/` 目录、模态列表与当前 Prompt 一致；`_meta.json.workflow_version` 与 `daily_reports.this_month_count` 同步 |
 | **v2.4** | 2027-01-01 | 月初自同步：核对 `daily-reports/2027-01/` 目录、模态列表与当前 Prompt 一致；`_meta.json.workflow_version` 与 `daily_reports.this_month_count` 同步 |
 | **v2.4** | 2027-01-01 | 月初自同步：核对 `daily-reports/2027-01/` 目录、模态列表与当前 Prompt 一致；`_meta.json.workflow_version` 与 `daily_reports.this_month_count` 同步 |
+| **v2.4** | 2027-01-01 | 月初自同步：核对 `daily-reports/2027-01/` 目录、模态列表与当前 Prompt 一致；`_meta.json.workflow_version` 与 `daily_reports.this_month_count` 同步 |
 | **v2.3** | 2026-04-30 | 在 T2I 工业安全主线下新增 **业务对齐研究板块**：要求每日日报固定输出“直接相关论文 / 迁移判断 / 实验建议”，显式服务输入侧 NSFW prompt 改写工作 |
 | v2.2 | 2026-04-30 | 将每日调研主线收紧为 **T2I/T+I2I 工业安全**：新增输入侧 Prompt Rewrite / Safety Rewriting 优先级、工业界机构优先级、T2T/Agentic 迁移参考规则，并要求日报以 T2I 发现与业务迁移建议开篇 |
 | v2.1 | 2026-04-17 | 修复 README/WORKFLOW 对齐问题：刷新真实目录结构与论文计数、改正 `arxiv_id_slug.md` 命名规范、补入 Step 8（记忆回写与月度自校准）、增加 `paper-research` + `pua` 执行前置 |

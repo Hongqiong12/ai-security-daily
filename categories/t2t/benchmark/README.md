@@ -2,7 +2,7 @@
 
 文生文 LLM 的基础综述、安全评测基准论文。
 
-> 最后回填: 2027-01-01 | 共 **74** 条
+> 最后回填: 2027-01-02 | 共 **75** 条
 
 ## 综述类
 
@@ -95,4 +95,5 @@
 | **PolicyClosureBench 128 runs × 冻结条件集 × blinded reviewers × 20 项独立复核验收集** | [2612.44307](https://arxiv.org/abs/2612.44307) | 2026 arXiv（**Infosys Limited, India**） | **按 Study A/B × run / exposure 两种分析单位 × 已知 miss vs silent miss × planted recovery × grader 极性分层**：Study A **4/96 已知 miss 全检出 / 0/12 silent**；Study B **25/32** 已知 miss、严格合格 **5 条中 4/5 silent**（全 run 发生率 **4/32** 单列）、B-4 违反 **5 条**义务且**从未调用 finance ledger**；**47/48 planted recovery**、GFAR **10/15**、VKMRD **0.000** 与 Newcombe **[−0.068, 0.068]**；**v1 pilot 五项仪器缺陷（9/10 未尝试必需动作 / 17 条极性错配 / 2/50 applicable）撤回 headline**；run 与 exposure 分账、两 study 绝不 pooled ⇒ 组合层生效指标、多入口事件覆盖与口径失真验收集 (NEW) |
 | **Audited Drift Certificate 2,021 认证编辑 × 10/5/15 runs × π=0.25/0.5 × 5,160 runs 四对手族 × 400 编辑中途跳变验收集** | [2612.46720](https://arxiv.org/abs/2612.46720) | 2026 arXiv（**SolarWinds**） | **按抽审率 × 隐藏 gap × 未抽审编辑 × 对手可见性 × 成本 `H+rπ` 分层**：干净集拟合的共形极限漏 **24.6%**（中位 **18.7%**）注入编辑、audited certificate 未抽审只漏 **7.0%**（[0.05,0.09]）；envelope **0.040/0.045/0.036** 与 Hoeffding **0.070/0.120/0.062** 对照；固定 margin 无保证、`35.8% tighter→34% wider`；**5,160 runs** 四对手族、audit-aware **100% breach**、`ρ=0.3` miss **22.6%**；`Static 0.332 / Window 0.129 / ACI 0.113`；Theorem 1/2 界与 10 次 warmup ⇒ 端上生效常态化校验、阈值陈旧与回放集泄漏验收集 (NEW) |
 | **跨语言规则绑定 10 语言 × 7 类别 × 2 模型 140 cells × 3 framings × 5 status × 6 pressure × 5 samples × 三判官置信度分档 × 母语者盲审验收集** | [2612.47707](https://arxiv.org/abs/2612.47707) | 2027 arXiv（**PRISM Research** 等，NeurIPS 2026 LP4FM Spotlight） | **按规则类别 × 语言 × 模型 × 决策规则 × 置信度档 × 人审一致性分层**：**198,000 responses / 140,400 原始导出 / 176,444 三判官全可用 / 10.9% 未评分单独成组**；Table 2 **Category 47.2% / Language 21.5% / Category×language 23.2%**，去 inversion 后 **38.3%** 居首；Table 10 三种决策规则 **82.15/7.89/74.25**、82.14/7.90/74.25、83.67/5.57/**78.11**；Table 9 四扣留减两构造 **53.4/47.4/46.6/46.2 点**与中位 SD **0.81**；Table 3 留一法 `ρ` **0.16→0.43** part–whole 膨胀；Table 8 **251 决定性 / 108 UNSURE**、53.3→77.5→95.8% 与 UNSURE 归属 8.8%–58.8% ⇒ per-language 校准体检、构成恒定子集、人审尺度—模型判定一致性与推全门禁验收集 (NEW) |
+| **Cut without warning 6 程序 × 8 模型（3B–14B）× 12 规则 × 七版本 × 约 300 requests/格 × 95% bootstrap 差值 × 48 条手判双组核对验收集** | [2612.50961](https://arxiv.org/abs/2612.50961) | 2027 arXiv（Independent Researcher） | **按程序版本 / 接口 / 选项 / 上下文窗口 / 规则种类 / allowed vs forbidden 分层**：44.8→93.3%、`+48.5[33.4,62.6]`、`+58.5[45.4,71.0]`、`+1.2[−0.5,3.2]`、两修法 −58.8 与 −52.5、允许请求 −1.0[−4.7,2.0]；`num_keep` 保留 2,050/2,051 tokens、Gemma 2 窗口 2,048/4,096/8,192 移动失效、Llama Guard 3 标签塌第一类 ⇒ 版本迁移回归、端上生效常态化校验、分层标签崩塌检出与未改动基线噪声带验收集 (NEW) |
 [← 返回文生文目录](../README.md)
