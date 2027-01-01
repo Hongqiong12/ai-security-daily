@@ -1,20 +1,20 @@
 {
   "_meta_version": "1.0",
-  "last_updated": "2026-12-31",
+  "last_updated": "2027-01-01",
   "paper_counts": {
-    "t2t": 177,
-    "t2i": 291,
+    "t2t": 178,
+    "t2i": 296,
     "agentic": 40,
-    "total": 508
+    "total": 514
   },
   "survey_versions": {
     "t2t-survey": {
-      "date": "2026-12-31",
-      "count": 177
+      "date": "2027-01-01",
+      "count": 178
     },
     "t2i-survey": {
-      "date": "2026-12-31",
-      "count": 291
+      "date": "2027-01-01",
+      "count": 296
     },
     "agentic-search-survey": {
       "date": "2026-10-30",
@@ -22,19 +22,19 @@
       "count": 40
     },
     "landscape_2026": {
-      "date": "2026-12-31",
-      "version": "v3.48",
-      "total_papers": 508
+      "date": "2027-01-01",
+      "version": "v3.49",
+      "total_papers": 514
     }
   },
   "benchmark_status": {
     "t2t_benchmark": {
-      "entries": 73,
-      "last_updated": "2026-12-31"
+      "entries": 74,
+      "last_updated": "2027-01-01"
     },
     "t2i_benchmark": {
-      "entries": 128,
-      "last_updated": "2026-12-31"
+      "entries": 131,
+      "last_updated": "2027-01-01"
     },
     "agentic_benchmark": {
       "entries": 10,
@@ -42,8 +42,8 @@
     }
   },
   "daily_reports": {
-    "latest": "2026-12-31",
-    "this_month_count": 25,
+    "latest": "2027-01-01",
+    "this_month_count": 1,
     "missing_dates": [
       "2026-11-11",
       "2026-11-12",
@@ -59,19 +59,19 @@
       "2026-11-22"
     ]
   },
-  "workflow_version": "2.3",
+  "workflow_version": "2.4",
   "today_selection": {
     "t2i": [
-      "2612.39266_i2i_inference_accel_latency_matched_equivalence",
-      "2612.47005_for_collapse_frame_decoupled_caption_local_margin",
-      "2612.47191_precisegen_unified_gen_edit_plan_injection",
-      "2612.42901_batcon_concept_binding_bindbench",
-      "2612.43233_rankbench_marginrm_candidateset_reward"
+      "2612.47205_sitedit_space_tokens_read_edit",
+      "2612.47819_ds_edit_local_steering_protection_subspace",
+      "2612.48368_flowmentor_dense_critic_rl_opd",
+      "2612.47972_t2i_opsd_reflection_dense_state_supervision",
+      "2612.47409_decoy_paired_image_judge_reward"
     ],
     "t2t_migration": [
-      "2612.46720_audited_drift_certificate_hidden_audit"
+      "2612.47707_multilingual_rule_portability_category_language"
     ],
-    "theme": "没测的那一格谁签、一份指令在哪一帧被读走、加速后的等价由谁认定 —— 生效性要有隐藏抽审证书、局部作用位点与等延迟对照（第二十七层）；Audited Drift Certificate（SolarWinds）以隐藏 Bernoulli(π) 抽审 + ACI 只消费抽审结果，把「只在干净集拟合的共形极限漏掉 24.6% 的注入编辑（中位 18.7%）」压到未抽审编辑 7.0%，并揭出固定 margin 无保证、35.8% tighter 实为 34% wider；PreciseGen（Adobe Research）以 Table 6 同一计划只换注入位点把 SuccessRate 31.13→53.12、BBox MAE 125.46→6.69 px，且 Plan as Prompt Enhancement 82.9 ≈ No Thinking 82.8，把「计划已下发」与「计划被消费」分开；FoR-Aware T2I 以 denoising margin probe 揭出翻方向词只动全图去噪损失 ∼1‰、必须由单帧 hard negative caption + 局部区域/高噪声步 soft-hinge 放大，同 4,000 步预算下 49.35→62.00% Strict、Collapse 36.74→18.50%，中英 500 prompt 四列体检中文 Collapse 25.26% 对英文 12.80%；I2I 推理加速以等延迟减步对照 + 预指定等价判据 + PF/PQ/PVC 次级警告 + runtime noise floor 揭出 9.6× 中约 6.3× 来自四族、1.54× 来自编译与 INT8、多数配置相对等延迟对照区间跨零；BATCON / BindBench 以 seen/partly seen/unseen 三档与六目标给权重侧概念绑定的跨表述证书（MACE unseen 41.32 vs seen 78.96），Rank-Bench / MarginRM（小米，ICLR 2027）以 902 rankings / 6,236 图 / 11 维揭出配对准确率相近不代表集合排序一致（61.07% / τ_b 0.519 vs 54.47% / 0.487）⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
+    "theme": "规则换了语言还绑不绑、指令落在哪一层被读走、判别强是否等于生成强 —— 生效性要有类别×语言分账、作用位点证书与判定对象三分账（第二十八层）；Where Multilingual Rule Portability Fractures（PRISM Research 等，NeurIPS 2026 LP4FM Spotlight）以 10 语言 × 7 规则类别 × 2 模型 140 cells 揭出规则类别解释 47.2% 变异而语言只 21.5%、去掉 inversion control 后 category×language 反以 38.3% 居首，Withholding 82.15% 对 Constructed 7.89% 差 74.25 点，且 10.9% 未评分单独成组不重标违规；SITEdit（北大等）以 instruction-bound Space Tokens + Read/Edit 两阶段把 mean JointPass 提到 49.9%（+20.5pp）而七基线 JP <30%，DS-Edit 以局部 steering + 正交保护子空间得 +0.330[0.208,0.450] 对齐收益同时背景 LPIPS +3.002 ⇒ 部件合格 ≠ 链路生效、作用位点 > 强度；FlowMentor（Inria/ENS/CNRS/PSL）的 Mentor 判别排名 94.4% 而直接生成只 44.1、须经 RL+OPD 策略才 64.5，T2I-OPSD（ICLR 2027）把稀疏反思改为共享状态速度匹配且训练时间少 75.3%；DECOY（Virginia Tech，46 表）以诱饵配对 log-odds read-out、四列判定对象、预注册 gamed 判据与 Table 42 全 run 台账揭出 32B judge 与严格检查都会让读数换手 ⇒ 两类归因继续分列不得抵账、链路修复优先于重写改写器、输入改写优化预算继续冻结"
   },
   "_note": "This file is the single source of truth for all paper counts. Automation must update this file on every run. Never estimate counts — always use search_file to scan papers/ directories."
 }
